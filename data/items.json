@@ -3660,6 +3660,18 @@
   "collected": "2026-11-24T03:47:48Z"
  },
  {
+  "id": "5f79fbf31d1cd864",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Japan Airlines Says Amadeus Breach Exposed Data of 92,000 Customers - The420",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04d01lRVN5aUhPcjBFVm11OHFaZ0pQVUE5bzJyMUhodDZSVk1PVmdEWnBMczJ4TGl2cVBpaVB4MzNRMWxqbFlWbXBrZkhxY0lZOVk3NkZnYmlYZWJTdE1Od2Z2M3d6Tndsb3VONlUzdjBaQmFIRW9SV01R?oc=5",
+  "summary": "Japan Airlines Says Amadeus Breach Exposed Data of 92,000 Customers The420",
+  "published": "2026-10-29T07:00:00Z",
+  "collected": "2026-11-29T10:52:06Z"
+ },
+ {
   "id": "a689f49eb9a74bbc",
   "source": "gn-gnss",
   "source_name": "Google News – Brouillage et spoofing GNSS",
