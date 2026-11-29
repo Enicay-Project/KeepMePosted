@@ -1,5 +1,29 @@
 [
  {
+  "id": "aeadc89a7aa8d7eb",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Nearly 200 Flights Over Europe Lose GPS in a Month, With Jamming Source Traced to North Sea - Avi-Go",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCeVN3emJMc01XT09XQ2o0QlhPY3FZa2RhekpVem5rXzR6M2ZUTUJyVEFTZEFvMkl3YVhTWjc2R1E2YzFPQlRkdWwxX3VtNF9LRGtuSnFjZ3J5SnpfLXJwWEVrOFZCVzlIcVFnbEdBUkNhQ0E?oc=5",
+  "summary": "Nearly 200 Flights Over Europe Lose GPS in a Month, With Jamming Source Traced to North Sea Avi-Go",
+  "published": "2026-11-28T20:14:54Z",
+  "collected": "2026-11-29T03:48:08Z"
+ },
+ {
+  "id": "db644052c653722a",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "GPS Jamming Hits Nearly 200 European Flights Amid Spoofing Risks - https://streamlinefeed.co.ke/",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeTUwSjFveVZpLTNCcWVYT0t1OTNnY2JLRFlQd0k3UExZeGFuWnJ4MnJ6VmtRLVFFRDRUV09DYmV6WHItLXYxNDhzaVhfeWRtYUdmTVNUT2Y3cHdGcGpLRG5Zak5HVlRfbmRoMUlmZ2IzTE93aWlpR0VzMjJPQnJDNXF2bWJoR3dvXzVxU1MzUDU3RGVza1BjMnZIcGZNZTQ?oc=5",
+  "summary": "GPS Jamming Hits Nearly 200 European Flights Amid Spoofing Risks https://streamlinefeed.co.ke/",
+  "published": "2026-11-28T10:18:00Z",
+  "collected": "2026-11-29T03:48:08Z"
+ },
+ {
   "id": "3a642bc47744fd3a",
   "source": "gn-gnss",
   "source_name": "Google News – Brouillage et spoofing GNSS",
@@ -3996,6 +4020,18 @@
   "collected": "2026-11-24T03:47:48Z"
  },
  {
+  "id": "6e70afee9cd8bcdc",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Security vulnerability in flight booking system - heise online",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUXdlN0pLbWpSVk9aM1VYTEZrTVRZcV92SmMwYm9TZHdJeS1fZ1loVm85SVE1Zl9kUkxOdWZxLVYxd19pTDh6VU51cmZoS3F4VTduZnZOdF9KNnlsYTlqdnE0ZTQwd0todzctUHZsWnNHd0RGRjRKVkI3UnNLU2VkZDFDMWV3X2c0Zkp1cXB3M0VBZXpF?oc=5",
+  "summary": "Security vulnerability in flight booking system heise online",
+  "published": "2026-10-13T07:00:00Z",
+  "collected": "2026-11-29T03:48:08Z"
+ },
+ {
   "id": "5a65510576e2095a",
   "source": "gn-lu-acteurs",
   "source_name": "Google News – Acteurs aviation luxembourgeois",
@@ -4882,6 +4918,18 @@
   "summary": "Luxair reçoit ses deux premiers Boeing 737-8 Paperjam News",
   "published": "2026-08-28T07:00:00Z",
   "collected": "2026-11-26T03:47:46Z"
+ },
+ {
+  "id": "f36b68c8a27d3187",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Avion. Un vol direct pour New York depuis le Luxembourg ? C'est bientôt possible dès 650 € aller/retour - Le Republicain Lorrain",
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSlYyRHBQVzY4UjFsdXZjNVFrN0ZVdE1GbjZYYlU0amkxbjBlQ190Z2lQMTdPUExrVXRwUEpkR29XcXhBUldTVHcxalQ1WkRrbFpsMi1wV0xQQ2ZBZFM3am5PVWUyUUppWmFHVTVINE1keHFMS0wzWXFaT3I0d2hMMTZuZFJGd1gyS2pTamJJM2dzT3RBRG9WTVNRWVhyVVE0SXQ3YktmXzBPb2dXWF9zUlgxZmZzcEg1cWFLOTdWdkJFRDFtNE1IaG9XUEsxMzRiMllaLW83OXhicGkxOWc0RXZ3?oc=5",
+  "summary": "Avion. Un vol direct pour New York depuis le Luxembourg ? C'est bientôt possible dès 650 € aller/retour Le Republicain Lorrain",
+  "published": "2026-08-27T07:00:00Z",
+  "collected": "2026-11-29T03:48:08Z"
  },
  {
   "id": "623fe7c10e2bd963",
