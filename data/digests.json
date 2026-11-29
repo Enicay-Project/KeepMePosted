@@ -210,5 +210,27 @@
     "note": "Renforcement antidrones au Findel : à suivre."
    }
   ]
+ },
+ "2026-11-29": {
+  "date": "2026-11-29",
+  "synthese": "Dimanche calme, avec un fait marquant : près de 200 vols ont perdu le GPS au-dessus de l'Europe en un mois, et la source du brouillage est localisée en mer du Nord. Ce bilan confirme la tendance des épisodes britannique et suédois et donne un chiffre solide pour la note GNSS au CISO. Rien de nouveau sur Part-IS, NIS2 ou les acteurs luxembourgeois.",
+  "une": [
+   {
+    "id": "aeadc89a7aa8d7eb",
+    "note": "Chiffre clé (≈200 vols en un mois) à intégrer dans la note GNSS pour le CISO."
+   },
+   {
+    "id": "4ef89d3b2d9549e7",
+    "note": "Épisode suédois : même source présumée."
+   },
+   {
+    "id": "b05ce4a7c072cf40",
+    "note": "Rappel : la réponse réglementaire thaïlandaise aux fuites Amadeus."
+   },
+   {
+    "id": "ab13319aa824f95b",
+    "note": "Renforcement antidrones au Findel : à suivre."
+   }
+  ]
  }
 }

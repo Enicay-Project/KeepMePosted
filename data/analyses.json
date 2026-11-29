@@ -6056,5 +6056,90 @@
   "pourquoi": "Page institutionnelle.",
   "doublon_de": "372e0df6ae3fc7f1",
   "analysed_at": "2026-11-28T03:50:32Z"
+ },
+ "aeadc89a7aa8d7eb": {
+  "resume": "Près de 200 vols ont perdu le GPS au-dessus de l'Europe en un mois, avec une source de brouillage localisée en mer du Nord.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [
+   "IS.I.OR.205",
+   "IS.AR.205"
+  ],
+  "perimetre": "Les deux",
+  "score": 74,
+  "action": "Informer le CISO",
+  "pourquoi": "Bilan chiffré qui confirme une menace récurrente sur les routes d'Europe du Nord : base solide pour la note GNSS au CISO.",
+  "analysed_at": "2026-11-29T03:49:37Z"
+ },
+ "db644052c653722a": {
+  "resume": "Près de 200 vols européens touchés par du brouillage GPS, avec un risque de leurrage.",
+  "tags": [
+   "GNSS"
+  ],
+  "exigences": [],
+  "perimetre": "Les deux",
+  "score": 60,
+  "action": "Rien",
+  "pourquoi": "Même bilan.",
+  "doublon_de": "aeadc89a7aa8d7eb",
+  "analysed_at": "2026-11-29T03:49:37Z"
+ },
+ "3a642bc47744fd3a": {
+  "resume": "Les effets du brouillage GPS sur les vols, et quand il devient dangereux.",
+  "tags": [
+   "GNSS"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 38,
+  "action": "Lire",
+  "pourquoi": "Article pédagogique, utile pour la sensibilisation.",
+  "doublon_de": "4f1b33f1ed3d2891",
+  "analysed_at": "2026-11-29T03:49:37Z"
+ },
+ "6e70afee9cd8bcdc": {
+  "resume": "heise signale une vulnérabilité dans un système de réservation de vols (octobre).",
+  "tags": [
+   "Vulnérabilité",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 55,
+  "action": "Lire",
+  "pourquoi": "Probablement liée à la faille Amadeus ; heise est une source technique fiable pour comprendre le vecteur.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-11-29T03:49:37Z"
+ },
+ "06c0cee95eeb61fe": {
+  "resume": "Singapore Airlines : 46 000 réservations consultées via Amadeus, sans données de carte bancaire.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 50,
+  "action": "Rien",
+  "pourquoi": "Même incident Amadeus.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-11-29T03:49:37Z"
+ },
+ "f36b68c8a27d3187": {
+  "resume": "Futur vol direct Luxembourg–New York dès 650 € aller-retour.",
+  "tags": [
+   "Acteur LU"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 5,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "doublon_de": "ddae01e26f652083",
+  "analysed_at": "2026-11-29T03:49:37Z"
  }
 }
