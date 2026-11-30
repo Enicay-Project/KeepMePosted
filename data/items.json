@@ -1,5 +1,29 @@
 [
  {
+  "id": "eb56cde42c801881",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Un fauteur de troubles force un avion à atterrir au Findel - L'essentiel",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNUJUb3g0Zk4wai1sYzU3NGhfNnBCdmJUUEZIcTlacUIwZ1A4SDNJTUVOdnRJa2NsMG51eFAwcThhaUhXM3V2cERZVGlWaEJQbGs2TUF6V2ExY2xkNjY5MmY0aVZsNE1BalZtektsRWdGdU1tTWE3RXN1bDRXT3NLVUNjRks1YklzTk9yTWl5NXVDeGFhcWRPaGNVWWpDZExrTnNhNVlZelZja3phQlMxVUlRQQ?oc=5",
+  "summary": "Un fauteur de troubles force un avion à atterrir au Findel L'essentiel",
+  "published": "2026-11-30T11:28:47Z",
+  "collected": "2026-11-30T12:07:14Z"
+ },
+ {
+  "id": "5184cff6c5f3d276",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Passager agité à bord: Un vol Londres-Milan contraint d'atterrir au Findel - RTL Lëtzebuerg",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZHk3VWtPS0VWX19sWFNJaWxaVmVuTlJwLWsyMWE5SjdCYXFlSEVLQzdhQTRXS3FzV2JCdWlJVV9EWjJWZTAxWDJTbjNnbVZ6MmdJSTFtTW1OLXVtQXRGUXFaQkNmTi1lMERxcW43V0FabU9GTDFtd1FYS2ZESVJuU1hJaTFUOFJ1eVgzZTZyekRlR1VfVm9Nd0l0NjlTUQ?oc=5",
+  "summary": "Passager agité à bord: Un vol Londres-Milan contraint d'atterrir au Findel RTL Lëtzebuerg",
+  "published": "2026-11-30T11:24:00Z",
+  "collected": "2026-11-30T12:07:14Z"
+ },
+ {
   "id": "8828ffd3ec654424",
   "source": "gn-lu-acteurs",
   "source_name": "Google News – Acteurs aviation luxembourgeois",
@@ -730,6 +754,18 @@
   "summary": "Middle East Airspace: Current Operational Picture – International Ops 2026 OpsGroup",
   "published": "2026-11-24T08:00:00Z",
   "collected": "2026-11-27T11:15:59Z"
+ },
+ {
+  "id": "b1eec281a3a9a9fc",
+  "source": "gn-gouv-lu-aviation",
+  "source_name": "Google News – gouvernement.lu (DAC, aviation)",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Rapport préliminaire concernant l'événement impliquant l’aéronef de type Boeing B747-8R7F immatriculé LX-VCF et exploité par Cargolux Airlines International S.A., survenu le 23 octobre 2026 à l'aéroport du Luxembourg (ELLX) - Le gouvernement luxembourgeois",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdno0NHVRb3RvMHUyU1J3eVhtQXltYUlVWkpLRFotSEFLUXFMdWFXLWp2LTA1ZzZ0X055eHBNeEc5OVdEdEdUTFJtT1hZb0J2UEdKZEROSFZMVFJueW5mWUZZZmczMGFjLXRfN21UWHFKbDNLLXkwYnZhXy1nbmpOTmFCeTI2NGo2QXRjaVRQalZ4eXo3YkppNHJZS09RczVJY3ZmZEJrRHhsVnZyZ3dyaVFJTlB1bG9DQjMwQjJQQVRoOV9MQVphWFhFb3hUVXZPMmI4?oc=5",
+  "summary": "Rapport préliminaire concernant l'événement impliquant l’aéronef de type Boeing B747-8R7F immatriculé LX-VCF et exploité par Cargolux Airlines International S.A., survenu le 23 octobre 2026 à l'aéroport du Luxembourg (ELLX) Le gouvernement luxembourgeois",
+  "published": "2026-11-24T08:00:00Z",
+  "collected": "2026-11-30T12:07:14Z"
  },
  {
   "id": "2b4bb2ce7b0d52b6",
@@ -2880,6 +2916,18 @@
   "collected": "2026-11-24T03:47:48Z"
  },
  {
+  "id": "fa9856bf8339dfc4",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Singapore Airlines says 46,000 booking records affected by Amadeus breach - The Star",
+  "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQY3RpTk10YzhkRDZaYkdGUFFEMDBGaHNjekZlN0tRYWZfNXdTQ1R3UERmTWo3NlNxVUZQNkdObmhDZVR1WVZmS0tGYTdnY2c1aVA0bC1OZk1nZGhrc0pMYmxieDFOWDRLUW5rMHBVd2I0LVdlbVJ6TFdxT1lHa3FvMTBoR0czOHJzYWU3UkVqVXNNNXdmOXNUTkNNT2p6WHAwLXBUODREZ2tkbGNPMC1kMV8ySFNxU09XeW8wdVJtdjN4R0RRMHBqVmVGWEFwTHc1c04yU1puQW02dmN0RkpRbXcxTWlUOWxCRVFLb2QzYUdZSEZPNkJLQU1wbnBFaFR0?oc=5",
+  "summary": "Singapore Airlines says 46,000 booking records affected by Amadeus breach The Star",
+  "published": "2026-11-04T08:00:00Z",
+  "collected": "2026-11-30T12:07:14Z"
+ },
+ {
   "id": "b3d603775be7f99c",
   "source": "gn-supply",
   "source_name": "Google News – Fournisseurs critiques de l'aviation",
@@ -3034,6 +3082,18 @@
   "summary": "SIA Data Breach: 46,000 Booking Records Accessed Through Amadeus, No Card Data Exposed. What to Do Now https://www.misslobang.com/",
   "published": "2026-11-03T08:00:00Z",
   "collected": "2026-11-28T10:46:37Z"
+ },
+ {
+  "id": "530056adf726c96d",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Singapore Airlines says 46,000 booking records affected by Amadeus breach - marketscreener.com",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUkt2d0dxMXJzSGloU0R2N3A4OFR2YTNxUm02X1g5UnZhX1h0MWlCcTA1UnVuLW9OWnhILUl4aldPZW9feENtYVNRbmNIaVY4M2JlLU1ldTM2WnFpemFMTHFPWk54emtfcnpPWDBYLVdYUWN1b3A5dDFFSTgwSTlRLU1GZnUwUjBjTUJPeTQyTXM1TGJZTklFU2lCc0QwZ3RnQWlNcXZSd3J1V24xUTVodk92QmpQcUJOcW1yOW1TODRHby1u?oc=5",
+  "summary": "Singapore Airlines says 46,000 booking records affected by Amadeus breach marketscreener.com",
+  "published": "2026-11-03T08:00:00Z",
+  "collected": "2026-11-30T12:07:14Z"
  },
  {
   "id": "f17ab9289758a5aa",
@@ -3274,6 +3334,18 @@
   "summary": "Qantas, major airlines hit in cyber breach The Australian",
   "published": "2026-11-02T08:00:00Z",
   "collected": "2026-11-27T11:15:59Z"
+ },
+ {
+  "id": "e4905f3d6eb9cfcc",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Qantas, major airlines hit in cyber breach - The Weekly Times",
+  "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQcHFUcVZWVW5BR3hwbEdJOFZ0SEVfUXMxaUJuV0F6V3pCTnRicWN1aWZYMTc5VWxxSzVLeWFlWkkxRllfZEE3X0hXUENJRTU2VXhwZTZnQnkxRldsTTFBM3pDeXB5SndvVFBsYjJRcFhwbUVoZWY4bzU1VVJzZEtCTnRROTBGNUhnNHNzTEhCYW9lNTBneER1bmduNm9GNWNDWExLNUxkOElsQ1Myd1dJUHZ1cWt2OXQtajBTSHFoVXhhMm1SeWk4ckhoaDM1MmRHNzVKU2hScTR1YnlVSXJfNklHaGVJWVg3WGZIODhXMGI3dnlMUzRSS2RxaWhLVG1rdDVZ?oc=5",
+  "summary": "Qantas, major airlines hit in cyber breach The Weekly Times",
+  "published": "2026-11-02T08:00:00Z",
+  "collected": "2026-11-30T12:07:14Z"
  },
  {
   "id": "ba541b66fccc5bf0",
