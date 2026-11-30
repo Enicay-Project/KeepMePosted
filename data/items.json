@@ -1,5 +1,41 @@
 [
  {
+  "id": "8828ffd3ec654424",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Un homme agressé devant le terminal de l’aéroport du Findel - Virgule.lu",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQThpYUhxaF92SlA1OHhHTHJpcjBjdnVPNmpSX2FlT3U3bXFnOGJLSjNQRHhkdVdmTFJQTmMtYThqcENZelFaVk52UnNJX3RzLXpYanBJMlNOV291SnlnOG1hVGw3cWxJUE96VmtwQ2gteTQ3SzVTTTdXUkh3M3pqVXFrVEkzcERyV1V4eXNERXlPbDgwVE9QelBLOWwxT2xpRXRwRzNqcXp1MTQ?oc=5",
+  "summary": "Un homme agressé devant le terminal de l’aéroport du Findel Virgule.lu",
+  "published": "2026-11-29T22:04:07Z",
+  "collected": "2026-11-30T03:48:14Z"
+ },
+ {
+  "id": "8c34af4a2163aece",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Luxembourg: Altercations violentes devant le Findel et à la gare - RTL Lëtzebuerg",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT2otbXJ3UTYyNDBIZWFRdl9kTmFjSXpCQlgzcmF2bHR0a2dnUjhpcU4ycDZfSmRXR3NTZFlPeDRrTExUR0RackwzY2o5ZHdDYVVBNGZOMVJxUVJWSlFoenRmVFFmU0gtX1VPR216WkY2amNFZE1Kb2hHdl9JTFozYXEzcExuUjZXN2F0ZFdtT29oYm8wU2NhaGRCenpLYWtwLWc?oc=5",
+  "summary": "Luxembourg: Altercations violentes devant le Findel et à la gare RTL Lëtzebuerg",
+  "published": "2026-11-29T11:56:00Z",
+  "collected": "2026-11-30T03:48:14Z"
+ },
+ {
+  "id": "ee0f4cc37fafa83f",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Un homme a été frappé au visage devant le terminal de l'aéroport - L'essentiel",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYWhiN2ZWcGRMMkVYLWYxdFBsSjVDaG16M3VVRTdPMHo5RklRMVhaelY3MkxKTm05MmhCaXdiQWo5VWkwY3Z4a3RlVGR5SmV5WGZfLXQxZm5wOWhob1VldUxTdjBld1FXUzBkeDN2VFgtNFJPeWpyYmhSZFBCR0xwTEZzRHdHLVlsY3kwR1ZxLVJKTnJrMlZLb09sM29CbDdKZjF4cXNoREFJZ2h4MkZHRGNIcXpHc2xk?oc=5",
+  "summary": "Un homme a été frappé au visage devant le terminal de l'aéroport L'essentiel",
+  "published": "2026-11-29T11:42:09Z",
+  "collected": "2026-11-30T03:48:14Z"
+ },
+ {
   "id": "aeadc89a7aa8d7eb",
   "source": "gn-gnss",
   "source_name": "Google News – Brouillage et spoofing GNSS",
@@ -2628,6 +2664,30 @@
   "collected": "2026-11-24T03:47:48Z"
  },
  {
+  "id": "91da8d1160651b17",
+  "source": "gn-gouv-lu-aviation",
+  "source_name": "Google News – gouvernement.lu (DAC, aviation)",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Organizational chart - Le gouvernement luxembourgeois",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5relUwRnpTRWl6d3Z1X21NYVBzSjgyYzRCQUhjUDFGZmJtY1VoN3V6NVFSTkRJSjZqdG9TaElTcTdfNWxVa0pCTTNXdWV2MlVRZnhvUk1lMHhYeHgyelgzenBPc2hYRlBlRWJhMFpvejA?oc=5",
+  "summary": "Organizational chart Le gouvernement luxembourgeois",
+  "published": "2026-11-05T08:00:00Z",
+  "collected": "2026-11-30T03:48:14Z"
+ },
+ {
+  "id": "25516fdb6205d45d",
+  "source": "gn-gouv-lu-aviation",
+  "source_name": "Google News – gouvernement.lu (DAC, aviation)",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Organigramme - Le gouvernement luxembourgeois",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTcGNFWHFPcmlValhJM3M1a04wd0l5Wkt2VkljQm5ZY0RaMXAtdlpMQkNIR1c5dVNnYWdWai14TkVNbTlVWFZNZUx3ZWZ4UTd2Z2NTVWFuS3ZEOVRnTUxidXdPT2JyV05URjFWNDFuNVI?oc=5",
+  "summary": "Organigramme Le gouvernement luxembourgeois",
+  "published": "2026-11-05T08:00:00Z",
+  "collected": "2026-11-30T03:48:14Z"
+ },
+ {
   "id": "c109dd77d176f5eb",
   "source": "gn-supply",
   "source_name": "Google News – Fournisseurs critiques de l'aviation",
@@ -3432,6 +3492,18 @@
   "collected": "2026-11-24T03:47:48Z"
  },
  {
+  "id": "efc85276a518ba53",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Malaysia Airlines warns customers of data exposure in Amadeus cybersecurity breach - Yahoo",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbld0d0YyTUxRS3NGNk0yeTV0eDNLUkxQM3J0RVgwSVBBMmxGUlRiRDE2ZTNiZDBNV0Nmcnd6Z3RtdVlUUFYzeC1sN1lTMENMWGJWOFRkUDV2bm1vN08wU0pnVkVQS21vN1htRExMb0lkTy1uanJ6UVR1U3BrUWU1dldISnZ0NjFxV3VKemVB?oc=5",
+  "summary": "Malaysia Airlines warns customers of data exposure in Amadeus cybersecurity breach Yahoo",
+  "published": "2026-10-31T07:00:00Z",
+  "collected": "2026-11-30T03:48:14Z"
+ },
+ {
   "id": "a64d422833986d1d",
   "source": "gn-gnss",
   "source_name": "Google News – Brouillage et spoofing GNSS",
@@ -3610,6 +3682,18 @@
   "summary": "Cathay Pacific Joins Growing List of Airlines Hit by Data Breach Bloomberg",
   "published": "2026-10-30T07:00:00Z",
   "collected": "2026-11-28T03:48:38Z"
+ },
+ {
+  "id": "51b744b0d17ed8c3",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Cathay Pacific Joins Growing List of Airlines Hit by Data Breach - Bloomberg.com",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdnlCdHhJMUNGc0xtMFJwcDhPODZJRnhxT1NSaU15NjlURGdNdVYwbzZXWnRXR3lHY0lmWFp4cXBHdTBrVXB2UlFzSVJvUy1ncm1wQjBjcFkxQlo1TWVGWHBZZjBhQ3F4a0hIMnVlcWlUU2Y1aEZuREVXTDU2bHQ4LXFoTXVKRWtlT0VvUncyUG05YklNUWVZTm1lN2lJdXN2YXphelRveGlyemhBbUhaQUd5LWJPZw?oc=5",
+  "summary": "Cathay Pacific Joins Growing List of Airlines Hit by Data Breach Bloomberg.com",
+  "published": "2026-10-30T07:00:00Z",
+  "collected": "2026-11-30T03:48:14Z"
  },
  {
   "id": "a4f2d515325ad341",
@@ -4666,6 +4750,18 @@
   "summary": "Luxair proposera des vols directs vers cette capitale à la mode L'essentiel",
   "published": "2026-09-10T07:00:00Z",
   "collected": "2026-11-26T03:47:46Z"
+ },
+ {
+  "id": "56ef68fdf33fe3aa",
+  "source": "gn-partis",
+  "source_name": "Google News – Part-IS et cybersécurité aviation",
+  "category": "Réglementation",
+  "zone": "INT",
+  "title": "EASA And Aviation Are Late To The AI Game, Guillermet Says - Aviation Week",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY21Hbkw2TVRzRzlzNDdLZmlUeFFHekttdkxzc01oT3g5c3BYSFZMZ2JTUjJTYjZzVXhsY20tR1ZzUU1zck1oZkhfZU1TdnpTUVFmcmhoMFdBTkZjbmVFMXdiWGZFVFh2ZmdHbThZRXFIeC1wQVN3clY4ZnZ1VExzclUxQVQ1RWFQMkxjVFBWQnA4b25meE1fcWxpcUxtVzNKMloydHBtZmY4T00?oc=5",
+  "summary": "EASA And Aviation Are Late To The AI Game, Guillermet Says Aviation Week",
+  "published": "2026-09-09T07:00:00Z",
+  "collected": "2026-11-30T03:48:14Z"
  },
  {
   "id": "1f746362e836433f",
