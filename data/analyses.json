@@ -6141,5 +6141,132 @@
   "pourquoi": "Hors sujet.",
   "doublon_de": "ddae01e26f652083",
   "analysed_at": "2026-11-29T03:49:37Z"
+ },
+ "8828ffd3ec654424": {
+  "resume": "Un homme agressé devant le terminal de l'aéroport du Findel.",
+  "tags": [
+   "Acteur LU"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Fait divers de sûreté publique, sans dimension cyber.",
+  "analysed_at": "2026-11-30T03:49:44Z"
+ },
+ "8c34af4a2163aece": {
+  "resume": "Altercations violentes devant le Findel et à la gare.",
+  "tags": [
+   "Acteur LU"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 8,
+  "action": "Rien",
+  "pourquoi": "Même fait divers.",
+  "doublon_de": "8828ffd3ec654424",
+  "analysed_at": "2026-11-30T03:49:44Z"
+ },
+ "ee0f4cc37fafa83f": {
+  "resume": "Un homme frappé au visage devant le terminal de l'aéroport.",
+  "tags": [
+   "Acteur LU"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 8,
+  "action": "Rien",
+  "pourquoi": "Même fait divers.",
+  "doublon_de": "8828ffd3ec654424",
+  "analysed_at": "2026-11-30T03:49:44Z"
+ },
+ "91da8d1160651b17": {
+  "resume": "Organigramme de la DAC (version anglaise).",
+  "tags": [
+   "Acteur LU"
+  ],
+  "exigences": [],
+  "perimetre": "DAC",
+  "score": 15,
+  "action": "Rien",
+  "pourquoi": "Page institutionnelle.",
+  "doublon_de": "22f597a2f49cf2bd",
+  "analysed_at": "2026-11-30T03:49:44Z"
+ },
+ "25516fdb6205d45d": {
+  "resume": "Organigramme de la DAC.",
+  "tags": [
+   "Acteur LU"
+  ],
+  "exigences": [],
+  "perimetre": "DAC",
+  "score": 15,
+  "action": "Rien",
+  "pourquoi": "Page institutionnelle.",
+  "doublon_de": "0f624cd41a8441bf",
+  "analysed_at": "2026-11-30T03:49:44Z"
+ },
+ "efc85276a518ba53": {
+  "resume": "Malaysia Airlines prévient ses clients d'une exposition de données liée à Amadeus.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 50,
+  "action": "Rien",
+  "pourquoi": "Même incident Amadeus.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-11-30T03:49:44Z"
+ },
+ "51b744b0d17ed8c3": {
+  "resume": "Cathay Pacific rejoint la liste des compagnies touchées par la fuite.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 50,
+  "action": "Rien",
+  "pourquoi": "Même incident Amadeus.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-11-30T03:49:44Z"
+ },
+ "5f79fbf31d1cd864": {
+  "resume": "Japan Airlines : 92 000 clients touchés par la fuite Amadeus.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 50,
+  "action": "Rien",
+  "pourquoi": "Même incident Amadeus.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-11-30T03:49:44Z"
+ },
+ "56ef68fdf33fe3aa": {
+  "resume": "Selon Florian Guillermet, directeur exécutif de l'EASA, l'Agence et l'aviation sont en retard sur l'IA (Aviation Week, septembre).",
+  "tags": [
+   "Gouvernance",
+   "Réglementation"
+  ],
+  "exigences": [
+   "IS.I.OR.205"
+  ],
+  "perimetre": "Les deux",
+  "score": 48,
+  "action": "Lire",
+  "pourquoi": "Le sujet de l'IA reviendra dans la supervision : utile pour anticiper la position de l'EASA.",
+  "analysed_at": "2026-11-30T03:49:44Z"
  }
 }

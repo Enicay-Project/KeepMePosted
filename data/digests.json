@@ -232,5 +232,27 @@
     "note": "Renforcement antidrones au Findel : à suivre."
    }
   ]
+ },
+ "2026-11-30": {
+  "date": "2026-11-30",
+  "synthese": "Journée très calme : 9 articles, surtout des doublons Amadeus et un fait divers (agression devant le terminal du Findel), sans dimension cyber. À lire : la position du directeur exécutif de l'EASA, pour qui l'Agence et l'aviation sont en retard sur l'IA, un sujet qui reviendra en supervision. Les sujets ouverts restent le brouillage GNSS en mer du Nord (≈200 vols en un mois) et le renforcement antidrones au Findel.",
+  "une": [
+   {
+    "id": "aeadc89a7aa8d7eb",
+    "note": "Toujours d'actualité : chiffre clé pour la note GNSS au CISO."
+   },
+   {
+    "id": "56ef68fdf33fe3aa",
+    "note": "Position de l'EASA sur l'IA, à garder en tête pour la supervision."
+   },
+   {
+    "id": "ab13319aa824f95b",
+    "note": "Renforcement antidrones au Findel : à suivre."
+   },
+   {
+    "id": "b05ce4a7c072cf40",
+    "note": "Rappel : la réponse réglementaire thaïlandaise aux fuites Amadeus."
+   }
+  ]
  }
 }
