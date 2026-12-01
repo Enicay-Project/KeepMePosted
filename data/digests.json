@@ -254,5 +254,27 @@
     "note": "Rappel : la réponse réglementaire thaïlandaise aux fuites Amadeus."
    }
   ]
+ },
+ "2026-12-01": {
+  "date": "2026-12-01",
+  "synthese": "Journée sans nouveauté Part-IS ou NIS2. Les faits luxembourgeois relèvent de la sûreté et de l'exploitation : déroutement d'un vol Londres–Milan pour un passager perturbateur, rapport préliminaire de l'AET sur l'incident du 747-8F de Cargolux. À noter, un cas de brouilleur GPS localisé et neutralisé au sol à Sofia. Les sujets ouverts restent le brouillage GNSS en mer du Nord et le renforcement antidrones au Findel.",
+  "une": [
+   {
+    "id": "aeadc89a7aa8d7eb",
+    "note": "Brouillage en mer du Nord : la note GNSS pour le CISO reste à faire."
+   },
+   {
+    "id": "70ec0aad4a494beb",
+    "note": "Contre-exemple utile : un brouilleur au sol localisé et neutralisé."
+   },
+   {
+    "id": "ab13319aa824f95b",
+    "note": "Renforcement antidrones au Findel : à suivre."
+   },
+   {
+    "id": "56ef68fdf33fe3aa",
+    "note": "Position de l'EASA sur l'IA."
+   }
+  ]
  }
 }

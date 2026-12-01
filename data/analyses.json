@@ -6268,5 +6268,210 @@
   "action": "Lire",
   "pourquoi": "Le sujet de l'IA reviendra dans la supervision : utile pour anticiper la position de l'EASA.",
   "analysed_at": "2026-11-30T03:49:44Z"
+ },
+ "991d52a63eac527f": {
+  "resume": "Un vol Londres–Milan fait une escale imprévue au Findel à cause d'un passager perturbateur.",
+  "tags": [
+   "Acteur LU"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 12,
+  "action": "Rien",
+  "pourquoi": "Sûreté à bord, sans dimension cyber.",
+  "analysed_at": "2026-12-01T03:50:22Z"
+ },
+ "70ade3d48d06a69c": {
+  "resume": "Atterrissage imprévu au Findel à cause d'un passager perturbateur.",
+  "tags": [
+   "Acteur LU"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Même fait.",
+  "doublon_de": "991d52a63eac527f",
+  "analysed_at": "2026-12-01T03:50:22Z"
+ },
+ "eb56cde42c801881": {
+  "resume": "Atterrissage imprévu au Findel à cause d'un passager perturbateur.",
+  "tags": [
+   "Acteur LU"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Même fait.",
+  "doublon_de": "991d52a63eac527f",
+  "analysed_at": "2026-12-01T03:50:22Z"
+ },
+ "5184cff6c5f3d276": {
+  "resume": "Atterrissage imprévu au Findel à cause d'un passager perturbateur.",
+  "tags": [
+   "Acteur LU"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Même fait.",
+  "doublon_de": "991d52a63eac527f",
+  "analysed_at": "2026-12-01T03:50:22Z"
+ },
+ "277bba8a9a3d7413": {
+  "resume": "Nouvelle tentative de cambriolage dans les locaux de la police au Findel ; une personne arrêtée.",
+  "tags": [
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 5,
+  "action": "Rien",
+  "pourquoi": "Hors aviation.",
+  "doublon_de": "f4ed5a956a82ed6a",
+  "analysed_at": "2026-12-01T03:50:22Z"
+ },
+ "dc101658fe2865d9": {
+  "resume": "Nouvelle tentative de cambriolage dans les locaux de la police au Findel ; une personne arrêtée.",
+  "tags": [
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 5,
+  "action": "Rien",
+  "pourquoi": "Hors aviation.",
+  "doublon_de": "f4ed5a956a82ed6a",
+  "analysed_at": "2026-12-01T03:50:22Z"
+ },
+ "b1eec281a3a9a9fc": {
+  "resume": "Rapport préliminaire de l'AET sur l'événement du Boeing 747-8F LX-VCF de Cargolux (train d'atterrissage, octobre).",
+  "tags": [
+   "Acteur LU"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 30,
+  "action": "Lire",
+  "pourquoi": "Enquête de sécurité des vols sur une entité supervisée ; pas de dimension cyber attendue.",
+  "doublon_de": "5a892e5aa7c0f794",
+  "analysed_at": "2026-12-01T03:50:22Z"
+ },
+ "0e07dc3066477d80": {
+  "resume": "Révision de novembre 2026 des Easy Access Rules sur les licences des contrôleurs aériens.",
+  "tags": [
+   "Réglementation"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 15,
+  "action": "Rien",
+  "pourquoi": "Hors Part-IS.",
+  "analysed_at": "2026-12-01T03:50:22Z"
+ },
+ "302394120dd2787b": {
+  "resume": "Wavestone : menaces cyber dans la transition énergétique et place de NIS2.",
+  "tags": [
+   "NIS2",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 30,
+  "action": "Rien",
+  "pourquoi": "Secteur énergie, contexte NIS2.",
+  "analysed_at": "2026-12-01T03:50:22Z"
+ },
+ "c24477b12e84fecc": {
+  "resume": "Liaison Luxembourg–Riga en 2027.",
+  "tags": [
+   "Acteur LU"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 5,
+  "action": "Rien",
+  "pourquoi": "Même annonce.",
+  "doublon_de": "ce9a2883ac9591be",
+  "analysed_at": "2026-12-01T03:50:22Z"
+ },
+ "28a1ea3e5b5ed1e2": {
+  "resume": "Finnair : 116 000 réservations compromises via Amadeus.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 50,
+  "action": "Rien",
+  "pourquoi": "Même incident Amadeus.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-12-01T03:50:22Z"
+ },
+ "fa9856bf8339dfc4": {
+  "resume": "Singapore Airlines : 46 000 réservations touchées.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 50,
+  "action": "Rien",
+  "pourquoi": "Même incident Amadeus.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-12-01T03:50:22Z"
+ },
+ "530056adf726c96d": {
+  "resume": "Singapore Airlines : 46 000 réservations touchées.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 50,
+  "action": "Rien",
+  "pourquoi": "Même incident Amadeus.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-12-01T03:50:22Z"
+ },
+ "e4905f3d6eb9cfcc": {
+  "resume": "Qantas et de grandes compagnies touchées par la fuite.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 50,
+  "action": "Rien",
+  "pourquoi": "Même incident Amadeus.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-12-01T03:50:22Z"
+ },
+ "70ec0aad4a494beb": {
+  "resume": "La Bulgarie neutralise un brouilleur GPS qui perturbait l'aéroport de Sofia (août).",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 45,
+  "action": "Lire",
+  "pourquoi": "Exemple rare de brouilleur localisé et neutralisé au sol, à côté des brouillages venus de la mer.",
+  "analysed_at": "2026-12-01T03:50:22Z"
  }
 }

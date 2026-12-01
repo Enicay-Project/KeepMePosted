@@ -17,6 +17,7 @@ import html
 import json
 import re
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -56,12 +57,20 @@ def fetch(url: str) -> str:
     # Google News renvoie 429 si les requêtes s'enchaînent : on les espace.
     if "news.google.com" in url:
         import time
-        wait = 8 - (time.monotonic() - _last_gn[0])
+        wait = 15 - (time.monotonic() - _last_gn[0])
         if wait > 0:
             time.sleep(wait)
         _last_gn[0] = time.monotonic()
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "fr,en;q=0.8"})
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+    try:
+        r = urllib.request.urlopen(req, timeout=TIMEOUT)
+    except urllib.error.HTTPError as e:
+        if e.code != 429:
+            raise
+        import time
+        time.sleep(60)  # une seule nouvelle tentative après un refus pour excès de requêtes
+        r = urllib.request.urlopen(req, timeout=TIMEOUT)
+    with r:
         raw = r.read()
         charset = r.headers.get_content_charset() or "utf-8"
     return raw.decode(charset, errors="replace")

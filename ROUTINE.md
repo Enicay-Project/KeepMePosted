@@ -14,8 +14,8 @@ git merge --ff-only FETCH_HEAD
 
 Ouvrir `data/status.json`. Si aucune source n'a été vérifiée dans les 6 dernières
 heures, la collecte planifiée n'a pas tourné (GitHub retarde ou saute parfois les
-déclenchements planifiés) : la lancer avec l'outil GitHub `actions_run_trigger`
-(`run_workflow`, `collect.yml`, ref `claude/wizardly-bohr-o7znla`), attendre le commit
+déclenchements planifiés) : la lancer avec
+`gh api -X POST repos/Enicay-Project/KeepMePosted/actions/workflows/collect.yml/dispatches -f ref=claude/wizardly-bohr-o7znla`, attendre le commit
 « Collecte du … » sur la branche, puis refaire la fusion ci-dessus.
 
 ## 2. Analyser les nouveaux éléments
