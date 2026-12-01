@@ -1,5 +1,17 @@
 [
  {
+  "id": "5c0e77b602142a7a",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "506 kilogrammes de cocaïne remplacés par du sable au Findel: dans les coulisses de l’opération «Umbria - Virgule.lu",
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaTJjQms5cVlBTU5kdG1udkg4bGVwRmVjVHpxTlhldzFvLW5fallNdmdRNHdidTNRRVZpdHFtRXpsTXZZV3FYSE9Wc3U4Rnc1dlRvZ0txazF2SG1LaEpyYmxDOFhIbUhvRFdKYXhzUV83b3hwYXZPcmhKdmdoRnQ3aVJiT3NsWkQ5MGZPVHlDUHhvb3RNeWg4Rko0VVFnNjJPYndnWDVpR2dWSU5jSkhndTNWaXpzNklmbVVsa2JMYW9aQjl5bmRyUlk2LWNSTmJyZ1BsZ21kcGxJQklJRElyZg?oc=5",
+  "summary": "506 kilogrammes de cocaïne remplacés par du sable au Findel: dans les coulisses de l’opération «Umbria Virgule.lu",
+  "published": "2026-12-01T11:56:00Z",
+  "collected": "2026-12-01T19:47:47Z"
+ },
+ {
   "id": "0e07dc3066477d80",
   "source": "easa-news",
   "source_name": "EASA – Actualités",
@@ -538,6 +550,18 @@
   "summary": "GPS Jamming Affects 140 Aircraft Near UK Coast, Including British Airways, easyJet and Ryanair Flights Rus Tourism News",
   "published": "2026-11-24T17:13:32Z",
   "collected": "2026-11-25T11:37:45Z"
+ },
+ {
+  "id": "7f032bf843dfff47",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Flightradar24 Reports Sharp Rise in GPS Jamming and Spoofing Across Baltic Sea Region - Avi-Go",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZUk5oWjdjLVlZczBhaF8xRC04eXA5VWNDazVTN1g0Tkc0UkpOa1FUcllxUjVxOTdHUEZBeUUteVlpSWtScl9rVDJ2SDhLTnhRc1pPc0FuQXU5eEJZdWR3QVYxR3dGRjMzcVFVV2ZnNDdQUVk?oc=5",
+  "summary": "Flightradar24 Reports Sharp Rise in GPS Jamming and Spoofing Across Baltic Sea Region Avi-Go",
+  "published": "2026-11-24T16:42:54Z",
+  "collected": "2026-12-01T19:47:47Z"
  },
  {
   "id": "659488095b5a75f1",
@@ -2136,6 +2160,18 @@
   "collected": "2026-12-01T03:48:27Z"
  },
  {
+  "id": "14c8c86b3fd81c5c",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Suspected GPS Jamming Over The Netherlands Affects Dozens of Aircraft - GPS World",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRzEwZ3lVUUdJVUpUQ0pXNDNLQmxsZ2o2ekVTY2hWRW1LZ3gzTGJZaE9vTTM3aHBJTk43cDU1MGRQcGhmb0lMZFhKa0JjNXN4SFh0VzU2d0xqU19TYUY3VTVJSk1tanRENXJrZk5kVzlLSXFva3hxaVNSS3R6Rk5qNHZTd0RUc0RBb2hUN19ONGJCUEVnTk1kVlZQdw?oc=5",
+  "summary": "Suspected GPS Jamming Over The Netherlands Affects Dozens of Aircraft GPS World",
+  "published": "2026-11-16T08:00:00Z",
+  "collected": "2026-12-01T19:47:47Z"
+ },
+ {
   "id": "c504a22d9d5d1f20",
   "source": "gn-supply",
   "source_name": "Google News – Fournisseurs critiques de l'aviation",
@@ -3622,6 +3658,18 @@
   "summary": "Amadeus fixes booking system vulnerability amid airline data breaches NST Online",
   "published": "2026-11-01T07:00:00Z",
   "collected": "2026-11-28T03:48:38Z"
+ },
+ {
+  "id": "b6f4dc6808794765",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Qantas among multiple major airlines affected by data breach - 7NEWS",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeFNVX0NJY21XUENQeDl3TlBQeWtOMXJFQ3d5cmw0YkZQXzJFaUpVd21sTkRxMk5ld0RQdVFMc2RjT1JuRWpPS2psdTZCRmw4QlNuV2ZWbmJnRS1rUlNDeXdudFo1cm1aR1h3LXUxNzFjazAzaENyN2VMZnRJYkoycFpySkEwXzdwZV8xMkRoM0w3YlM1azlBbVF5d0ZaeHN5MGIwQXNfREU2c193SWtsWld0X3dxNl9aYzJqYWdNell1UDI1Ql9ya3l3bzNCR25uZmpqRzFrLS1yUQ?oc=5",
+  "summary": "Qantas among multiple major airlines affected by data breach 7NEWS",
+  "published": "2026-11-01T07:00:00Z",
+  "collected": "2026-12-01T19:47:47Z"
  },
  {
   "id": "1b7764ed9c5ae724",
@@ -5364,6 +5412,18 @@
   "collected": "2026-11-23T11:05:37Z"
  },
  {
+  "id": "dbecf6e52ec0a2ad",
+  "source": "gn-gouv-lu-aviation",
+  "source_name": "Google News – gouvernement.lu (DAC, aviation)",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Centres Aéro-médicaux et Médecins agréés pour examens aéro-médicaux - Le gouvernement luxembourgeois",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc3hNYjBUdi0xRUl0V00tRnF1Sy1yTUNPcXNOLWVqQzRoX3RZeGZ0WW0wZTg2dUxOVjBnQ0ZpTVhDZnRaUWlFekFGUWtoNnFSdXpDU2ZqSVNtZFk5eHRhUXdxVUZCQ1lxNmZlV3FpUnhvV1VuTWhGaWFPNDBRQkJFS25QR1R2SnhXclRZS0NVSGMxd3dVREhNX3ZITjNsWnAwY3c?oc=5",
+  "summary": "Centres Aéro-médicaux et Médecins agréés pour examens aéro-médicaux Le gouvernement luxembourgeois",
+  "published": "2026-08-12T07:00:00Z",
+  "collected": "2026-12-01T19:47:47Z"
+ },
+ {
   "id": "d7d7d3bf4dfedf00",
   "source": "gn-lu-acteurs",
   "source_name": "Google News – Acteurs aviation luxembourgeois",
@@ -5518,29 +5578,5 @@
   "summary": "Civilian Medevac Crash Likely Caused By Military GPS Jamming Exercise Jalopnik",
   "published": "2026-08-05T07:00:00Z",
   "collected": "2026-11-24T12:50:28Z"
- },
- {
-  "id": "1e322a06f6c17a08",
-  "source": "gn-gnss",
-  "source_name": "Google News – Brouillage et spoofing GNSS",
-  "category": "Menace",
-  "zone": "INT",
-  "title": "Our enemies found a weakness in essential technology. We must fix it … fast - Fox News",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZkw3Wl9PNTFNMVl3cktiZDQ5c25XOXdUbExRa2h0UUc3cU05UXU4aW5UbFhkMFdSd3F1QlhZV1dOeDgtcWczd3pJanpmTldUbkNOOTh0S1VyMTBfOWw0QUwxWVZZQW9mUXp1TmRQdTk4TTJudmNyUEtwNW9SY24xcnhMdExWaWhGcXAwYTNYM2tWSknSAZgBQVVfeXFMTmR4QzRCcUlWanYtWWRCWmtVcU5rNG4ydDNGTDN2Q0N3QmdNNE1YNzJKV19MeXZWQmV6amdkaVlRTU5rN1ZwLWcwRHlTZ081akZTYWdVUVNSWEt3MEVjV0pSbm5QRDNNVENKa0V4X3dPZnNrZ3k0amNpTm5iRWZFZFE0enIybUpNaHpMWXdlUmVNNjR5azR5ODk?oc=5",
-  "summary": "Our enemies found a weakness in essential technology. We must fix it … fast Fox News",
-  "published": "2026-08-03T07:00:00Z",
-  "collected": "2026-11-24T03:47:48Z"
- },
- {
-  "id": "500a7db787f80984",
-  "source": "gn-gnss",
-  "source_name": "Google News – Brouillage et spoofing GNSS",
-  "category": "Menace",
-  "zone": "INT",
-  "title": "It Appears That the US Military Accidentally Killed Everybody on Board a Civilian Medevac Flight in New Mexico - Futurism",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMWdhaFdYeGRONFhJSkFiWTRVNGo2OGNpakc3Z2N4R25IdEYwNGVOQ2h3ajUyYlNiczc1Ty1FUldodE1jUDRXLXhpZFIxS01TZ0lIcnpiY3RNWjFjV1FLNlFHRDFIVUVlZURzZXdhamYtWThEQzd6N3JwV3Y2Z04zaDR1bE5taFNi?oc=5",
-  "summary": "It Appears That the US Military Accidentally Killed Everybody on Board a Civilian Medevac Flight in New Mexico Futurism",
-  "published": "2026-08-03T07:00:00Z",
-  "collected": "2026-11-24T03:47:48Z"
  }
 ]
