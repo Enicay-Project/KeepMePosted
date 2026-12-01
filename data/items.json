@@ -1,5 +1,65 @@
 [
  {
+  "id": "0e07dc3066477d80",
+  "source": "easa-news",
+  "source_name": "EASA – Actualités",
+  "category": "Réglementation",
+  "zone": "EU",
+  "title": "EASA published Revision from November 2026 of the Easy Access Rules for Air Traffic Controllers’ Licensing and Certification",
+  "link": "https://www.easa.europa.eu/en/newsroom-and-events/news/easa-published-revision-november-2026-easy-access-rules-air-traffic-controllers-licensing-and",
+  "summary": "",
+  "published": "2026-12-01T03:48:27Z",
+  "collected": "2026-12-01T03:48:27Z"
+ },
+ {
+  "id": "991d52a63eac527f",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Un avion Londres-Milan fait une escale imprévue au Findel en raison d’un passager perturbateur - Virgule.lu",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaEFVTEhSVzU1UzFnM3JnVFlqdnduMGluczBsMHpDQzJPWmFvMW5RRE9kZTIyemkzQWQxX0F3UkZBZmNQd1NkZlQ2TWdnVDZTS09tbGJTZEIwX3VXRUF6LUZSZFlDWm9FN05kWEExSVdUOFNpdWNPTVk0R0pTZHFnRnU0bldyTFd0Y2VTMHM5eGMtWHROVllVSGxIM3A1dmVrRGkyMXEtMzY1SlNRTWt6bDBxQlczNk8zcVY3Rmdtb0k4aE5vaTVvNDN0cExfenVsTFVYODA2TkRtUQ?oc=5",
+  "summary": "Un avion Londres-Milan fait une escale imprévue au Findel en raison d’un passager perturbateur Virgule.lu",
+  "published": "2026-11-30T22:31:56Z",
+  "collected": "2026-12-01T03:48:27Z"
+ },
+ {
+  "id": "277bba8a9a3d7413",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Une personne arrêtée: Des locaux de la police au Findel ont été la cible d'une tentative de cambriolage - RTL Lëtzebuerg",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOT2FxSldySjlxeEdlaWhfWjVHdUdhOEhZcUtWQXJwT0FxUjhkSzB5RXFvLXNsY2V6d1E2YVp1Sm54YUZrNDZxd3dYMWNuSGZ2TWY4b2FNOXBXamJkYlJKSk45bENDZmVTNy1LWEZfOEQwOUZSX1RPUk1mQk81VmtraDlxeG0yalhONktWV1JNb3A5RS1tWkpyRGRVSjZfUEd0LXRZbTYyeHJ1T2cwNU5ORTB3NHlGbm1WUDV5TGFHbElCVXliVGV3?oc=5",
+  "summary": "Une personne arrêtée: Des locaux de la police au Findel ont été la cible d'une tentative de cambriolage RTL Lëtzebuerg",
+  "published": "2026-11-30T13:59:00Z",
+  "collected": "2026-12-01T03:48:27Z"
+ },
+ {
+  "id": "dc101658fe2865d9",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Tentative d'infractions dans les locaux de la police au Findel - Lequotidien",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR3RIVlRvTGZuM3A5NzUwdnltcVZ1Sm4wVDBsQTU1dVZqVnZVa0JUY2M3UEpzMzhKcDlaTWF2eVNKNHVaZGI5TWk0dk83cmFnM21UVzRFbXpqREpYNC1pVkJsQ0lfRHdWN3VQNm1KQnN4TGFRejBmUGpCXy1HWmRvdkw4R28wNTF3cFJnSjJlRmUzRlFZbFpyOUN1ZXU4Wjg4MU5IUVpMbWZLWkQzNlFDWg?oc=5",
+  "summary": "Tentative d'infractions dans les locaux de la police au Findel Lequotidien",
+  "published": "2026-11-30T12:46:06Z",
+  "collected": "2026-12-01T03:48:27Z"
+ },
+ {
+  "id": "70ade3d48d06a69c",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Un avion atterrit en urgence en Findel - Lequotidien",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNakRfamt1dl9uYkVuYVVWLWt2NnBVTWpIRG5LQzE1U2NxOGdfNjNHU1pHQ0N3LWJ0LWh0MkEtdzVMbnR1b3VBeEYzZnBFVWptb29HMmhLV2dkaC15SU9OVFJsdmhRaDVwTHgtQV9GNE13NFp5NTF3TUFDWThnY3pzb05GVWdnWE9tNlA1MjUxZjloZw?oc=5",
+  "summary": "Un avion atterrit en urgence en Findel Lequotidien",
+  "published": "2026-11-30T12:38:38Z",
+  "collected": "2026-12-01T03:48:27Z"
+ },
+ {
   "id": "eb56cde42c801881",
   "source": "gn-lu-acteurs",
   "source_name": "Google News – Acteurs aviation luxembourgeois",
@@ -382,6 +442,18 @@
   "summary": "Luxair : cette capitale européenne au charme médiéval sera bientôt accessible en vol direct Actu.fr",
   "published": "2026-11-25T06:02:01Z",
   "collected": "2026-11-25T11:37:45Z"
+ },
+ {
+  "id": "c24477b12e84fecc",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Luxair relie Luxembourg et Riga par des vols directs en 2027 - KarloBag.eu",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUTFwc3hQVGJQc0xIQy1wWFdQanU0eXlHbU1DYWt1UFpFRHlaRWE2elhOLVhSZnVGVUdoYnNJelBzUFZld3h0MVZuR2Y2M1lIdjdsTjcyVEVvUWJVVEhyS1NpRTJWRm5XT01FOXBZZzJuNGs4NHR3Y0pwUFc2blFEdG1NYXJiZHFFeXlZV3BJN3FteXA0bWZtNHM2cmwtTTQ4akNYR1lBaGpxUDVLa05WVXZxVUkwNDRSNWc?oc=5",
+  "summary": "Luxair relie Luxembourg et Riga par des vols directs en 2027 KarloBag.eu",
+  "published": "2026-11-25T05:37:29Z",
+  "collected": "2026-12-01T03:48:27Z"
  },
  {
   "id": "652b7a2833f08a09",
@@ -2052,6 +2124,18 @@
   "collected": "2026-11-22T10:08:41Z"
  },
  {
+  "id": "302394120dd2787b",
+  "source": "gn-nis2-lu",
+  "source_name": "Google News – NIS2 au Luxembourg",
+  "category": "Réglementation",
+  "zone": "LU",
+  "title": "Cybersécurité et transition énergétique : menaces et NIS2 - Wavestone",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxON3JUNUsyb05PNkJFRzVUUmx3cTRjUER4UmRONmRZbTE5RUxBX0NWVnFGd2dXdm5fcm1Pbm1BN2lXcGdPMURzeGp2MlE3M3lacmJaM09QSEZiTlhMLWl2UzduUVNBdlRoYlMtNFZWM3RTQ1FNZnF0U1JZZzIwbFpDS0M0UG9zX25WMTgtRzI5S3pFX3dMRDc3SnY0cGg1Ujlaa1BJN29KNmdBSFNUV2VHV1R4RElicklqYjE4R1BTbzU1TU9Fb3BQWHRB?oc=5",
+  "summary": "Cybersécurité et transition énergétique : menaces et NIS2 Wavestone",
+  "published": "2026-11-16T08:00:00Z",
+  "collected": "2026-12-01T03:48:27Z"
+ },
+ {
   "id": "c504a22d9d5d1f20",
   "source": "gn-supply",
   "source_name": "Google News – Fournisseurs critiques de l'aviation",
@@ -2482,6 +2566,18 @@
   "summary": "Luxair prévoit des perturbations sur ses vols vers l'Espagne et le Portugal L'essentiel",
   "published": "2026-11-10T08:00:00Z",
   "collected": "2026-11-27T11:15:59Z"
+ },
+ {
+  "id": "28a1ea3e5b5ed1e2",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Amadeus breach compromises 116,000 Finnair bookings - Cybernews",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SU1BMbWFCRU5lQlVkU0Z1ZjJWU1BMWGhuSVVtRndiUkRLTl9rdVFHcE9jNmlQcE1SVUt6X21qNmMzeklwbHlfLUFhcFY3aVRaSG9UcjExX0FDNFo2RUpob0RRQUNrZGlxdnR1NXpBczFRX21aQndz?oc=5",
+  "summary": "Amadeus breach compromises 116,000 Finnair bookings Cybernews",
+  "published": "2026-11-10T08:00:00Z",
+  "collected": "2026-12-01T03:48:27Z"
  },
  {
   "id": "8cada7467f665e0b",
@@ -5158,6 +5254,18 @@
   "summary": "Prêts pour New York? Billets, durée et trajet depuis le Findel Paperjam News",
   "published": "2026-08-25T07:00:00Z",
   "collected": "2026-11-26T03:47:46Z"
+ },
+ {
+  "id": "70ec0aad4a494beb",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Bulgaria neutralizes GPS jammer that suppressed Sofia Airport signals - AeroTime",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSV9ia0FpZFRGQkVpU095aWdzRHA0RE94M1Y2dm9Nb3VYazJ5UXc2ellyMmhvbnNNYi1wMnVKd1U0NW42TV9NaXlJSGp6S0FrcDQxeHpSYzN2b3FpNVh6UkpTZ3FEY0J0ZE8xRW1rMi1JMXQtRmRyQ3JBTm94VXhvUXU0NjJJeXPSAYwBQVVfeXFMUHFXS3VvcE5TYzNCcTB0Yl9jZzRmWUQzUWtoYl8wM3RyX19qaGh2aGVBbW94Y2QwdFhOdlVLNm0yYmh6Z01SaFliVlVtZU82MS1VV0xlMm5oSW4tajFHeGhzcVN3VXRSYjhFSVowaW9fWDhfSUxERlZIdklISzYtLVdsMEZuaTJXWGRqSTA?oc=5",
+  "summary": "Bulgaria neutralizes GPS jammer that suppressed Sofia Airport signals AeroTime",
+  "published": "2026-08-24T07:00:00Z",
+  "collected": "2026-12-01T03:48:27Z"
  },
  {
   "id": "57e81f8f2752bf7a",

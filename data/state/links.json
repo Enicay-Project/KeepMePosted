@@ -5,6 +5,7 @@
 "https://www.easa.europa.eu/en/newsroom-and-events/news/easa-and-eurocontrol-joint-air-traffic-controller-competency-based-training-and-assessment-cbta",
 "https://www.easa.europa.eu/en/newsroom-and-events/news/easa-further-improves-refueleu-aviation-reporting-version-3-sustainability-portal",
 "https://www.easa.europa.eu/en/newsroom-and-events/news/easa-provides-complete-easy-access-rules-publication-history-xml",
+"https://www.easa.europa.eu/en/newsroom-and-events/news/easa-published-revision-november-2026-easy-access-rules-air-traffic-controllers-licensing-and",
 "https://www.easa.europa.eu/en/newsroom-and-events/news/easa-publishes-annual-safety-review-2026",
 "https://www.easa.europa.eu/en/newsroom-and-events/news/easa-publishes-easy-access-rules-cs-etso-amendment-17",
 "https://www.easa.europa.eu/en/newsroom-and-events/news/easa-publishes-new-revision-easy-access-rules-aircrew",
@@ -15,7 +16,7 @@
 "https://www.easa.europa.eu/en/newsroom-and-events/news/sunny-swift-threat-and-error-management-part-1",
 "https://www.easa.europa.eu/en/newsroom-and-events/news/updated-guidance-organisations-using-easa-organisation-approval-tool"
 ],
-"raw_links": 1308,
+"raw_links": 1310,
 "matched": 12
 },
 "easa-press": {
@@ -39,7 +40,7 @@
 "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/norways-civil-aviation-authority-and-european-union-aviation-safety-agency-easa-unite-zerac25-power",
 "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/thibauld-jongen-appointed-easa-certification-director"
 ],
-"raw_links": 1310,
+"raw_links": 1312,
 "matched": 12
 },
 "easa-npa": {
@@ -97,7 +98,7 @@
 "https://www.easa.europa.eu/en/document-library/notices-of-proposed-amendment/npa-2026-02",
 "https://www.easa.europa.eu/en/document-library/notices-of-proposed-amendment/npa-2026-03"
 ],
-"raw_links": 1558,
+"raw_links": 1560,
 "matched": 50
 },
 "easa-decisions": {
@@ -155,7 +156,7 @@
 "https://www.easa.europa.eu/en/document-library/agency-decisions/executive-activities",
 "https://www.easa.europa.eu/en/document-library/agency-decisions/finance-and-business-activities"
 ],
-"raw_links": 1479,
+"raw_links": 1481,
 "matched": 49
 },
 "enisa-news": {
