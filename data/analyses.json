@@ -6473,5 +6473,108 @@
   "action": "Lire",
   "pourquoi": "Exemple rare de brouilleur localisé et neutralisé au sol, à côté des brouillages venus de la mer.",
   "analysed_at": "2026-12-01T03:50:22Z"
+ },
+ "5c0e77b602142a7a": {
+  "resume": "Virgule.lu revient sur l'opération « Umbria », au cours de laquelle 506 kg de cocaïne ont été interceptés au Findel et remplacés par du sable pour remonter la filière. Il s'agit d'une enquête judiciaire et douanière.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 30,
+  "action": "Lire",
+  "pourquoi": "Sûreté et criminalité organisée à l'aéroport, sans volet cyber apparent ; utile comme rappel des menaces internes sur la chaîne fret.",
+  "analysed_at": "2026-12-02T03:51:27Z"
+ },
+ "7f032bf843dfff47": {
+  "resume": "Flightradar24 signale une forte hausse des brouillages et usurpations GPS dans la région de la mer Baltique. Les données confirment la tendance observée depuis plusieurs mois.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [
+   "IS.I.OR.205"
+  ],
+  "perimetre": "Entités",
+  "score": 45,
+  "action": "Suivre",
+  "pourquoi": "Les opérateurs luxembourgeois desservant la Baltique (Luxair, Cargolux) sont exposés ; risque à intégrer dans leur appréciation des risques Part-IS.",
+  "doublon_de": "aeadc89a7aa8d7eb",
+  "analysed_at": "2026-12-02T03:51:27Z"
+ },
+ "10d5ee167ef81a90": {
+  "resume": "Des dizaines d'avions ont été perturbés par un brouillage GPS présumé autour de Schiphol, avec une source possible en mer au nord de Texel.",
+  "tags": [
+   "GNSS",
+   "Menace",
+   "Incident"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 55,
+  "action": "Suivre",
+  "pourquoi": "Même événement que l'article AeroTime déjà analysé.",
+  "doublon_de": "c4cd91df0e38d630",
+  "analysed_at": "2026-12-02T03:51:27Z"
+ },
+ "14c8c86b3fd81c5c": {
+  "resume": "GPS World rapporte le brouillage GPS présumé au-dessus des Pays-Bas qui a affecté des dizaines d'avions à l'approche de Schiphol.",
+  "tags": [
+   "GNSS",
+   "Menace",
+   "Incident"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 55,
+  "action": "Suivre",
+  "pourquoi": "Même événement que l'article AeroTime déjà analysé.",
+  "doublon_de": "c4cd91df0e38d630",
+  "analysed_at": "2026-12-02T03:51:27Z"
+ },
+ "9f726c02236034e5": {
+  "resume": "Article juridique de Legal 500 présentant les obligations de sécurité de l'information imposées par Part-IS aux organismes de l'aviation civile. Contenu de vulgarisation, sans élément réglementaire nouveau.",
+  "tags": [
+   "Part-IS",
+   "Réglementation"
+  ],
+  "exigences": [
+   "IS.I.OR.200"
+  ],
+  "perimetre": "Les deux",
+  "score": 40,
+  "action": "Lire",
+  "pourquoi": "Support de sensibilisation possible pour les entités supervisées ; pas de changement du texte.",
+  "analysed_at": "2026-12-02T03:51:27Z"
+ },
+ "b6f4dc6808794765": {
+  "resume": "Qantas figure parmi plusieurs grandes compagnies touchées par une fuite de données clients. Le titre seul ne précise ni le fournisseur ni la date de l'incident, possiblement la campagne de 2025 visant des plateformes CRM.",
+  "tags": [
+   "Incident",
+   "Fournisseur",
+   "Supply chain"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 45,
+  "action": "Suivre",
+  "pourquoi": "Si un fournisseur commun est en cause, les compagnies luxembourgeoises pourraient être concernées ; aucun lien établi à ce stade.",
+  "analysed_at": "2026-12-02T03:51:27Z"
+ },
+ "dbecf6e52ec0a2ad": {
+  "resume": "Page du gouvernement listant les centres aéro-médicaux et médecins agréés pour les examens aéro-médicaux.",
+  "tags": [
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 5,
+  "action": "Rien",
+  "pourquoi": "Page administrative sans lien avec la sécurité de l'information.",
+  "doublon_de": "89a80f82348ff26d",
+  "analysed_at": "2026-12-02T03:51:27Z"
  }
 }

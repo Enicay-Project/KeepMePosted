@@ -276,5 +276,31 @@
     "note": "Position de l'EASA sur l'IA."
    }
   ]
+ },
+ "2026-12-02": {
+  "date": "2026-12-02",
+  "synthese": "Journée calme : rien de nouveau sur Part-IS, NIS2 ni la transposition luxembourgeoise. Le brouillage GNSS reste le fil rouge, avec une hausse marquée en mer Baltique selon Flightradar24 et deux nouveaux articles sur l'épisode de Schiphol. Une fuite de données touchant plusieurs compagnies, dont Qantas, est à surveiller pour identifier un éventuel fournisseur commun. Au Findel, l'opération antidrogue « Umbria » relève de la sûreté, pas du cyber.",
+  "une": [
+   {
+    "id": "7f032bf843dfff47",
+    "note": "Hausse du brouillage en Baltique : à rappeler aux opérateurs LU dans leur analyse de risques."
+   },
+   {
+    "id": "b6f4dc6808794765",
+    "note": "Fuite multi-compagnies : identifier le fournisseur en cause avant toute alerte."
+   },
+   {
+    "id": "9f726c02236034e5",
+    "note": "Bonne synthèse Part-IS, réutilisable pour sensibiliser les entités."
+   },
+   {
+    "id": "5c0e77b602142a7a",
+    "note": "Sûreté fret au Findel : contexte, pas d'action cyber."
+   },
+   {
+    "id": "c4cd91df0e38d630",
+    "note": "Schiphol : deux nouveaux articles, source possible en mer au nord de Texel."
+   }
+  ]
  }
 }
