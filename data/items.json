@@ -2112,6 +2112,18 @@
   "collected": "2026-11-24T03:47:48Z"
  },
  {
+  "id": "10d5ee167ef81a90",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Suspected GPS jamming disrupts dozens of aircraft around Schiphol, with a possible source at sea north of Texel - Dealroom",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTFVhRE4zM2phVGlvVVlFQktMUTRfYUJiNDhYYVdrRkJSdXVHeEwydnRHTnRoUGZUb1N3QjY4d2p6TUs1MDlxcnFmQUxrc1B1cHJ3QnlUMFF5RWhxQmdDcVU4amJkSldsSXFCT3dfc00zdzZOclRIMEpZR2g1SjhkTm1jdzdISHFjQnE5OE8xeXBfYUpZa1l4RGxYYWhqY1FsQ2wtemJBMlF3b2prZVVNNmpOTERBdF9mVHA3dmluaTFBbnNYRGw0QjBLMGlubWUtYnAyNTlzQWhXU0N5?oc=5",
+  "summary": "Suspected GPS jamming disrupts dozens of aircraft around Schiphol, with a possible source at sea north of Texel Dealroom",
+  "published": "2026-11-16T10:25:24Z",
+  "collected": "2026-12-02T03:48:40Z"
+ },
+ {
   "id": "92035ee2ffd7ee80",
   "source": "gn-supply",
   "source_name": "Google News – Fournisseurs critiques de l'aviation",
@@ -3238,6 +3250,18 @@
   "summary": "Malaysia Airlines says customer data may be hit in Amadeus breach The Bangladesh Monitor",
   "published": "2026-11-02T11:15:10Z",
   "collected": "2026-11-21T03:13:53Z"
+ },
+ {
+  "id": "9f726c02236034e5",
+  "source": "gn-partis",
+  "source_name": "Google News – Part-IS et cybersécurité aviation",
+  "category": "Réglementation",
+  "zone": "INT",
+  "title": "Civil Aviation Cybersecurity: EASA Part-IS Sets New Information Security Obligations - Legal 500",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUjNyRzRScWZadjNVVjhDRmdnMU5jSzlfdjdtRnRCalBaWnBsaGxhSW9mNmplWnNveUxPajlmUzRuMF84VnNhN2ZUUVZ6T0MtQjRyWHVLMVNENHF3V2tROFhUMUR0b21IaDZjdmp3N1R2alhTYk5jSFFvWUpFZE5pSXoxc0RZZHpxeG1aVEJQNTRILVdsWHlQMXk4UlVJVUF6aGdCeHlBZkxod01rNjViaWdwemRQaHZPNXFoVVlPU0luT1JOUWFDZ3hfdjkxWGxPc3NjTEc4RHB5OG1zQ3Jr?oc=5",
+  "summary": "Civil Aviation Cybersecurity: EASA Part-IS Sets New Information Security Obligations Legal 500",
+  "published": "2026-11-02T08:58:11Z",
+  "collected": "2026-12-02T03:48:40Z"
  },
  {
   "id": "91fb31b4ae952e09",
