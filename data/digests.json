@@ -302,5 +302,31 @@
     "note": "Schiphol : deux nouveaux articles, source possible en mer au nord de Texel."
    }
   ]
+ },
+ "2026-12-03": {
+  "date": "2026-12-03",
+  "synthese": "Rien à signaler pour Part-IS, NIS2 ou le projet de loi 8364 : aucune action requise aujourd'hui. Le seul nouvel élément luxembourgeois est la présentation par la CNPD de ses outils DAAZ et LEONORA, à parcourir pour la culture conformité. Le brouillage GNSS reste la menace de fond, avec un nouvel article sur la frégate russe soupçonnée au Royaume-Uni et la hausse en Baltique relevée hier.",
+  "une": [
+   {
+    "id": "091c539baedcb198",
+    "note": "Outils CNPD : à parcourir, sans action Part-IS."
+   },
+   {
+    "id": "7f032bf843dfff47",
+    "note": "Hausse du brouillage en Baltique : à rappeler aux opérateurs LU dans leur analyse de risques."
+   },
+   {
+    "id": "ded066a30cf62d47",
+    "note": "Frégate russe et brouillage au Royaume-Uni : nouvel article, sujet déjà suivi."
+   },
+   {
+    "id": "b6f4dc6808794765",
+    "note": "Fuite multi-compagnies (Qantas) : fournisseur commun toujours à identifier."
+   },
+   {
+    "id": "9f726c02236034e5",
+    "note": "Synthèse Part-IS de Legal 500, réutilisable pour sensibiliser les entités."
+   }
+  ]
  }
 }

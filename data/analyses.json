@@ -6576,5 +6576,57 @@
   "pourquoi": "Page administrative sans lien avec la sécurité de l'information.",
   "doublon_de": "89a80f82348ff26d",
   "analysed_at": "2026-12-02T03:51:27Z"
+ },
+ "091c539baedcb198": {
+  "resume": "La CNPD a présenté deux de ses outils, DAAZ et LEONORA, lors d'un atelier international organisé par byRisk. Seul le titre est disponible ; il s'agit vraisemblablement d'outils d'accompagnement à la conformité en protection des données.",
+  "tags": [
+   "Acteur LU",
+   "Gouvernance"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 25,
+  "action": "Lire",
+  "pourquoi": "Outils de l'autorité luxembourgeoise de protection des données, potentiellement utiles aux entités pour articuler RGPD et gestion des risques ; pas de lien direct avec Part-IS.",
+  "analysed_at": "2026-12-03T03:48:33Z"
+ },
+ "aa3b30a1657985ea": {
+  "resume": "Une frégate russe est soupçonnée d'avoir brouillé le GPS de vols britanniques. Même sujet que l'article déjà suivi sur le navire russe et le brouillage au Royaume-Uni.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 45,
+  "action": "Suivre",
+  "pourquoi": "Doublon d'un sujet déjà analysé.",
+  "doublon_de": "ded066a30cf62d47",
+  "analysed_at": "2026-12-03T03:48:33Z"
+ },
+ "68275eff14fb248a": {
+  "resume": "Page de catégorie d'OpsGroup regroupant ses articles sur le spoofing GNSS en 2026. Ce n'est pas une actualité en soi, mais une ressource opérationnelle de référence pour les équipages et opérateurs.",
+  "tags": [
+   "GNSS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 20,
+  "action": "Rien",
+  "pourquoi": "Ressource de fond déjà connue des opérateurs, sans élément nouveau.",
+  "analysed_at": "2026-12-03T03:48:33Z"
+ },
+ "27ee77700cef584f": {
+  "resume": "Page « Foire aux questions » du site gouvernemental, remontée par la recherche sur l'aviation.",
+  "tags": [
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 5,
+  "action": "Rien",
+  "pourquoi": "Page générique sans lien avec la sécurité de l'information.",
+  "analysed_at": "2026-12-03T03:48:33Z"
  }
 }
