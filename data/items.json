@@ -1,5 +1,17 @@
 [
  {
+  "id": "091c539baedcb198",
+  "source": "cnpd",
+  "source_name": "CNPD – Actualités",
+  "category": "Réglementation",
+  "zone": "LU",
+  "title": "La CNPD présente DAAZ et LEONORA lors de l’atelier international byRisk",
+  "link": "https://cnpd.public.lu/fr/actualites/international/2026/11/byrisk.html",
+  "summary": "",
+  "published": "2026-12-03T00:56:54Z",
+  "collected": "2026-12-03T00:56:54Z"
+ },
+ {
   "id": "5c0e77b602142a7a",
   "source": "gn-lu-acteurs",
   "source_name": "Google News – Acteurs aviation luxembourgeois",
@@ -346,6 +358,18 @@
   "summary": "Russian frigate suspected of jamming GPS on 140 flights from Britain — Anadolu Agency UA.NEWS",
   "published": "2026-11-25T12:11:58Z",
   "collected": "2026-11-26T03:47:46Z"
+ },
+ {
+  "id": "aa3b30a1657985ea",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Russian frigate suspected of jamming GPS on UK flights - UA.NEWS",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNGxDaFlHdlM3QnNkcEczUHdrMHVlSnZTZlNGbGxWUVdJRFlFd2VvQzVRb2dWc25CYjBWUUlMVkppLTdpRTVWdU1BX01adXFvZkxtTTc2YnA1ZC11UXhpUVh2TjNxbTFkU1o5ZjMyOXhfRVZpNzRmMXRwaEhBZEZ1c3A3UFJBQllfU0x5TndpOUdKaGVnYWtudG0zZ3lqSXlUc3VQdHdSOTU5RlR6OVQ0WVhTMEcyYU5nSzhjdw?oc=5",
+  "summary": "Russian frigate suspected of jamming GPS on UK flights UA.NEWS",
+  "published": "2026-11-25T12:11:58Z",
+  "collected": "2026-12-03T00:56:54Z"
  },
  {
   "id": "ce4f5ecf3b50f2ae",
@@ -4092,6 +4116,18 @@
   "collected": "2026-11-24T03:47:48Z"
  },
  {
+  "id": "68275eff14fb248a",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Tag: spoofing - International Ops 2026 - OpsGroup",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kb1pPWVpOcVNDWWxQYktCeGszc0hZVm5feldmalN6SW5DNHJaTE1kZUdIQUxhU01RYnlMZ1Z2TnNSXzBDTWJRVmx6bFFzOTRvWHMxMmhDNFZuUV8tcTN4a0tnUlJnZw?oc=5",
+  "summary": "Tag: spoofing - International Ops 2026 OpsGroup",
+  "published": "2026-10-26T07:00:00Z",
+  "collected": "2026-12-03T00:56:54Z"
+ },
+ {
   "id": "ebabc353aa93b308",
   "source": "gn-supply",
   "source_name": "Google News – Fournisseurs critiques de l'aviation",
@@ -5146,6 +5182,18 @@
   "summary": "Catégorie Spécifique Le gouvernement luxembourgeois",
   "published": "2026-09-04T07:00:00Z",
   "collected": "2026-11-28T03:48:38Z"
+ },
+ {
+  "id": "27ee77700cef584f",
+  "source": "gn-gouv-lu-aviation",
+  "source_name": "Google News – gouvernement.lu (DAC, aviation)",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Foire Aux Questions - Le gouvernement luxembourgeois",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UMG9TX2hwdXJpanNpV1B1TEZHd3lvYkJmbzBMcXFrb3ZSazZnWmdnRVI3SGdfd2d0S1FvSnV3cWJIcm9BaW5UUkhlT1ExNEZSVXhrX0Ryd3pMcHgwT1diaFlHWQ?oc=5",
+  "summary": "Foire Aux Questions Le gouvernement luxembourgeois",
+  "published": "2026-09-04T07:00:00Z",
+  "collected": "2026-12-03T00:56:54Z"
  },
  {
   "id": "85a7e7754fb67178",
