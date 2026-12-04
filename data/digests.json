@@ -328,5 +328,31 @@
     "note": "Synthèse Part-IS de Legal 500, réutilisable pour sensibiliser les entités."
    }
   ]
+ },
+ "2026-12-04": {
+  "date": "2026-12-04",
+  "synthese": "Aucune action urgente : rien de nouveau sur Part-IS, NIS2 ou le projet de loi 8364. L'élément le plus utile est l'accession de l'ENISA au rang de « Top-Level Root » du programme CVE, qui renforce la gestion européenne des vulnérabilités ; à noter aussi Cyviation, désormais autorité CVE pour l'aviation. Côté gouvernance, l'entretien avec le CSO d'Airbus nourrit la réflexion sur le rôle du responsable Part-IS. Correction technique : le site du CIRCL a changé le format de ses adresses, ce qui avait fait remonter 81 anciens rapports ; ils ont été retirés et la collecte corrigée.",
+  "une": [
+   {
+    "id": "8aa6a38e2d4e7d35",
+    "note": "ENISA racine CVE : à lire, impact sur la veille vulnérabilités (art. 12 NIS2)."
+   },
+   {
+    "id": "e8ae5bbb0a16327e",
+    "note": "Cyviation CNA : future source d'avis aviation, à ajouter si elle publie un flux."
+   },
+   {
+    "id": "40bad18be2db30e0",
+    "note": "Gouvernance sécurité chez Airbus : à lire pour le rôle du responsable Part-IS."
+   },
+   {
+    "id": "10e0306c13e7f666",
+    "note": "Enquête EASA sur l'éthique de l'IA : contexte, pas d'action."
+   },
+   {
+    "id": "7f032bf843dfff47",
+    "note": "Brouillage en Baltique : toujours à rappeler aux opérateurs LU."
+   }
+  ]
  }
 }

@@ -6628,5 +6628,121 @@
   "action": "Rien",
   "pourquoi": "Page générique sans lien avec la sécurité de l'information.",
   "analysed_at": "2026-12-03T03:48:33Z"
+ },
+ "10e0306c13e7f666": {
+  "resume": "L'EASA lance une enquête auprès des passagers sur l'éthique de l'intelligence artificielle dans l'aviation. Elle s'inscrit dans les travaux de l'Agence sur sa feuille de route IA.",
+  "tags": [
+   "Réglementation",
+   "Gouvernance",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 30,
+  "action": "Lire",
+  "pourquoi": "Volet IA de l'EASA, à suivre de loin pour l'articulation future avec l'AI Act ; pas d'impact Part-IS immédiat.",
+  "doublon_de": "56ef68fdf33fe3aa",
+  "analysed_at": "2026-12-04T03:48:17Z"
+ },
+ "8aa6a38e2d4e7d35": {
+  "resume": "L'ENISA devient « Top-Level Root » du programme mondial CVE, ce qui lui permet de superviser des autorités d'attribution de CVE en Europe. Cela renforce l'autonomie européenne en matière d'identification des vulnérabilités, en lien avec la base européenne EUVD prévue par NIS2.",
+  "tags": [
+   "NIS2",
+   "Vulnérabilité",
+   "Gouvernance"
+  ],
+  "exigences": [
+   "IS.I.OR.205"
+  ],
+  "perimetre": "Les deux",
+  "score": 55,
+  "action": "Lire",
+  "pourquoi": "Change le paysage de la gestion des vulnérabilités en Europe (art. 12 NIS2) ; utile pour la veille vulnérabilités de la DAC et des entités.",
+  "analysed_at": "2026-12-04T03:48:17Z"
+ },
+ "ee59c2ee48e5b644": {
+  "resume": "La police a mené des contrôles d'alcoolémie auprès des pilotes et du personnel de bord au Findel. Il s'agit d'une opération de sécurité des vols, sans volet cyber.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 15,
+  "action": "Rien",
+  "pourquoi": "Sécurité opérationnelle hors périmètre Part-IS.",
+  "analysed_at": "2026-12-04T03:48:17Z"
+ },
+ "86faaa337af8829f": {
+  "resume": "L'essentiel relate les mêmes alcootests menés par la police auprès des équipages au Findel.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 15,
+  "action": "Rien",
+  "pourquoi": "Même opération que l'article Virgule.lu.",
+  "doublon_de": "ee59c2ee48e5b644",
+  "analysed_at": "2026-12-04T03:48:17Z"
+ },
+ "40bad18be2db30e0": {
+  "resume": "Entretien avec Pascal Andrei, responsable sécurité d'Airbus, qui explique pourquoi Airbus a un CSO couvrant sécurité physique et cyber plutôt qu'un CISO. Selon lui, la menace ne se limite plus au cyber et appelle une gouvernance intégrée.",
+  "tags": [
+   "Gouvernance",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.240"
+  ],
+  "perimetre": "Les deux",
+  "score": 40,
+  "action": "Lire",
+  "pourquoi": "Éclairage utile sur la gouvernance de la sécurité chez un constructeur majeur, transposable à la réflexion sur le rôle du responsable Part-IS.",
+  "analysed_at": "2026-12-04T03:48:17Z"
+ },
+ "034334971e62ae68": {
+  "resume": "Le Luxemburger Wort explique comment les pilotes de Luxair atterrissent par brouillard dense, grâce aux procédures et systèmes d'atterrissage aux instruments.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Article opérationnel sans lien avec la sécurité de l'information.",
+  "analysed_at": "2026-12-04T03:48:17Z"
+ },
+ "e8ae5bbb0a16327e": {
+  "resume": "Cyviation, société spécialisée en cybersécurité aéronautique, est autorisée comme autorité d'attribution de CVE (CNA). Elle pourra publier des identifiants de vulnérabilités pour des systèmes avioniques et aéronautiques.",
+  "tags": [
+   "Vulnérabilité",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.205"
+  ],
+  "perimetre": "Les deux",
+  "score": 40,
+  "action": "Suivre",
+  "pourquoi": "Nouvelle source possible d'avis de vulnérabilités propres à l'aviation, à intégrer à la veille si elle publie.",
+  "analysed_at": "2026-12-04T03:48:17Z"
+ },
+ "4ffb23965f4f9b04": {
+  "resume": "Paperjam rapporte une nouvelle fermeture du Findel après des signalements de drones, en septembre.",
+  "tags": [
+   "Drones",
+   "Acteur LU",
+   "Incident"
+  ],
+  "exigences": [],
+  "perimetre": "Les deux",
+  "score": 55,
+  "action": "Suivre",
+  "pourquoi": "Épisode déjà suivi des drones au Findel.",
+  "doublon_de": "c31d3ff2d7bd94c3",
+  "analysed_at": "2026-12-04T03:48:17Z"
  }
 }

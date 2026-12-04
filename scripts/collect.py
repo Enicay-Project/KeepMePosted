@@ -180,7 +180,9 @@ def collect_links(src: dict, state: dict) -> list[dict]:
 
     known = set(state.get("seen", []))
     first_run = not known
-    new = [f for f in found if f["link"] not in known]
+    # Un site peut ajouter ou retirer la barre oblique finale : on compare sans elle.
+    known_norm = {u.rstrip("/") for u in known}
+    new = [f for f in found if f["link"].rstrip("/") not in known_norm]
     state["seen"] = sorted(known | seen_now)[-3000:]
     state["raw_links"], state["matched"] = len(p.links), len(found)
     if not found:  # échantillon pour corriger le motif "match" dans sources.yaml
