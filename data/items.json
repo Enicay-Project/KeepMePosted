@@ -264,6 +264,18 @@
   "collected": "2026-11-30T12:07:14Z"
  },
  {
+  "id": "c6b386f55dd85dee",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "46,000 SIA booking records illegally accessed in Amadeus data breach - Must Share News",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zYVRuVmw3M1A5ZHo2Nm9KaVYtUWp2X0R0MUw1WDluX3U3MXA3dnVpSXNTWWNYNUtaTTBrUGd5SFhOcjZMNzh0U2FOT05vWVpPa2RHQtIBWkFVX3lxTE90bWRTZWFySHBiUm80enpXc2pXekdFelViUWcwRGxxVkFINVpBbF9EYW4tRHNKNVBSbEZrSzlzYTJNMHJPR1pPM1pNWjVVYml3SFdMLTd4dzlvUQ?oc=5",
+  "summary": "46,000 SIA booking records illegally accessed in Amadeus data breach Must Share News",
+  "published": "2026-11-30T04:10:18Z",
+  "collected": "2026-12-05T11:03:54Z"
+ },
+ {
   "id": "8828ffd3ec654424",
   "source": "gn-lu-acteurs",
   "source_name": "Google News – Acteurs aviation luxembourgeois",
@@ -2376,6 +2388,18 @@
   "collected": "2026-12-04T03:29:51Z"
  },
  {
+  "id": "70e472258bdb63b5",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Multiple flights affected by suspected GNSS jamming - Travel Radar",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ01wUE1VWWdpQi1mbWF4b29KM1dCejV3U1laTHVOSDVqeUt5OHBHd2NuelVGMjJsNTJzTFJHaUdvd0VzeEdyVVdPZC1VcG1EVGdZak1nOEljdTktMzhMVXBSbzFTMmVIOGpQMFNPSjh2ZllJeWdMQzJSUlNPNF9TcEdPYw?oc=5",
+  "summary": "Multiple flights affected by suspected GNSS jamming Travel Radar",
+  "published": "2026-11-16T08:00:00Z",
+  "collected": "2026-12-05T11:03:54Z"
+ },
+ {
   "id": "c504a22d9d5d1f20",
   "source": "gn-supply",
   "source_name": "Google News – Fournisseurs critiques de l'aviation",
@@ -2506,6 +2530,18 @@
   "summary": "Caribbean Airlines among at least 8 airlines affected in data breach FOX6 News Milwaukee",
   "published": "2026-11-15T08:00:00Z",
   "collected": "2026-11-27T11:15:59Z"
+ },
+ {
+  "id": "d1f13f53e26b412c",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Dozens of aircraft affected by suspected GPS jamming over The Netherlands - Aviation24.be",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYkhzbUVkUXAxNVNnRnJibWxqVWxSSnJlY3ZjaDEtSGRmbWhNeTZ1azZNWnc0QmpBdEJ4ak41SjdYTzBZa0g0T3hyOVdqNEJVU1ZWZ0d0QnVaSVhKWXBDZERyd1NPTVA3SFJCYUhjRWlOUVByOE51UExydE9JcXk1SmFqaVhJQkpGZnhEZ3NjS3Z5RzRvblZyRHhwTmtVNUdnWi1uVjZEUG1rMWZaRFd3LXkwQmYxQjE4cFMxZ0FYSkJjUkdIbVdGeHFRcm8?oc=5",
+  "summary": "Dozens of aircraft affected by suspected GPS jamming over The Netherlands Aviation24.be",
+  "published": "2026-11-15T08:00:00Z",
+  "collected": "2026-12-05T11:03:54Z"
  },
  {
   "id": "f1a1f83fe0d1d730",
@@ -2964,6 +3000,18 @@
   "collected": "2026-11-21T03:48:10Z"
  },
  {
+  "id": "af8c3bf9f594b841",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Amadeus Security Breach Affects Qantas - Travel Radar",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VLWtMdXloZXA0UWlxbXEwOWNITmFhd2tpbHV0cGJQai1JS19NNVhGX1dUTDdTOU1aVmlvV25hYVJEWXVUdkxGNlhWNW1pazFmcFoyZ0hKbkdrcEc5UngxanlnVTlibS1BZEVvYmxnRW9aUQ?oc=5",
+  "summary": "Amadeus Security Breach Affects Qantas Travel Radar",
+  "published": "2026-11-07T08:00:00Z",
+  "collected": "2026-12-05T11:03:54Z"
+ },
+ {
   "id": "d944d8636ac7cdc7",
   "source": "gn-lu-acteurs",
   "source_name": "Google News – Acteurs aviation luxembourgeois",
@@ -3082,6 +3130,18 @@
   "summary": "Organigramme Le gouvernement luxembourgeois",
   "published": "2026-11-05T08:00:00Z",
   "collected": "2026-11-30T03:48:14Z"
+ },
+ {
+  "id": "e6ba860d122a3db9",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "IT service provider Amadeus confirms data leak in booking information from several international airlines - Aviation.Direct",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNjdaMERISUlzaHFaUzVmUHNFWEt3QmtuWUFwcDNLVE9Yemc5blFSWk1YSW1qejJkWjNPN3hiUzFqQzREUzJJMWM4YVFnaVB4ZmduOEE0T3h2bHBkT3N0ZHYtMDZCUmdiejUwc1JyX0xZS19NaDZzVVpKZHR2NXluOHRldUtCaVk1VEJyRlRTQWozNzFNbXZSVWkyX0JReDFXdGZIekJVSDRCajFqTzV4MnVHUG1xYWpTRmg1UjNmLXpQbi1KUVktcXNrSUoyMnNTbGpBWGpzeW5KUQ?oc=5",
+  "summary": "IT service provider Amadeus confirms data leak in booking information from several international airlines Aviation.Direct",
+  "published": "2026-11-05T08:00:00Z",
+  "collected": "2026-12-05T11:03:54Z"
  },
  {
   "id": "c109dd77d176f5eb",
@@ -3288,6 +3348,42 @@
   "collected": "2026-11-30T12:07:14Z"
  },
  {
+  "id": "882f83f64fa8caf6",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "GPS jamming hits almost all of NATO’s eastern flank in one day - The Defence Blog",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNWx0dTV6MHNianJkTjM4eTItNjFQUW9BTUp4QTAycTVGd3RWOTNLOTNiR0VMUmY3OGtTcUEzOFlRUTZuaWctWGUzLUs1TURTazRBR3dxdEpkTDZJTFVmVlVOTE4zVmxVSEItTjhEOU9LLVI2SUZ0OXpONkZ2Y2YzVzhvRlVKOXlfYTVheVlDMjfSAZYBQVVfeXFMTnJlR1k3ZVBWU1Y0aU5pTUJxZmVPd3pZaTRDcm9rdnVXRThJcjNoTm5WUFlDSmFDVFJoN1RHamtxS3FXb0JLMGpjc3RkSGdEU0t4T3NrMFpyUEdVa0dQbmxrTlQzaUlya1N3R2JBSGE3LXB2RVRGczB4SFUtRTlZMTJoSXJQaGNxQ1loZG5JYldjNFFLaXFR?oc=5",
+  "summary": "GPS jamming hits almost all of NATO’s eastern flank in one day The Defence Blog",
+  "published": "2026-11-04T08:00:00Z",
+  "collected": "2026-12-05T11:03:54Z"
+ },
+ {
+  "id": "e53a66364a4efaa9",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Singapore Airlines booking data for 46,000 records compromised in Amadeus data breach; 620 had additional details exposed - Newswav",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQW56QmNLYmhBVnVzdlNWRjludy05NXFWRWZSSzMzOEhESzFDbzJ3MHVVcmhWN1h6OXpxbDBzc0ZGUlJRRWc3alNzazF5eHZ3elRuWDJsSUFNUl9QVDFEYl8tZHBFWDg3MWJnWWF1QzBBQWUyYjl5MDF4UjhzZTVMdWg4YWhyVmNfaFJBMmtjVTg5dUxXY0lQc0xWZ2U0c2dQN29fcmtvQzBIOUlSRi1maXdsLU5vRjQ?oc=5",
+  "summary": "Singapore Airlines booking data for 46,000 records compromised in Amadeus data breach; 620 had additional details exposed Newswav",
+  "published": "2026-11-04T08:00:00Z",
+  "collected": "2026-12-05T11:03:54Z"
+ },
+ {
+  "id": "0c2fd68c15257fcd",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Data Breach Puts Thousands of Reservations at Risk: Amadeus Data Breach Affects Singapore Airlines, JAL, and Cathay - The Flight Club",
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRDJJbmROM2NYNDVmb1lFMXN5T1psdURmb2NjbU5ERkZUUWhLQ1pzQkJPSjhZSjZQQXJOeEh4T3J0SFA2T1ZrWDNVY3M5Y3FjVEVPd0xleFR6N2xlb1IyRG1Fa3JjN1dJdkVsQjVEZXhRSWhLcXVZeXVKMmdMWW1ZV0lUVjliaVJTS0ItSFE2NnFzQk5VTU03V0VIS1RqalNudDZYWnl6amlJSDhGVndiS0FnSVBkZHZKdWZIWmZwNy1MdjhaWjJtLVZWVXVNemxDQ01HUi1HSGFHZkhpOTk3dFF3?oc=5",
+  "summary": "Data Breach Puts Thousands of Reservations at Risk: Amadeus Data Breach Affects Singapore Airlines, JAL, and Cathay The Flight Club",
+  "published": "2026-11-04T08:00:00Z",
+  "collected": "2026-12-05T11:03:54Z"
+ },
+ {
   "id": "b3d603775be7f99c",
   "source": "gn-supply",
   "source_name": "Google News – Fournisseurs critiques de l'aviation",
@@ -3454,6 +3550,18 @@
   "summary": "Singapore Airlines says 46,000 booking records affected by Amadeus breach marketscreener.com",
   "published": "2026-11-03T08:00:00Z",
   "collected": "2026-11-30T12:07:14Z"
+ },
+ {
+  "id": "02581fe16bc32fd2",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Amadeus Cybersecurity Incident Exposes Data at 15 Airlines - The Cyber Express",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fYlhMdTI3TU1BQ3pMWnUxNGRlZGNVRXprV3ZYWWlSQlZJNUFnbjlrRjd4OTROVkdnWF9lbm1LSEJTTUZJMlowa1ZuUmE0MjJhcjlmVU5lczl0cXhIcXJRYnVHVmtjc3NraGZn0gFwQVVfeXFMUHhLNm9ndUZCeWQ4OHotTWxYWHVqMURUeEtWNnFFTXZENEFBVFRkZGZhSW83UEkxWnJnY2xWZU5BMlhCNHVYVE1YaldBbjJVbGFSU0tRYWlmSjhlRkxQWFcyLTgtYl9td2xEN0RTU0dLMg?oc=5",
+  "summary": "Amadeus Cybersecurity Incident Exposes Data at 15 Airlines The Cyber Express",
+  "published": "2026-11-03T08:00:00Z",
+  "collected": "2026-12-05T11:03:54Z"
  },
  {
   "id": "f17ab9289758a5aa",
@@ -3972,6 +4080,18 @@
   "collected": "2026-11-30T03:48:14Z"
  },
  {
+  "id": "3a30b080fe53ecd7",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Malaysia Airlines says customers may be affected by Amadeus breach - WSAU",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR3NjVWJyWkIzejRYX01kbE51Rzd2aU93TUhic3N6ZWFaZG1LaXFnRkdUaWV3STFBaU5pNVlwQTF0YlFrcWFTc1p3Vk0yS3hXNGEwN2hILThQcV9QUTREWDIyd2RIN1NlOGI4M3VOdTcyUXlzQW1WWGVwdkQwSWxmODZLYV9jVlE0YWt1WWRTb0ZJbnk5VE1LVlhNbw?oc=5",
+  "summary": "Malaysia Airlines says customers may be affected by Amadeus breach WSAU",
+  "published": "2026-10-31T07:00:00Z",
+  "collected": "2026-12-05T11:03:54Z"
+ },
+ {
   "id": "a64d422833986d1d",
   "source": "gn-gnss",
   "source_name": "Google News – Brouillage et spoofing GNSS",
@@ -3994,6 +4114,18 @@
   "summary": "Cathay Pacific Says Amadeus Hack Exposed 53,000 Booking Records finance.biggo.com",
   "published": "2026-10-30T12:19:26Z",
   "collected": "2026-11-24T03:47:48Z"
+ },
+ {
+  "id": "991333dac68d3b17",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Cathay Pacific says Amadeus breach affected 53,000 bookings - WSAU",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSEFseEExN2tpeUY4ZjNxQUpaTnV2YUt2SHRHbFhJMzJiSHNyVDgzeUppbEdyV01BVHlBRU9OYjJFVk1MdGR4b1J0UEtFZjRtRnJuMGloTFQ0UHY0Zl9VWXZJNTZQVS1vNUtDREJZMERJN3k1WW4wRll2VVBoV3J3czJvQmVmVWpxamFlX0JhWks?oc=5",
+  "summary": "Cathay Pacific says Amadeus breach affected 53,000 bookings WSAU",
+  "published": "2026-10-30T11:57:29Z",
+  "collected": "2026-12-05T11:03:54Z"
  },
  {
   "id": "c5e67f7408c88e67",
@@ -5758,65 +5890,5 @@
   "summary": "Centres Aéro-médicaux et Médecins agréés pour examens aéro-médicaux Le gouvernement luxembourgeois",
   "published": "2026-08-12T07:00:00Z",
   "collected": "2026-12-01T19:47:47Z"
- },
- {
-  "id": "d7d7d3bf4dfedf00",
-  "source": "gn-lu-acteurs",
-  "source_name": "Google News – Acteurs aviation luxembourgeois",
-  "category": "Acteurs",
-  "zone": "LU",
-  "title": "Luxair annonce des retards éventuels sur les vols vers Barcelone - L'essentiel",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUXJGUHlLeWJRX2huc01ycGlqQ3N4WThoUTZPaVIwZDhFNk9BNE1QZ3ZFck04MGkxNlJRcDEycXpNcnpBYWRhUEhLWFhBNVNkeW81VWhLQnBTYzBoTV8ta0xpY3RWU1gyZGpPdjE5eHp2dEJMd09vSXN2d0NiUUNqOW1mSWRKSlk5N1NTVV9XN3ZIa0FMQ0dfRV9QOGpJTnVGOWlEU1o1RGhFd3lBWDFJaXNCRjJqTVZNYnpYTUNWWUY1OTg?oc=5",
-  "summary": "Luxair annonce des retards éventuels sur les vols vers Barcelone L'essentiel",
-  "published": "2026-08-07T07:00:00Z",
-  "collected": "2026-11-21T03:48:10Z"
- },
- {
-  "id": "3ec85330376283ea",
-  "source": "gn-gnss",
-  "source_name": "Google News – Brouillage et spoofing GNSS",
-  "category": "Menace",
-  "zone": "INT",
-  "title": "✈️ Understand military GPS jamming risks to aviation - Buttondown",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUU5GQnM2ekJtNVFJTmM0NG44MEd5R3psZ2FCX19kekI0ZXlLcUkzSG5Dc253eVFTNlFCekYtdDBtWkVqTXdkSXd1M0NZaThHbHNvdnV0OVFqOHBRXzhLaE0xdUlkcU9ZR01RdjUtd2g2NVY3V3VySXpucGM5b1NpWGpiU1FkWlpLSzBZTVh2UFNPcUc5Zmgw?oc=5",
-  "summary": "✈️ Understand military GPS jamming risks to aviation Buttondown",
-  "published": "2026-08-07T07:00:00Z",
-  "collected": "2026-11-24T03:47:48Z"
- },
- {
-  "id": "114e5ca102d214aa",
-  "source": "gn-gnss",
-  "source_name": "Google News – Brouillage et spoofing GNSS",
-  "category": "Menace",
-  "zone": "INT",
-  "title": "Fatal air ambulance crash exposes growing GPS danger facing US flights - Fox News",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM2ZzX2dFeDcyclFuNm5zWEptcktOczhCNmRaNGJ2UDZuWWdobXNHdlJGNWJ1c081cXN0bEI0Q3RRaFBmemw1WkdZWlRyN1BZXzhsOW1acC01OUFzLWZJa21nZWljLUNPMC1nRjVMMnFZbmcxZlJ6X0haMDNyelNnTkR6bFUxTzE2QS10a0VaMjJjYXR3NzZWd1kzRFlpTWFUQ21uREFR0gGrAUFVX3lxTE1FdWdscUpwU1JqNW52WHQ4cGI2OHo2RVJrejBkaDVnRnZteUZvQWtsNHFJRXgyQldOWlNHN1E2OHZMLUJ4T1BaRjdTRXZvZHRaQnkwNkhlU2RFS2JLTElpbmZYc3p1T09uZUhPbV9RQnRBdEktY3JMcjZwRnFMZ09LaGM0VmFRVVFwYlVXQ2xBZ1poMVlhNHlCdkJRcjVvSHBFdWdNa0s5VmlKTQ?oc=5",
-  "summary": "Fatal air ambulance crash exposes growing GPS danger facing US flights Fox News",
-  "published": "2026-08-07T07:00:00Z",
-  "collected": "2026-11-24T03:47:48Z"
- },
- {
-  "id": "496785d24f6c8219",
-  "source": "gn-gnss",
-  "source_name": "Google News – Brouillage et spoofing GNSS",
-  "category": "Menace",
-  "zone": "INT",
-  "title": "A Medevac Plane Crashed Into the Side of a Mountain—Minutes After the U.S. Military Flipped a Switch - Popular Mechanics",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLTgzUzU0N2ZzUk90eFI0VmcxZTdJN0NsU25zREljSEs5MDdOckxFQXpqYnc3Zm9qdWRKSS1yQWFkazkzTEJYZWxRRlZ0OWhDVXE4cGJtaFRZZkxjelBUeXZ2UTFRWjVIY0hDVGJDTHBpSWRTelJuQ05IenVtNzRYQ1RtbzF1Q2FUbDZ1bmF3?oc=5",
-  "summary": "A Medevac Plane Crashed Into the Side of a Mountain—Minutes After the U.S. Military Flipped a Switch Popular Mechanics",
-  "published": "2026-08-07T07:00:00Z",
-  "collected": "2026-11-24T03:47:48Z"
- },
- {
-  "id": "2d1602c6dcd2a667",
-  "source": "gn-gnss",
-  "source_name": "Google News – Brouillage et spoofing GNSS",
-  "category": "Menace",
-  "zone": "INT",
-  "title": "Fatal air ambulance crash caused by GPS failure: report - New York Post",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeHdoN0Q1cEFtUTFDbkJuNFJLTUVtREppZTZVVV9CQm01QUNjQTNUcGF0MWhWUkIyQWk3Mzl3d2J1TUxkTFZiZjBDY2xEaDdrTG84R3NXNHhUNHRLaUZ2MVRoV1N4aHpINFdCYjhFbnNDM1lSVVoyTFJKZklTY0s1c3lyMjYzblBwUEJYSHFTNVppQmVneEFRMw?oc=5",
-  "summary": "Fatal air ambulance crash caused by GPS failure: report New York Post",
-  "published": "2026-08-07T07:00:00Z",
-  "collected": "2026-11-25T03:47:55Z"
  }
 ]
