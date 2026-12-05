@@ -3,11 +3,11 @@
   "name": "EASA – Actualités",
   "url": "https://www.easa.europa.eu/en/newsroom-and-events/news",
   "ok": true,
-  "new": 1,
+  "new": 0,
   "error": null,
-  "last_ok": "2026-12-04T03:29:51Z",
-  "checked": "2026-12-04T03:29:51Z",
-  "links": "12/1313"
+  "last_ok": "2026-12-05T03:47:55Z",
+  "checked": "2026-12-05T03:47:55Z",
+  "links": "12/1312"
  },
  "easa-press": {
   "name": "EASA – Communiqués de presse",
@@ -15,8 +15,8 @@
   "ok": true,
   "new": 0,
   "error": null,
-  "last_ok": "2026-12-04T03:29:51Z",
-  "checked": "2026-12-04T03:29:51Z",
+  "last_ok": "2026-12-05T03:47:55Z",
+  "checked": "2026-12-05T03:47:55Z",
   "links": "12/1314"
  },
  "easa-npa": {
@@ -25,8 +25,8 @@
   "ok": true,
   "new": 0,
   "error": null,
-  "last_ok": "2026-12-04T03:29:51Z",
-  "checked": "2026-12-04T03:29:51Z",
+  "last_ok": "2026-12-05T03:47:55Z",
+  "checked": "2026-12-05T03:47:55Z",
   "links": "50/1563"
  },
  "easa-decisions": {
@@ -35,8 +35,8 @@
   "ok": true,
   "new": 0,
   "error": null,
-  "last_ok": "2026-12-04T03:29:51Z",
-  "checked": "2026-12-04T03:29:51Z",
+  "last_ok": "2026-12-05T03:47:55Z",
+  "checked": "2026-12-05T03:47:55Z",
   "links": "49/1483"
  },
  "easa-cyber": {
@@ -45,8 +45,8 @@
   "ok": true,
   "new": 0,
   "error": null,
-  "last_ok": "2026-12-04T03:29:51Z",
-  "checked": "2026-12-04T03:29:51Z"
+  "last_ok": "2026-12-05T03:47:55Z",
+  "checked": "2026-12-05T03:47:55Z"
  },
  "icao-news": {
   "name": "ICAO – Actualités",
@@ -54,27 +54,27 @@
   "ok": true,
   "new": 0,
   "error": null,
-  "last_ok": "2026-12-04T03:29:51Z",
-  "checked": "2026-12-04T03:29:51Z",
+  "last_ok": "2026-12-05T03:47:55Z",
+  "checked": "2026-12-05T03:47:55Z",
   "links": "10/243"
  },
  "ec-nis2": {
   "name": "Commission européenne – Page NIS2",
   "url": "https://digital-strategy.ec.europa.eu/en/policies/nis2-directive",
   "ok": true,
-  "new": 0,
+  "new": 1,
   "error": null,
-  "last_ok": "2026-12-04T03:29:51Z",
-  "checked": "2026-12-04T03:29:51Z"
+  "last_ok": "2026-12-05T03:47:55Z",
+  "checked": "2026-12-05T03:47:55Z"
  },
  "enisa-news": {
   "name": "ENISA – Actualités",
   "url": "https://www.enisa.europa.eu/news",
   "ok": true,
-  "new": 1,
+  "new": 0,
   "error": null,
-  "last_ok": "2026-12-04T03:29:51Z",
-  "checked": "2026-12-04T03:29:51Z",
+  "last_ok": "2026-12-05T03:47:55Z",
+  "checked": "2026-12-05T03:47:55Z",
   "links": "14/190"
  },
  "certeu-advisories": {
@@ -83,8 +83,8 @@
   "ok": true,
   "new": 0,
   "error": null,
-  "last_ok": "2026-12-04T03:29:51Z",
-  "checked": "2026-12-04T03:29:51Z",
+  "last_ok": "2026-12-05T03:47:55Z",
+  "checked": "2026-12-05T03:47:55Z",
   "links": "22/182"
  },
  "chd-8364": {
@@ -93,8 +93,8 @@
   "ok": true,
   "new": 0,
   "error": null,
-  "last_ok": "2026-12-04T03:29:51Z",
-  "checked": "2026-12-04T03:29:51Z"
+  "last_ok": "2026-12-05T03:47:55Z",
+  "checked": "2026-12-05T03:47:55Z"
  },
  "circl": {
   "name": "CIRCL – Publications",
@@ -102,8 +102,8 @@
   "ok": true,
   "new": 0,
   "error": null,
-  "last_ok": "2026-12-04T03:29:51Z",
-  "checked": "2026-12-04T03:29:51Z",
+  "last_ok": "2026-12-05T03:47:55Z",
+  "checked": "2026-12-05T03:47:55Z",
   "links": "110/223"
  },
  "cnpd": {
@@ -112,36 +112,36 @@
   "ok": true,
   "new": 0,
   "error": null,
-  "last_ok": "2026-12-04T03:29:51Z",
-  "checked": "2026-12-04T03:29:51Z",
+  "last_ok": "2026-12-05T03:47:55Z",
+  "checked": "2026-12-05T03:47:55Z",
   "links": "20/105"
  },
  "gn-lu-acteurs": {
   "name": "Google News – Acteurs aviation luxembourgeois",
   "url": "https://news.google.com/rss/search?q=Cargolux+OR+Luxair+OR+lux-Airport+OR+%22Findel%22+OR+Luxaviation+OR+Jetfly+OR+%22Global+Jet+Luxembourg%22&hl=fr&gl=LU&ceid=LU:fr",
   "ok": true,
-  "new": 41,
+  "new": 54,
   "error": null,
-  "last_ok": "2026-12-04T03:29:51Z",
-  "checked": "2026-12-04T03:29:51Z"
+  "last_ok": "2026-12-05T03:47:55Z",
+  "checked": "2026-12-05T03:47:55Z"
  },
  "gn-lu-ana-dac": {
   "name": "Google News – ANA, DAC, aviation au Luxembourg",
   "url": "https://news.google.com/rss/search?q=%22Direction+de+l%27aviation+civile%22+Luxembourg+OR+%22ANA+Luxembourg%22+OR+%22Luxembourg+Air+Rescue%22+OR+%22aviation+Luxembourg%22&hl=fr&gl=LU&ceid=LU:fr",
   "ok": true,
-  "new": 11,
+  "new": 38,
   "error": null,
-  "last_ok": "2026-12-04T03:29:51Z",
-  "checked": "2026-12-04T03:29:51Z"
+  "last_ok": "2026-12-05T03:47:55Z",
+  "checked": "2026-12-05T03:47:55Z"
  },
  "gn-nis2-lu": {
   "name": "Google News – NIS2 au Luxembourg",
   "url": "https://news.google.com/rss/search?q=NIS2+Luxembourg+OR+ILR+NIS2+OR+%22projet+de+loi+8364%22&hl=fr&gl=LU&ceid=LU:fr",
-  "ok": false,
-  "new": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-03T00:56:54Z",
-  "checked": "2026-12-04T03:29:51Z"
+  "ok": true,
+  "new": 32,
+  "error": null,
+  "last_ok": "2026-12-05T03:47:55Z",
+  "checked": "2026-12-05T03:47:55Z"
  },
  "gn-partis": {
   "name": "Google News – Part-IS et cybersécurité aviation",
@@ -149,26 +149,26 @@
   "ok": true,
   "new": 27,
   "error": null,
-  "last_ok": "2026-12-04T03:29:51Z",
-  "checked": "2026-12-04T03:29:51Z"
+  "last_ok": "2026-12-05T03:47:55Z",
+  "checked": "2026-12-05T03:47:55Z"
  },
  "gn-gnss": {
   "name": "Google News – Brouillage et spoofing GNSS",
   "url": "https://news.google.com/rss/search?q=GNSS+OR+GPS+jamming+OR+spoofing+aviation+OR+flights&hl=en&gl=US&ceid=US:en",
   "ok": true,
-  "new": 40,
+  "new": 35,
   "error": null,
-  "last_ok": "2026-12-04T03:29:51Z",
-  "checked": "2026-12-04T03:29:51Z"
+  "last_ok": "2026-12-05T03:47:55Z",
+  "checked": "2026-12-05T03:47:55Z"
  },
  "gn-supply": {
   "name": "Google News – Fournisseurs critiques de l'aviation",
   "url": "https://news.google.com/rss/search?q=%28SITA+OR+%22Collins+Aerospace%22+OR+Amadeus+OR+Frequentis+OR+Thales%29+%28cyberattack+OR+ransomware+OR+breach+OR+vulnerability%29&hl=en&gl=US&ceid=US:en",
   "ok": true,
-  "new": 8,
+  "new": 6,
   "error": null,
-  "last_ok": "2026-12-04T03:29:51Z",
-  "checked": "2026-12-04T03:29:51Z"
+  "last_ok": "2026-12-05T03:47:55Z",
+  "checked": "2026-12-05T03:47:55Z"
  },
  "cisa-ics": {
   "name": "CISA – Avis ICS",
@@ -176,8 +176,8 @@
   "ok": true,
   "new": 0,
   "error": null,
-  "last_ok": "2026-12-04T03:29:51Z",
-  "checked": "2026-12-04T03:29:51Z"
+  "last_ok": "2026-12-05T03:47:55Z",
+  "checked": "2026-12-05T03:47:55Z"
  },
  "cisa-all": {
   "name": "CISA – Tous les avis",
@@ -185,8 +185,8 @@
   "ok": true,
   "new": 0,
   "error": null,
-  "last_ok": "2026-12-04T03:29:51Z",
-  "checked": "2026-12-04T03:29:51Z"
+  "last_ok": "2026-12-05T03:47:55Z",
+  "checked": "2026-12-05T03:47:55Z"
  },
  "therecord": {
   "name": "The Record",
@@ -194,8 +194,8 @@
   "ok": true,
   "new": 0,
   "error": null,
-  "last_ok": "2026-12-04T03:29:51Z",
-  "checked": "2026-12-04T03:29:51Z"
+  "last_ok": "2026-12-05T03:47:55Z",
+  "checked": "2026-12-05T03:47:55Z"
  },
  "bleeping": {
   "name": "BleepingComputer",
@@ -203,43 +203,43 @@
   "ok": true,
   "new": 0,
   "error": null,
-  "last_ok": "2026-12-04T03:29:51Z",
-  "checked": "2026-12-04T03:29:51Z"
+  "last_ok": "2026-12-05T03:47:55Z",
+  "checked": "2026-12-05T03:47:55Z"
  },
  "securityweek": {
   "name": "SecurityWeek",
   "url": "https://www.securityweek.com/feed/",
   "ok": true,
-  "new": 1,
+  "new": 0,
   "error": null,
-  "last_ok": "2026-12-04T03:29:51Z",
-  "checked": "2026-12-04T03:29:51Z"
+  "last_ok": "2026-12-05T03:47:55Z",
+  "checked": "2026-12-05T03:47:55Z"
  },
  "gn-eurocontrol-icao": {
   "name": "Google News – EUROCONTROL et ICAO (cybersécurité, ATM)",
   "url": "https://news.google.com/rss/search?q=EUROCONTROL+OR+ICAO+%28cyber+OR+cybersecurity+OR+%22information+security%22+OR+GNSS%29&hl=en&gl=US&ceid=US:en",
   "ok": true,
-  "new": 33,
+  "new": 58,
   "error": null,
-  "last_ok": "2026-12-04T03:29:51Z",
-  "checked": "2026-12-04T03:29:51Z"
+  "last_ok": "2026-12-05T03:47:55Z",
+  "checked": "2026-12-05T03:47:55Z"
  },
  "gn-gouv-lu-aviation": {
   "name": "Google News – gouvernement.lu (DAC, aviation)",
   "url": "https://news.google.com/rss/search?q=site:gouvernement.lu+%28aviation+OR+a%C3%A9roport+OR+Findel+OR+%22aviation+civile%22+OR+drone%29&hl=fr&gl=LU&ceid=LU:fr",
   "ok": true,
-  "new": 85,
+  "new": 84,
   "error": null,
-  "last_ok": "2026-12-04T03:29:51Z",
-  "checked": "2026-12-04T03:29:51Z"
+  "last_ok": "2026-12-05T03:47:55Z",
+  "checked": "2026-12-05T03:47:55Z"
  },
  "gn-govcert-circl": {
   "name": "Google News – GOVCERT.LU, CIRCL, cybersécurité au Luxembourg",
   "url": "https://news.google.com/rss/search?q=GOVCERT.LU+OR+%22CIRCL+Luxembourg%22+OR+%22cybers%C3%A9curit%C3%A9+Luxembourg%22+OR+%22cyberattaque+Luxembourg%22&hl=fr&gl=LU&ceid=LU:fr",
   "ok": true,
-  "new": 2,
+  "new": 3,
   "error": null,
-  "last_ok": "2026-12-04T03:29:51Z",
-  "checked": "2026-12-04T03:29:51Z"
+  "last_ok": "2026-12-05T03:47:55Z",
+  "checked": "2026-12-05T03:47:55Z"
  }
 }
