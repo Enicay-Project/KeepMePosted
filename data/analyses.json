@@ -6744,5 +6744,207 @@
   "pourquoi": "Épisode déjà suivi des drones au Findel.",
   "doublon_de": "c31d3ff2d7bd94c3",
   "analysed_at": "2026-12-04T03:48:17Z"
+ },
+ "677c3b0147026ac2": {
+  "resume": "La page NIS2 de la Commission a été mise à jour avec une actualité du 4 décembre : le programme de travail 2025-2027 du programme Europe numérique (DIGITAL) est modifié pour soutenir le déploiement de capacités numériques innovantes. Aucun changement de la directive elle-même.",
+  "tags": [
+   "NIS2",
+   "Réglementation",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 30,
+  "action": "Lire",
+  "pourquoi": "Financements européens pouvant intéresser des projets cyber, sans effet sur les obligations NIS2 ou Part-IS.",
+  "analysed_at": "2026-12-05T03:50:44Z"
+ },
+ "f064ea76686cec7f": {
+  "resume": "Virgule.lu explique que Cargolux peine à suivre l'essor du fret aérien depuis la Chine. Article économique sur la stratégie et les capacités de la compagnie.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 15,
+  "action": "Rien",
+  "pourquoi": "Actualité commerciale d'une entité supervisée, sans volet sécurité de l'information.",
+  "analysed_at": "2026-12-05T03:50:44Z"
+ },
+ "b40da770ad88e364": {
+  "resume": "RTL revient sur les contrôles d'alcoolémie menés par la police auprès des pilotes et équipages au Findel.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 15,
+  "action": "Rien",
+  "pourquoi": "Même opération que celle déjà analysée.",
+  "doublon_de": "ee59c2ee48e5b644",
+  "analysed_at": "2026-12-05T03:50:44Z"
+ },
+ "30c0fb2a4166c7bb": {
+  "resume": "Reportage RTL sur le contrôle surprise mené au Findel le 3 décembre, auprès des équipages.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 15,
+  "action": "Rien",
+  "pourquoi": "Même opération que celle déjà analysée.",
+  "doublon_de": "ee59c2ee48e5b644",
+  "analysed_at": "2026-12-05T03:50:44Z"
+ },
+ "1515cd4a6e3515f8": {
+  "resume": "Le Quotidien indique que 329 voyageurs ont été contrôlés lors de l'opération policière au Findel. Il s'agit vraisemblablement du même contrôle que celui des équipages.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 15,
+  "action": "Rien",
+  "pourquoi": "Opération de police sans volet cyber.",
+  "doublon_de": "ee59c2ee48e5b644",
+  "analysed_at": "2026-12-05T03:50:44Z"
+ },
+ "7a8d4175d2ea4349": {
+  "resume": "L'essentiel décrit comment les compagnies présentes au Findel tentent de traverser une période économique difficile.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Article économique hors périmètre Part-IS.",
+  "analysed_at": "2026-12-05T03:50:44Z"
+ },
+ "64c1ad0e874a27da": {
+  "resume": "L'EASA et la FAA relancent leurs travaux d'harmonisation des règles de certification. Le titre ne mentionne pas la cybersécurité.",
+  "tags": [
+   "Réglementation",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 25,
+  "action": "Lire",
+  "pourquoi": "Pourrait toucher la sécurité de l'information en certification (AMC 20-42), à vérifier si l'article le précise.",
+  "analysed_at": "2026-12-05T03:50:44Z"
+ },
+ "f343df7cf06ea6e3": {
+  "resume": "La Thaïlande durcit ses exigences de cybersécurité aéronautique après une fuite touchant 60 000 passagers.",
+  "tags": [
+   "Réglementation",
+   "Incident",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 35,
+  "action": "Lire",
+  "pourquoi": "Même sujet que l'article déjà analysé sur la réglementation thaïlandaise.",
+  "doublon_de": "b05ce4a7c072cf40",
+  "analysed_at": "2026-12-05T03:50:44Z"
+ },
+ "0b53c0aa30d2787c": {
+  "resume": "Finnair confirme qu'environ 116 000 de ses réservations ont été exposées dans la fuite de données chez Amadeus.",
+  "tags": [
+   "Incident",
+   "Fournisseur",
+   "Supply chain"
+  ],
+  "exigences": [
+   "IS.I.OR.235",
+   "IS.I.OR.230"
+  ],
+  "perimetre": "Entités",
+  "score": 60,
+  "action": "Suivre",
+  "pourquoi": "Suite de la fuite Amadeus déjà suivie, fournisseur utilisé par les compagnies luxembourgeoises.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-12-05T03:50:44Z"
+ },
+ "b5001f993c3fbc92": {
+  "resume": "Plusieurs compagnies détaillent l'impact de la fuite Amadeus sur leurs clients, mais l'étendue totale reste inconnue.",
+  "tags": [
+   "Incident",
+   "Fournisseur",
+   "Supply chain"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 60,
+  "action": "Suivre",
+  "pourquoi": "Suite de la fuite Amadeus déjà suivie.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-12-05T03:50:44Z"
+ },
+ "be1a23dcc518b1f3": {
+  "resume": "Korean Air subit une fuite de données liée à une faille de son système de réservation. Le titre ne précise pas le fournisseur concerné.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Contexte",
+  "score": 35,
+  "action": "Suivre",
+  "pourquoi": "Si le système de réservation est celui d'un fournisseur commun (Amadeus ou autre), le lien avec l'Europe serait à établir ; aucun à ce stade.",
+  "analysed_at": "2026-12-05T03:50:44Z"
+ },
+ "ef5e5820ef148e66": {
+  "resume": "RTL rapporte la suspension des vols au Findel un vendredi soir de septembre, après des survols de drones, avec plusieurs déroutements.",
+  "tags": [
+   "Drones",
+   "Acteur LU",
+   "Incident"
+  ],
+  "exigences": [],
+  "perimetre": "Les deux",
+  "score": 55,
+  "action": "Suivre",
+  "pourquoi": "Épisode déjà suivi des drones au Findel.",
+  "doublon_de": "c31d3ff2d7bd94c3",
+  "analysed_at": "2026-12-05T03:50:44Z"
+ },
+ "726c792d0fe89589": {
+  "resume": "Luxair rassure sur la sécurité de sa flotte de Boeing 737-800 après des problèmes signalés sur ce type d'avion.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Navigabilité, hors périmètre de la sécurité de l'information.",
+  "analysed_at": "2026-12-05T03:50:44Z"
+ },
+ "837ba736acce798f": {
+  "resume": "Paperjam annonce la livraison des deux premiers Boeing 737-8 de Luxair.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Même sujet que l'article déjà analysé.",
+  "doublon_de": "844640c6a6a3444c",
+  "analysed_at": "2026-12-05T03:50:44Z"
  }
 }

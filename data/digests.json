@@ -354,5 +354,31 @@
     "note": "Brouillage en Baltique : toujours à rappeler aux opérateurs LU."
    }
   ]
+ },
+ "2026-12-05": {
+  "date": "2026-12-05",
+  "synthese": "Rien de nouveau sur Part-IS, NIS2 ou le projet de loi 8364, et aucune action requise aujourd'hui. La fuite Amadeus continue de se préciser : Finnair confirme environ 116 000 réservations exposées et l'étendue totale reste inconnue, à garder en tête pour les compagnies luxembourgeoises. Korean Air signale aussi une fuite liée à son système de réservation, sans fournisseur identifié. Au Luxembourg, l'actualité est dominée par les contrôles d'alcoolémie au Findel, sans volet cyber.",
+  "une": [
+   {
+    "id": "904dfc7e6eeb2285",
+    "note": "Fuite Amadeus : Finnair confirme 116 000 réservations, demander l'exposition des compagnies LU si besoin."
+   },
+   {
+    "id": "be1a23dcc518b1f3",
+    "note": "Korean Air : vérifier si le système de réservation touché est un fournisseur commun."
+   },
+   {
+    "id": "677c3b0147026ac2",
+    "note": "Page NIS2 de la Commission : programme DIGITAL modifié, pas de changement réglementaire."
+   },
+   {
+    "id": "64c1ad0e874a27da",
+    "note": "Harmonisation EASA–FAA : à lire si la cybersécurité en certification est abordée."
+   },
+   {
+    "id": "8aa6a38e2d4e7d35",
+    "note": "ENISA racine CVE : toujours à lire pour la veille vulnérabilités."
+   }
+  ]
  }
 }
