@@ -1,5 +1,17 @@
 [
  {
+  "id": "7384d4de31dca8a1",
+  "source": "gn-eurocontrol-icao",
+  "source_name": "Google News – EUROCONTROL et ICAO (cybersécurité, ATM)",
+  "category": "Acteurs",
+  "zone": "EU",
+  "title": "QCAA host ICAO working groups on civil aviation cybersecurity meetings - The Peninsula Qatar",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaXV3OTl6Q2ZubVF1YVZoVnI0MlBOTDRpVTBRaVVBYmlmN2dSQTZzc2JsNEN5Ml9Ta3JoU0hWUTRXSUlBckctc1hXVzlmWnBzQ1RXRHVndDVaNDNTNmR2UE9pS3UxYWhrODRBenJvZWlDVVlldW1fNDlPX1JtVU5sem4xYmZZdGdYcUo1azA3S19VTkRfcVc3UEg5UTllTm1tcjZRdTRwRC1TV1hSMkpyWEJmM09FbGxnQ2VB?oc=5",
+  "summary": "QCAA host ICAO working groups on civil aviation cybersecurity meetings The Peninsula Qatar",
+  "published": "2026-12-06T07:54:25Z",
+  "collected": "2026-12-06T10:44:49Z"
+ },
+ {
   "id": "677c3b0147026ac2",
   "source": "ec-nis2",
   "source_name": "Commission européenne – Page NIS2",
@@ -5794,6 +5806,18 @@
   "summary": "Prêts pour New York? Billets, durée et trajet depuis le Findel Paperjam News",
   "published": "2026-08-25T07:00:00Z",
   "collected": "2026-11-26T03:47:46Z"
+ },
+ {
+  "id": "f210078008b85677",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Prêts pour New York? Billets, durée et trajet depuis le Findel - Paperjam",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMVR6ZWh3T1dVVlpZQXdRUjNUZHFWNmpCRElxYTF0R3Izc09neXYxUS01YVhuMGE0UW5lWjgwSEd0TEI2MExCZDRpNy1rNUNhR3Bxa1ZxTjlsTE00aG9IaV80TmJjQkV0UTJHNTFGR3d1Mnp1SFRVX0FaMWk2WWFpbVBpMWl4cmU4RDVrWE8zZXg?oc=5",
+  "summary": "Prêts pour New York? Billets, durée et trajet depuis le Findel Paperjam",
+  "published": "2026-08-25T07:00:00Z",
+  "collected": "2026-12-06T10:44:49Z"
  },
  {
   "id": "70ec0aad4a494beb",
