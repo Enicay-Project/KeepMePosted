@@ -380,5 +380,31 @@
     "note": "ENISA racine CVE : toujours à lire pour la veille vulnérabilités."
    }
   ]
+ },
+ "2026-12-06": {
+  "date": "2026-12-06",
+  "synthese": "Aucune action urgente et rien de nouveau sur Part-IS, NIS2 ou le projet de loi 8364. La collecte a surtout ramené des articles d'octobre et novembre sur la fuite Amadeus, désormais chiffrée à au moins 15 compagnies (Singapore Airlines 46 000 dossiers, Cathay 53 000, Malaysia, JAL, Qantas, Finnair) ; la question à se poser reste l'exposition des compagnies luxembourgeoises à ce fournisseur. Le brouillage GNSS reste massif, jusqu'à couvrir presque tout le flanc est de l'OTAN en une journée.",
+  "une": [
+   {
+    "id": "904dfc7e6eeb2285",
+    "note": "Amadeus : au moins 15 compagnies touchées, évaluer avec le CISO s'il faut interroger les compagnies LU."
+   },
+   {
+    "id": "882f83f64fa8caf6",
+    "note": "Brouillage sur tout le flanc est de l'OTAN : à rappeler aux opérateurs LU."
+   },
+   {
+    "id": "be1a23dcc518b1f3",
+    "note": "Korean Air : système de réservation, fournisseur toujours à identifier."
+   },
+   {
+    "id": "8aa6a38e2d4e7d35",
+    "note": "ENISA racine CVE : à lire pour la veille vulnérabilités."
+   },
+   {
+    "id": "64c1ad0e874a27da",
+    "note": "Harmonisation EASA–FAA : à lire si la cybersécurité en certification est abordée."
+   }
+  ]
  }
 }
