@@ -3384,6 +3384,18 @@
   "collected": "2026-12-05T11:03:54Z"
  },
  {
+  "id": "a3cd401a47fa4f68",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Singapore Airlines says 46,000 flier records affected in Amadeus breach - Rediff.com",
+  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdkk0azNTcGJRbW1XVERjRXpwWkFrRy1tZmpQTDhzUEpOa3hEVFpKLV9URnBHelZUM0ZPSk9SS1Fqa09MSDFSbW50c1hKbU9udk83N2QycW0zQVRQQmxTbVNWcTVHMkNRT1hZbmlQS2JYdE9yTTBSNGdYZV8wekJKZTVMZGd2N0M5SERYWS1WS0tYMEZ0UGJSMU9kbTdERUQ2Z1BnX2VkLUZRU0dwVjdQcmxnU1dOMDNQUHZMX3NqVGhnWjUxb0VtZmtZLXZTd2dwR2FPR0NPQjE0M3pLYlZsUmI4cW1PeWY1YkE?oc=5",
+  "summary": "Singapore Airlines says 46,000 flier records affected in Amadeus breach Rediff.com",
+  "published": "2026-11-04T08:00:00Z",
+  "collected": "2026-12-06T03:48:11Z"
+ },
+ {
   "id": "b3d603775be7f99c",
   "source": "gn-supply",
   "source_name": "Google News – Fournisseurs critiques de l'aviation",
@@ -3598,6 +3610,18 @@
   "summary": "Amadeus Flaw Clouds 38 Months of Airline Data [2026] shattered.io",
   "published": "2026-11-02T08:44:57Z",
   "collected": "2026-11-22T10:08:41Z"
+ },
+ {
+  "id": "7ef7de59b9ed0b24",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Amadeus Data Breach: 37 Months of Airline Data [2026] - shattered.io",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUE1fVmpWZ2h5T016REtBdVlGTWlrTTVQR3JtYmlVWV9kWkYtVDZVR3ZTdk9EOWhGcUJIbmlkX0NvSm5ta0pwQlNCS2VUT01sWWtzYTRGVmFFeWdNZ1hkNTNUTHZHVFRZY2F6cDVOZmtrUFVqQXR1R0tYNXJkazB5XzlHd3RNZ0JXMGRHMGdB?oc=5",
+  "summary": "Amadeus Data Breach: 37 Months of Airline Data [2026] shattered.io",
+  "published": "2026-11-02T08:44:57Z",
+  "collected": "2026-12-06T03:48:11Z"
  },
  {
   "id": "e4ca320b595721b4",
