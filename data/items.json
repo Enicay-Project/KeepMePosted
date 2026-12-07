@@ -1,5 +1,17 @@
 [
  {
+  "id": "0046ff2beba93010",
+  "source": "easa-news",
+  "source_name": "EASA – Actualités",
+  "category": "Réglementation",
+  "zone": "EU",
+  "title": "EASA and EUROCONTROL publish an updated assessment of gate-to-gate CO2 emissions in a joint report",
+  "link": "https://www.easa.europa.eu/en/newsroom-and-events/news/easa-and-eurocontrol-publish-updated-assessment-gate-gate-co2-emissions-joint-report",
+  "summary": "",
+  "published": "2026-12-07T11:57:45Z",
+  "collected": "2026-12-07T11:57:45Z"
+ },
+ {
   "id": "9a0114b0688db091",
   "source": "gn-lu-acteurs",
   "source_name": "Google News – Acteurs aviation luxembourgeois",
@@ -22,6 +34,18 @@
   "summary": "Finland picks Citation Ascend to replace military Learjets as GPS jamming shapes requirements Air Data News",
   "published": "2026-12-06T12:17:29Z",
   "collected": "2026-12-07T03:47:59Z"
+ },
+ {
+  "id": "f28d224f85904c3f",
+  "source": "gn-eurocontrol-icao",
+  "source_name": "Google News – EUROCONTROL et ICAO (cybersécurité, ATM)",
+  "category": "Acteurs",
+  "zone": "EU",
+  "title": "QCAA Host ICAO Working Groups On Civil Aviation Cybersecurity Meetings - Mena FN",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV1lZVGcxS0Q0MkxJNXZmQVFucDQyWGZVckZ0Qjd3RkN3djhPTF9iRGhQbzBuLWNzSWlHWngwMHNMZGVDdkJGWW5PUEZUVVl2NWFkV3pXZklUZ2lMVHkxNHhsNnJzWDl1V1pIWFlpOF9Jd1JLN0o3cEZJUFV0eWVDR2RNMEdSaGh1aVREOGVCMWM4Z2c0N21wSExRVEg2amVJMHc?oc=5",
+  "summary": "QCAA Host ICAO Working Groups On Civil Aviation Cybersecurity Meetings Mena FN",
+  "published": "2026-12-06T08:01:12Z",
+  "collected": "2026-12-07T11:57:45Z"
  },
  {
   "id": "7384d4de31dca8a1",
@@ -202,6 +226,18 @@
   "summary": "",
   "published": "2026-12-03T00:56:54Z",
   "collected": "2026-12-03T00:56:54Z"
+ },
+ {
+  "id": "377989d97a33e790",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Singapore Airlines says 46,000 booking records affected by Amadeus breach - NST Online",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zWkhCemZ6OUQ4U1JaX2V4NmlJWXVxMGU3VFZkaDcwd3Y0MTFJZmYtTXFrRm1YLXo5bi05UzhJMi1YaDB2V1FSV1JiVERwdkF6T0tUZXBvOWcwZWpfZDgycnhsNlh4YUpOZEpXeG15elJOcmk3VERNU0Q1ZEo1TGs?oc=5",
+  "summary": "Singapore Airlines says 46,000 booking records affected by Amadeus breach NST Online",
+  "published": "2026-12-02T21:54:55Z",
+  "collected": "2026-12-07T11:57:45Z"
  },
  {
   "id": "5c0e77b602142a7a",
