@@ -1,5 +1,29 @@
 [
  {
+  "id": "9a0114b0688db091",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Le capital de lux-Airport augmenté - Lequotidien",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQmJuOGtXOVl2Q0JfZmhRWWdWWTBMOTdIQTgzOE4za3JPQUxpMHhFREo4U1ZIaFk4RnpKeTZXMzkySlRuV0gtdjc0VTI1UkFRQllnNV9HUkZPOFp2dnQ1U010QXVUeTd1U2ZGUHk3ZDNmTnV1MlY5TEpJa2hqd2Z3Nk5NeU8?oc=5",
+  "summary": "Le capital de lux-Airport augmenté Lequotidien",
+  "published": "2026-12-06T18:01:31Z",
+  "collected": "2026-12-07T03:47:59Z"
+ },
+ {
+  "id": "869c41b2234283ea",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Finland picks Citation Ascend to replace military Learjets as GPS jamming shapes requirements - Air Data News",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTE1mNEFMczFFTTJPa1FGQU1hU2VKMkVwZlpzV2tDUEFqSC00WDhiUzFYMnR4OVhNRVVsSURjcy13dnVrV1RyMF9rUGtpMzV4eXd1WFdFV2FlSlB0ektxT3JnaDRMNms3cDlGUXRUQmVtY0ttRW1rUlRUUkRTNUdsZjVVR2cxUk9CMTY4VEZLWXlSUWpoYS12M3J6R2lMTGRLS2NGQ1p0ekkweDY3aVJGcXk0Qk91dFlFSnJybE5iYw?oc=5",
+  "summary": "Finland picks Citation Ascend to replace military Learjets as GPS jamming shapes requirements Air Data News",
+  "published": "2026-12-06T12:17:29Z",
+  "collected": "2026-12-07T03:47:59Z"
+ },
+ {
   "id": "7384d4de31dca8a1",
   "source": "gn-eurocontrol-icao",
   "source_name": "Google News – EUROCONTROL et ICAO (cybersécurité, ATM)",
@@ -154,6 +178,18 @@
   "summary": "Wie landen Luxair-Piloten bei starkem Nebel? Luxemburger Wort",
   "published": "2026-12-03T09:45:00Z",
   "collected": "2026-12-04T03:29:51Z"
+ },
+ {
+  "id": "b0754ed5d44dad30",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Technical glitch leaks data of 141 international airlines’ fliers - CISO Mag",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQUl2UWxCeGd2aC1GdXZDTi1KZThXblIxZkE5c3AxNW5aRVdqb3BtU1psRElPYW0xRWpnbGZ5MEtrTUh2MW5MRENEbDhDUzVseS1JNzdzZkNnbXhEbXJIcURmdEJxSnJCVTZDbC12WU5ENnA0WHMtWTlINk9jR20zVDlQUlBTS0NoT1o0YTB30gGOAUFVX3lxTFBBSXZRbEJ4Z3ZoLUZ1dkNOLUplOFduUjFmQTlzcDE1blpFV2pvcG1TWmxESU9hbTFFamdsZnkwS2tNSHYxbkxEQ0RsOENTNWx5LUk3N3NmQ2dteERtckhxRGZ0QnFKckJVNkNsLXZZTkQ2cDRYcy1ZOUg2T2NHbTNUOVBSUFNLQ2hPWjRhMHc?oc=5",
+  "summary": "Technical glitch leaks data of 141 international airlines’ fliers CISO Mag",
+  "published": "2026-12-03T03:08:55Z",
+  "collected": "2026-12-07T03:47:59Z"
  },
  {
   "id": "091c539baedcb198",
@@ -2172,6 +2208,18 @@
   "collected": "2026-11-21T03:13:53Z"
  },
  {
+  "id": "9fa46715cfc15382",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Skypark: les dessous du géant du Findel se dévoilent - Paperjam",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50eXVtR0VRUlYtOTJTS0N3N1ZfRHdoMmtYVGwtdU9ud1BNei1kbUliRldua0REM2RFa3d5NDNsUm82Z1hOcTY4a05vek1nMW1oUF9xaWNOZmRUbUhSZF9HeGI0VGtPQzMzcXRmYzFEb0sxTlhITnoxaDBJeHhBSFk?oc=5",
+  "summary": "Skypark: les dessous du géant du Findel se dévoilent Paperjam",
+  "published": "2026-11-19T08:00:00Z",
+  "collected": "2026-12-07T03:47:59Z"
+ },
+ {
   "id": "64438601a0d6cae0",
   "source": "gn-partis",
   "source_name": "Google News – Part-IS et cybersécurité aviation",
@@ -3636,6 +3684,18 @@
   "collected": "2026-12-06T03:48:11Z"
  },
  {
+  "id": "a0b18943763ebf3d",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Amadeus Flaw Clouds 37 Months of Airline Data [2026] - shattered.io",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUE1fVmpWZ2h5T016REtBdVlGTWlrTTVQR3JtYmlVWV9kWkYtVDZVR3ZTdk9EOWhGcUJIbmlkX0NvSm5ta0pwQlNCS2VUT01sWWtzYTRGVmFFeWdNZ1hkNTNUTHZHVFRZY2F6cDVOZmtrUFVqQXR1R0tYNXJkazB5XzlHd3RNZ0JXMGRHMGdB?oc=5",
+  "summary": "Amadeus Flaw Clouds 37 Months of Airline Data [2026] shattered.io",
+  "published": "2026-11-02T08:44:57Z",
+  "collected": "2026-12-07T03:47:59Z"
+ },
+ {
   "id": "e4ca320b595721b4",
   "source": "gn-supply",
   "source_name": "Google News – Fournisseurs critiques de l'aviation",
@@ -4932,6 +4992,18 @@
   "collected": "2026-11-23T03:48:06Z"
  },
  {
+  "id": "7e4b1f9515d0b304",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "GPS Jamming Over Los Angeles: United Crews Report It - MiGFlug",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM1psTEdyRXRXOUZyc1JJa1lvZGwwbFIxVjFFbGJPeDdVWGlDMWc2S2FqczlqWTBabWZmSl91ZTRRdk5lNG1KMEpmWHpKVGNheERRc25DaGEyWnMyOUVHck1UNjJvZkFuVUlyUk1KZFduNmYyeTl5MlBUY0h2WWIxTHh2anowNTZEV2JkUHQyRFg4eEo5?oc=5",
+  "summary": "GPS Jamming Over Los Angeles: United Crews Report It MiGFlug",
+  "published": "2026-09-26T07:00:00Z",
+  "collected": "2026-12-07T03:47:59Z"
+ },
+ {
   "id": "c328e6d1cbeeb21f",
   "source": "gn-gouv-lu-aviation",
   "source_name": "Google News – gouvernement.lu (DAC, aviation)",
@@ -5374,6 +5446,18 @@
   "summary": "Northrop Lumberjack Drone Flies GPS-Free on Quantum Navigation MiGFlug",
   "published": "2026-09-12T07:00:00Z",
   "collected": "2026-11-24T03:47:48Z"
+ },
+ {
+  "id": "97a01e6766917b63",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Lumberjack Quantum Navigation Beats GPS Jamming - MiGFlug",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRmNWb0toS1dmUnRlWkZHUUtsQXZmeGdJa2hiMTFaTGFaMmxBaDRPZ1ZldUJQUkpMZlQ4VmJEb3ZrekxBVVZ1b3YxMW1MdjhGZ21ReUdrWjZnWWZKNjRhbkRsUlJKMWowNGFPMERuYl94VmhKTjNabWM1cndUZ3RuSzNUMG11dVNRQ3llaEMxekExUkhqNHc?oc=5",
+  "summary": "Lumberjack Quantum Navigation Beats GPS Jamming MiGFlug",
+  "published": "2026-09-12T07:00:00Z",
+  "collected": "2026-12-07T03:47:59Z"
  },
  {
   "id": "e6f6298a693df29b",
