@@ -7161,5 +7161,130 @@
   "pourquoi": "Contexte de menace pour les opérateurs luxembourgeois desservant l'Europe de l'Est, à intégrer dans leur appréciation des risques.",
   "doublon_de": "aeadc89a7aa8d7eb",
   "analysed_at": "2026-12-06T03:50:46Z"
+ },
+ "9a0114b0688db091": {
+  "resume": "Le capital de lux-Airport, l'exploitant de l'aéroport du Findel, a été augmenté. Seul le titre est disponible ; l'opération est d'ordre financier.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 20,
+  "action": "Rien",
+  "pourquoi": "Information financière sur une entité supervisée, sans volet sécurité de l'information.",
+  "analysed_at": "2026-12-07T03:50:35Z"
+ },
+ "869c41b2234283ea": {
+  "resume": "La Finlande remplace ses Learjet militaires par des Citation Ascend, en tenant compte du brouillage GPS dans ses exigences. Le brouillage devient un critère d'acquisition des aéronefs.",
+  "tags": [
+   "GNSS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 30,
+  "action": "Lire",
+  "pourquoi": "Illustre l'intégration de la résilience GNSS dans les choix d'équipement ; contexte, aviation militaire.",
+  "analysed_at": "2026-12-07T03:50:35Z"
+ },
+ "7384d4de31dca8a1": {
+  "resume": "L'autorité de l'aviation civile du Qatar accueille des réunions des groupes de travail de l'OACI sur la cybersécurité de l'aviation civile. Ces groupes préparent les normes et orientations internationales en la matière.",
+  "tags": [
+   "Réglementation",
+   "Gouvernance"
+  ],
+  "exigences": [],
+  "perimetre": "DAC",
+  "score": 45,
+  "action": "Suivre",
+  "pourquoi": "Les travaux OACI sur la cybersécurité alimentent à terme les SARPs et l'évolution de Part-IS ; à suivre pour les comptes rendus.",
+  "analysed_at": "2026-12-07T03:50:35Z"
+ },
+ "b0754ed5d44dad30": {
+  "resume": "Selon CISO Mag, une erreur technique a exposé des données de voyageurs de 141 compagnies aériennes internationales. Le titre ne nomme ni le prestataire ni la nature des données ; un lien avec la fuite Amadeus n'est pas établi.",
+  "tags": [
+   "Incident",
+   "Fournisseur",
+   "Supply chain"
+  ],
+  "exigences": [
+   "IS.I.OR.235",
+   "IS.I.OR.230"
+  ],
+  "perimetre": "Entités",
+  "score": 60,
+  "action": "Suivre",
+  "pourquoi": "Avec 141 compagnies touchées, un prestataire commun est probable ; vérifier si des compagnies luxembourgeoises sont concernées dès que le prestataire est connu.",
+  "analysed_at": "2026-12-07T03:50:35Z"
+ },
+ "9fa46715cfc15382": {
+  "resume": "Paperjam présente Skypark, le complexe immobilier de bureaux et de commerces au Findel.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 5,
+  "action": "Rien",
+  "pourquoi": "Immobilier, hors sujet.",
+  "analysed_at": "2026-12-07T03:50:35Z"
+ },
+ "a0b18943763ebf3d": {
+  "resume": "Shattered.io revient sur la faille Amadeus et ses 37 mois de données de compagnies potentiellement exposées.",
+  "tags": [
+   "Incident",
+   "Fournisseur",
+   "Supply chain"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 50,
+  "action": "Suivre",
+  "pourquoi": "Suite de la fuite Amadeus déjà suivie.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-12-07T03:50:35Z"
+ },
+ "7e4b1f9515d0b304": {
+  "resume": "Des équipages de United ont signalé un brouillage GPS au-dessus de Los Angeles.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 30,
+  "action": "Rien",
+  "pourquoi": "Épisode déjà suivi.",
+  "doublon_de": "6d85077c9e781bdc",
+  "analysed_at": "2026-12-07T03:50:35Z"
+ },
+ "97a01e6766917b63": {
+  "resume": "Article sur Lumberjack, une solution de navigation quantique présentée comme résistante au brouillage GPS.",
+  "tags": [
+   "GNSS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 20,
+  "action": "Rien",
+  "pourquoi": "Technologie émergente, contexte uniquement.",
+  "analysed_at": "2026-12-07T03:50:35Z"
+ },
+ "f210078008b85677": {
+  "resume": "Paperjam détaille les vols entre le Findel et New York : billets, durée et trajet.",
+  "tags": [
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 5,
+  "action": "Rien",
+  "pourquoi": "Article commercial, hors sujet.",
+  "analysed_at": "2026-12-07T03:50:35Z"
  }
 }

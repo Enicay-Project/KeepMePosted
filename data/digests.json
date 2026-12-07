@@ -406,5 +406,31 @@
     "note": "Harmonisation EASA–FAA : à lire si la cybersécurité en certification est abordée."
    }
   ]
+ },
+ "2026-12-07": {
+  "date": "2026-12-07",
+  "synthese": "Rien de nouveau sur Part-IS, NIS2 ou le projet de loi 8364. Un point à suivre : CISO Mag signale une erreur technique ayant exposé des données de voyageurs de 141 compagnies aériennes, sans nommer le prestataire ; selon son identité, les compagnies luxembourgeoises pourraient être concernées. À noter aussi la tenue au Qatar de réunions des groupes de travail de l'OACI sur la cybersécurité, dont les conclusions pèseront sur les futures normes. La fuite Amadeus reste en arrière-plan.",
+  "une": [
+   {
+    "id": "b0754ed5d44dad30",
+    "note": "141 compagnies exposées : identifier le prestataire, puis vérifier l'exposition des compagnies LU."
+   },
+   {
+    "id": "7384d4de31dca8a1",
+    "note": "Groupes de travail OACI cyber : guetter les comptes rendus."
+   },
+   {
+    "id": "904dfc7e6eeb2285",
+    "note": "Amadeus : au moins 15 compagnies, toujours à évaluer avec le CISO."
+   },
+   {
+    "id": "869c41b2234283ea",
+    "note": "Résilience GNSS intégrée aux achats d'avions : contexte."
+   },
+   {
+    "id": "9a0114b0688db091",
+    "note": "Augmentation de capital de lux-Airport : pour information."
+   }
+  ]
  }
 }
