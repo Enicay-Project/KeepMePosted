@@ -173,14 +173,15 @@
 "https://www.enisa.europa.eu/news/exploring-the-evolution-of-the-cyber-threat-landscape-how-dependencies-weaken-our-digital-resilience ",
 "https://www.enisa.europa.eu/news/first-steps-forward-for-the-implementation-of-the-health-action-plan ",
 "https://www.enisa.europa.eu/news/have-your-say-on-the-certification-of-eu-managed-security-services ",
+"https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography ",
 "https://www.enisa.europa.eu/news/joint-statement-on-critical-php-vulnerabilities ",
 "https://www.enisa.europa.eu/news/joint-statement-on-cyber-incidents-in-refrigeration-systems-across-the-eu ",
 "https://www.enisa.europa.eu/news/sweden-sweeps-the-winning-title-of-the-european-cybersecurity-challenge ",
 "https://www.enisa.europa.eu/news/the-cra-single-reporting-platform-is-launched",
 "https://www.enisa.europa.eu/news/the-cra-single-reporting-platform-is-launched "
 ],
-"raw_links": 129,
-"matched": 4
+"raw_links": 190,
+"matched": 14
 },
 "certeu-advisories": {
 "seen": [
@@ -205,10 +206,11 @@
 "https://cert.europa.eu/publications/security-advisories/2026-019/",
 "https://cert.europa.eu/publications/security-advisories/2026-020/",
 "https://cert.europa.eu/publications/security-advisories/2026-021/",
-"https://cert.europa.eu/publications/security-advisories/2026-022/"
+"https://cert.europa.eu/publications/security-advisories/2026-022/",
+"https://cert.europa.eu/publications/security-advisories/2026-023/"
 ],
-"raw_links": 182,
-"matched": 22
+"raw_links": 188,
+"matched": 23
 },
 "circl": {
 "seen": [
@@ -441,11 +443,13 @@
 "https://www.icao.int/news/cop-31-icao-champions-global-approach-aviation-emissions",
 "https://www.icao.int/news/delegates-support-renewed-leadership-icao-drive-investment-aviation-and-air-connectivity",
 "https://www.icao.int/news/ethiopia-indonesia-oman-and-turkiye-elected-icao-council",
+"https://www.icao.int/news/global-aviation-community-charts-future-advanced-air-mobility",
 "https://www.icao.int/news/global-economic-reform-essential-transformation-international-air-transport",
 "https://www.icao.int/news/global-summit-seeks-sustainable-economic-blueprint-aviation-growth",
 "https://www.icao.int/news/governments-seek-greater-economic-growth-through-reforms-global-air-transport",
 "https://www.icao.int/news/icao-member-states-identify-reforms-support-innovation-and-environmental-sustainability-civil",
 "https://www.icao.int/news/icao-talks-result-strengthened-cooperation-among-middle-eastern-states-aviation-issues",
+"https://www.icao.int/news/international-civil-aviation-day-turning-global-ambition-lasting-progress",
 "https://www.icao.int/news/new-exhibition-highlights-progress-towards-eliminating-aviation-fatalities",
 "https://www.icao.int/news/stronger-regulatory-frameworks-will-strengthen-civil-aviation-worldwide"
 ],

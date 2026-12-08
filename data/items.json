@@ -1,5 +1,53 @@
 [
  {
+  "id": "2427af9fb91d8d85",
+  "source": "icao-news",
+  "source_name": "ICAO – Actualités",
+  "category": "Réglementation",
+  "zone": "INT",
+  "title": "International Civil Aviation Day: Turning global ambition into lasting progress",
+  "link": "https://www.icao.int/news/international-civil-aviation-day-turning-global-ambition-lasting-progress",
+  "summary": "",
+  "published": "2026-12-08T03:47:39Z",
+  "collected": "2026-12-08T03:47:39Z"
+ },
+ {
+  "id": "f994379a0cc422db",
+  "source": "icao-news",
+  "source_name": "ICAO – Actualités",
+  "category": "Réglementation",
+  "zone": "INT",
+  "title": "Global aviation community charts the future of Advanced Air Mobility",
+  "link": "https://www.icao.int/news/global-aviation-community-charts-future-advanced-air-mobility",
+  "summary": "",
+  "published": "2026-12-08T03:47:39Z",
+  "collected": "2026-12-08T03:47:39Z"
+ },
+ {
+  "id": "340e71efa20efe6d",
+  "source": "enisa-news",
+  "source_name": "ENISA – Actualités",
+  "category": "Réglementation",
+  "zone": "EU",
+  "title": "Impact of AI on Post Quantum Cryptography",
+  "link": "https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography ",
+  "summary": "",
+  "published": "2026-12-08T03:47:39Z",
+  "collected": "2026-12-08T03:47:39Z"
+ },
+ {
+  "id": "ad2550513709891e",
+  "source": "certeu-advisories",
+  "source_name": "CERT-EU – Avis de sécurité",
+  "category": "Vulnérabilité",
+  "zone": "EU",
+  "title": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server Monday, December 07, 2026 03:16:17 PM CET On 6 December 2026, Microsoft published a security advisory for a vulnerability affecting Exchange Server Outlook Web Access (OWA), tracked as CVE-2026-145693, which can lead to arbitrary",
+  "link": "https://cert.europa.eu/publications/security-advisories/2026-023/",
+  "summary": "",
+  "published": "2026-12-08T03:47:39Z",
+  "collected": "2026-12-08T03:47:39Z"
+ },
+ {
   "id": "0046ff2beba93010",
   "source": "easa-news",
   "source_name": "EASA – Actualités",
@@ -4428,6 +4476,18 @@
   "collected": "2026-11-30T03:48:14Z"
  },
  {
+  "id": "3cb11eb0a25ae274",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Japan Airlines Breach Hits 92,000 Passengers via Amadeus - gblock.app",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUk5IYlNIRWN3Y2dlcmxmYjNCcndsSHRQRVFhQVFoaExsTHhaYXEyMVZPcnFYWU9TSjEzNUJKbThRWjlnUmdZMVJUYnpSNGp5OHNveVl3NllITlBmbU9ueDAzT3lfQXhLVGk4Mm5JMHEzMnJxazh4M0lidGQ0Qll2bEtvcUVzSXludWow?oc=5",
+  "summary": "Japan Airlines Breach Hits 92,000 Passengers via Amadeus gblock.app",
+  "published": "2026-10-30T07:00:00Z",
+  "collected": "2026-12-08T03:47:39Z"
+ },
+ {
   "id": "a4f2d515325ad341",
   "source": "gn-supply",
   "source_name": "Google News – Fournisseurs critiques de l'aviation",
@@ -4774,6 +4834,18 @@
   "summary": "Skyband Systems begins production of M100 avionics GPS World",
   "published": "2026-10-19T07:00:00Z",
   "collected": "2026-11-26T11:22:54Z"
+ },
+ {
+  "id": "43c5935e17926c04",
+  "source": "gn-nis2-lu",
+  "source_name": "Google News – NIS2 au Luxembourg",
+  "category": "Réglementation",
+  "zone": "LU",
+  "title": "2 ans de NIS2 : les entreprises belges sont-elles mieux protégées aujourd’hui ? - ITdaily.",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zYWhsbjREel9ocjhsZEU4d1U1anNDamtqMk4yaDU1UlZfMEROcC12X2FYOTRYdTNVaEIxNTRzc3MwNFE2bDVSMklpaU9hVTVTU0lGQ1Jkc052TVk0SzNtVFBOdzk3aEJ3QzdOQ2czbHM1SkxWTG41YldZYm16bVU?oc=5",
+  "summary": "2 ans de NIS2 : les entreprises belges sont-elles mieux protégées aujourd’hui ? ITdaily.",
+  "published": "2026-10-19T07:00:00Z",
+  "collected": "2026-12-08T03:47:39Z"
  },
  {
   "id": "b8143a55a507aec7",
