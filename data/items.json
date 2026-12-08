@@ -1,5 +1,17 @@
 [
  {
+  "id": "c8605687477e6d0c",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "How GPS Works: Atomic Clocks, Einstein and the Jamming Threat - MiGFlug",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVkNWcFIzdGJzYTRJdF9lOFBhcWFXYTg2NUl4VnY4bXdZOGtSSXRZMHo1U01fN0xJVjNybjIyLTZZVkJxZXNsME5kYkxQUFUwSG9SYVkzWGNvMk9hdHRxR2Vwd1Qtdmg2dVJlWXkwVHpzQlFOZ0VRUlY0VW00OEVDUmdvaVh4c3YtYkZWSzk4N2doR2VWTjVlN2lMTUJoX1hZLXlOcmQ1ak5uRkE?oc=5",
+  "summary": "How GPS Works: Atomic Clocks, Einstein and the Jamming Threat MiGFlug",
+  "published": "2026-12-08T10:19:10Z",
+  "collected": "2026-12-08T13:36:04Z"
+ },
+ {
   "id": "2427af9fb91d8d85",
   "source": "icao-news",
   "source_name": "ICAO – Actualités",
@@ -226,6 +238,18 @@
   "summary": "La police débarque au Findel et fait passer des alcootests L'essentiel",
   "published": "2026-12-03T16:01:20Z",
   "collected": "2026-12-04T03:29:51Z"
+ },
+ {
+  "id": "aba5a3ebaac9ecfa",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Cargolux verliert in China an Flughöhe - Luxemburger Wort",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPajE4SHVkMkVzRXZuWktRRzJGMVlfVUZJM1ZxOWZ0b01rb0lPV2oyXzQ4SnNWM19xY05xVjZWYTF5OUZ2eTFjT2lZVC1DTmZBMTF6ZlpVS3QxeUswcXFPMktXV2pSS281eFBuZVZPaDZXQ1VYbTVOeUMyU2E5dEowQmVSZTE2aGJpQWFJcTF3?oc=5",
+  "summary": "Cargolux verliert in China an Flughöhe Luxemburger Wort",
+  "published": "2026-12-03T15:30:00Z",
+  "collected": "2026-12-08T13:36:04Z"
  },
  {
   "id": "40bad18be2db30e0",
@@ -4800,6 +4824,18 @@
   "collected": "2026-11-24T03:47:48Z"
  },
  {
+  "id": "263e6022764792c0",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Contrôles américains au Findel: le Luxembourg examine l’option - Paperjam",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUmpZemt6MmJBOWdOd1MyVTRoVkJzZGpyVWZxY2Zwd3Fnb0RDem0xc1JhdUlNeF9kZXVwSFFkdjlWWURRQUhuN19wSEIybmoxMVliT2E4V3ZqamlhM1hlRTRWS19kaFJ4NXR2bWJtLS04NUFYUURRMWtmeTBRTWJrVWJhXzdQcG9PTTE2eTJhTFYxdw?oc=5",
+  "summary": "Contrôles américains au Findel: le Luxembourg examine l’option Paperjam",
+  "published": "2026-10-20T07:00:00Z",
+  "collected": "2026-12-08T13:36:04Z"
+ },
+ {
   "id": "bb848cfe7a05dd2e",
   "source": "gn-lu-acteurs",
   "source_name": "Google News – Acteurs aviation luxembourgeois",
@@ -5088,6 +5124,18 @@
   "collected": "2026-11-23T11:05:37Z"
  },
  {
+  "id": "f87f04763516beec",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "(+) Nuisances du Findel : «La situation actuelle est plus constructive» - Lequotidien",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZXplbktmbUlkcUdLWkI2MDhhOW5HZ3k3UFc2Rm9jOHBWYW0tOUhRc1l5NEN4UlRFclVPMTVHUllzd1pweVoxSE90RjE5X2xqdFRhNTBZLTZ4YWJSbVZ1aFRBZE1JRGt2cDIwYnhKZkd4VkU3RGdaN1VJVW4wSEVUZ0JCNDBfVC00RkltQ2JWenQydHF2dmpWbFY1VURkZ2pXa0NvM1N0WWcwMTZ4aWc?oc=5",
+  "summary": "(+) Nuisances du Findel : «La situation actuelle est plus constructive» Lequotidien",
+  "published": "2026-09-29T07:00:00Z",
+  "collected": "2026-12-08T13:36:04Z"
+ },
+ {
   "id": "6d85077c9e781bdc",
   "source": "gn-gnss",
   "source_name": "Google News – Brouillage et spoofing GNSS",
@@ -5208,6 +5256,18 @@
   "collected": "2026-11-24T03:47:48Z"
  },
  {
+  "id": "e69943719bb6d44b",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Survols du Findel : «Des engins d’envergure, pas des petits drones privés» - Lequotidien",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMENUdlJFbnRoVlJRVGNoZWQ3bmk1ajFMYjE0Y0J5SUlGaFZ0OWo4V0h0TUZpOVR4dGR1ck9yUHc2bVN4ZURxQnFOTUVfRzVjRGM2Y1Z2eWxETU5XMEU4QVJhSnhvSFY5TVFQUU1PZ0x6R2lFMkR5d1FGZzBYNDkzOTVMU3VqWXdfMHNEd0ZvVWE2UkxhTUI1U3JIUkcta1lZSHNhSzRaS2xTU1FRZ1RHWVdFTk9fR3Fra21aNVZB?oc=5",
+  "summary": "Survols du Findel : «Des engins d’envergure, pas des petits drones privés» Lequotidien",
+  "published": "2026-09-24T07:00:00Z",
+  "collected": "2026-12-08T13:36:04Z"
+ },
+ {
   "id": "c2106e1ea55dbd53",
   "source": "gn-gnss",
   "source_name": "Google News – Brouillage et spoofing GNSS",
@@ -5254,6 +5314,18 @@
   "summary": "GAO Flags FAA Jamming, Spoofing Gaps AVweb",
   "published": "2026-09-22T07:00:00Z",
   "collected": "2026-11-24T03:47:48Z"
+ },
+ {
+  "id": "75623f21be7a5894",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Survols de drones au Findel: «Il n'y a actuellement aucun danger pour les citoyens» - Virgule.lu",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVTlHdWNOOFNaTzVQSXFLUE1Lc2w3RTdsVG53UXB6WWVXTlJHdzV4VlcxUWx5VWxsZVpsUWxvN2k2MW5fMmh1N3JMY1RlLXhrYzBBalBNTTg5Ym1tSDFMeC03Vy0za3YtWG9ZMi1uX0U2NDJPNmNiUEtOM0xxWWg3b3ozdUFKZlNUZkJhdWdYWS10clJXeU05VHZvRUcxMDliU1lJMHRnLUR4X3RzQWhKN3lsb0d6UlRCVC1lLTl3d0NNcnVrMG9V?oc=5",
+  "summary": "Survols de drones au Findel: «Il n'y a actuellement aucun danger pour les citoyens» Virgule.lu",
+  "published": "2026-09-22T07:00:00Z",
+  "collected": "2026-12-08T13:36:04Z"
  },
  {
   "id": "65b89761fd96a613",
@@ -5338,6 +5410,30 @@
   "summary": "Le Findel à nouveau fermé après des signalements de drones Paperjam",
   "published": "2026-09-21T07:00:00Z",
   "collected": "2026-12-04T03:29:51Z"
+ },
+ {
+  "id": "eec8a0740a152d9f",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Pour la deuxième fois en une semaine, des drones survolent le Findel - Virgule.lu",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYy0tS21HWkFucWNrRlJDU3ZHV2NwZXlOUjVIbm4yWnFwSFZFaXlnczdmYlVfVlVjaEU4YXh5UlFMWHQ0Z2FPbUxsTVlJazJ3dVc5SGxDVVlFeEREUG4zYlN1dVNJOGlGUExzLWwxeTFpTUVlSjdYWGV1emh0TWpXcTlFWFhkQWpHR0dOYzBBYi1wdmFPMk8yZGVYeDZTS3c2bHRPUlA0TlZ2Z0pVYzZyWFZwbDQ2S1E?oc=5",
+  "summary": "Pour la deuxième fois en une semaine, des drones survolent le Findel Virgule.lu",
+  "published": "2026-09-21T07:00:00Z",
+  "collected": "2026-12-08T13:36:04Z"
+ },
+ {
+  "id": "c9bc47c7b1822119",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Drones à Lux-Airport : Justine a mis 22 heures pour revenir de Glasgow - TV Lux - Naturellement Proche",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS1g2Njk2S0s2ZFMtdnNYaVJXQWdhZUFyeThnekdQRmRlOHpHMUZ0ZVE4U1MybVdDSFd0cENxN2Y0eVA1YTFleXZ2Y0FGSmI2QVE5ekYtaXVHU2dlTU5QZ2pwVnhNRUpHMXJxcHRyc3NLVjJzRFZpa1pvMkt5eXpjSExKdk8xQ2t1Rk80VDhxUEFuRzNCRkRoVHc2Rm5PNVI1S2U4QXhhdV80RzBVemFnTVpyaVg?oc=5",
+  "summary": "Drones à Lux-Airport : Justine a mis 22 heures pour revenir de Glasgow TV Lux - Naturellement Proche",
+  "published": "2026-09-21T07:00:00Z",
+  "collected": "2026-12-08T13:36:04Z"
  },
  {
   "id": "9d154eaa5c972319",
@@ -5448,6 +5544,18 @@
   "collected": "2026-12-05T03:47:55Z"
  },
  {
+  "id": "f4ac714166eda245",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Des drones «non identifiés» ont entraîné l’arrêt temporaire du Findel vendredi soir - Lequotidien",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNEI3bjBoTjFUeG93akNTS3ZIX0ZVTHBQMVBOQ29NRFAzLXFUTXVDR3MydDZYT3F1OWUwUldDc2dQcWI2MmFDeTdOMFBOcjJ6Wk53X285cjVBa2lhVGpPd3c5c0RvWlpRS0xveDhFbFJ2Zk5FaXpNWUFmUGN5UTNVeUVaZVlNZzlDUnhPb28xdDh1WHE2aGFpMHZYQk1UWGtrSGc5VVYzUTV5czNDSkdod01CUjAyYlBhZ1NUemlxNjh6eHRw?oc=5",
+  "summary": "Des drones «non identifiés» ont entraîné l’arrêt temporaire du Findel vendredi soir Lequotidien",
+  "published": "2026-09-19T07:00:00Z",
+  "collected": "2026-12-08T13:36:04Z"
+ },
+ {
   "id": "5e63b8ff2012bf26",
   "source": "gn-gnss",
   "source_name": "Google News – Brouillage et spoofing GNSS",
@@ -5470,6 +5578,30 @@
   "summary": "Multiple flights reported GPS jamming over Sweden in the past 24 hours airlive",
   "published": "2026-09-18T07:00:00Z",
   "collected": "2026-11-23T03:48:06Z"
+ },
+ {
+  "id": "ae50c8b4be1c666b",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Appel à témoins: La police cherche un voleur de téléphones au Findel - RTL Lëtzebuerg",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcTJGRkRscW5HUjRCVm1oV3lYem5jRkZ5Z3FxX3NjZE1DMlJfMlRzT0hTdmt6RFhfSEN5Y2xtTEQ2UVpBZzMtS25CeDlYNVNKdnpwcjJ4RXR2TjRjc3cwc2xxWXVHWWVPd0xMT2JjWFV3RGtERkU3QUI1YVp6a2p5Slc5SkVZTzFWOVV6NVBiOUFncThZZjhNcWRxcEktck0?oc=5",
+  "summary": "Appel à témoins: La police cherche un voleur de téléphones au Findel RTL Lëtzebuerg",
+  "published": "2026-09-18T07:00:00Z",
+  "collected": "2026-12-08T13:36:04Z"
+ },
+ {
+  "id": "170a429baeea066a",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Vol de téléphones au Findel, la police lance un appel à témoins - Lequotidien",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUHVpSENmRi1YazlVc1JkNWtFMVM3VVpIRklEU2tkRGZDNHVlME9HOTh2amoxbjdRR1hmdDdyWWlqajJIU0dUMGRRSDVGMERfNTZtQXd3OVhLNUh1MHpBc2RYeVAwNEc2SEw3YTJHUEFwVHVVMUxhOWdXT2NOdkVnMjlmTktOcWtaVnktSklKamE2X0FnOW5Cd0g1STR3Zk55WWFrU2xpTkhDT3kwU1Q2TzVn?oc=5",
+  "summary": "Vol de téléphones au Findel, la police lance un appel à témoins Lequotidien",
+  "published": "2026-09-18T07:00:00Z",
+  "collected": "2026-12-08T13:36:04Z"
  },
  {
   "id": "f702c6d29734d221",
@@ -5518,6 +5650,18 @@
   "summary": "Northrop Lumberjack: A Strike Drone That Flies Without GPS MiGFlug",
   "published": "2026-09-15T07:00:00Z",
   "collected": "2026-11-24T03:47:48Z"
+ },
+ {
+  "id": "035ca1fac0f0f93e",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Officier pilote de ligne chez Luxair, Léa Carlos vient de prendre son envol ! - Centre Presse Aveyron",
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOb0pTRlNNVzBzMHMwLXVUVmoxSU1XUFVBdnQ3dWtudmlRWnlXVFlDSmg1ZjVLR0lqWFVqREhTV0ptaS1WYUUtck5XTTBMV3dvUjUzVkFvZ29zbXduNGlFTHJNRzJaeU8tZkUyZmJncEhkODdRdVpMMVYxTncxUzQ4ajExaTh2Q0dtcE5WMGw1d2NvX1I0b2ZYOWpLOC0tRkNHallqTWFHMnN1cW1BQkE3aGktc1c2dG96dTBJNU9xLXY0VmEzZGpGNElHaWJka3Qzd2JfV3dGNFJkcWlVMkRpcg?oc=5",
+  "summary": "Officier pilote de ligne chez Luxair, Léa Carlos vient de prendre son envol ! Centre Presse Aveyron",
+  "published": "2026-09-15T07:00:00Z",
+  "collected": "2026-12-08T13:36:04Z"
  },
  {
   "id": "af806bd5b027a3e6",
@@ -5626,6 +5770,42 @@
   "summary": "Luxair proposera des vols directs vers cette capitale à la mode L'essentiel",
   "published": "2026-09-10T07:00:00Z",
   "collected": "2026-11-26T03:47:46Z"
+ },
+ {
+  "id": "f2cb1f6cbbb3c13d",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Malgré la hausse du prix du kérosène, Luxair n’envisage pas de réduire son programme de vols cet hiver - Virgule.lu",
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRXU5UGJjMWRpRGt2ak9GRk9TVzhkOGpZN3I1VjN6Q2tYTDRiM2piZTRTNTdjTGstaWZYMks5QWl2N1IxTjZDb2ZJNzZXd0pya090a1NtZXYyVmV5TFNua1B0ZlhQeG5ENHB5TkZXTGRHLTZKTnVIeGt0dm9MZVF4eHA1X0Nfd2lJTFZxZl9TZWZVcFM1TGpZZndPXzZ0VkJYVnJYb0ZOVnNqV0xodGdmUUF0QzdRTFR6NHk3bzJ5Y2FYRm9JclI4X0F3Yll1S3V5UWx0VEt0eFBxSlBneWpQZXE1Zw?oc=5",
+  "summary": "Malgré la hausse du prix du kérosène, Luxair n’envisage pas de réduire son programme de vols cet hiver Virgule.lu",
+  "published": "2026-09-10T07:00:00Z",
+  "collected": "2026-12-08T13:36:04Z"
+ },
+ {
+  "id": "56766fea196bc5ca",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Olise, Kane, Neuer : Les joueurs du Bayern passeront par le Findel samedi soir - RTL Lëtzebuerg",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLUdTV0RDcFZldExaVTlFRzlMdFZuWkJVMTdVT3haU053NzFTNU5FUXZHV1dUa2k5eEREVnhvMVg2T3JzdTNsaUpjSlFpazhrVThKSkVaU09STjBXZmVGZGJJb2FXWk5NSHJnLWdyclF4SWhGLTZnT2JaNUZGX0pLaDdoNkNwNUNCa0ozcE00eXozQjk1SXVTaWxjcFhfbW0yMDZnS2pJSTB4Ny1sZ1E?oc=5",
+  "summary": "Olise, Kane, Neuer : Les joueurs du Bayern passeront par le Findel samedi soir RTL Lëtzebuerg",
+  "published": "2026-09-10T07:00:00Z",
+  "collected": "2026-12-08T13:36:04Z"
+ },
+ {
+  "id": "cc23680a102165d8",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Une capitale très prisée: Luxair annonce une nouvelle destination pour 2027 - RTL Lëtzebuerg",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWGtyU0p5Z2ZIY0ExTnNsUkV5Q1hqSXFnTDZZMGp4Yk5YbG91bkliZTVac3RUNC0wcTJLS05tbXZfYkc1cTdOTUhTNUVoSkFvaDZRVVAwMXRqUm1YZDhwSkd6SHZPTUMzZm5PLXhNbDZyUDl5T0NfM0F1a3VGZHo4cWhJRVJTeURUOUlvY2RWTFNnWW1YYzY3Y1Q3MnpycGFMMXc?oc=5",
+  "summary": "Une capitale très prisée: Luxair annonce une nouvelle destination pour 2027 RTL Lëtzebuerg",
+  "published": "2026-09-10T07:00:00Z",
+  "collected": "2026-12-08T13:36:04Z"
  },
  {
   "id": "56ef68fdf33fe3aa",
@@ -5856,6 +6036,18 @@
   "collected": "2026-12-05T03:47:55Z"
  },
  {
+  "id": "3c32add0bd02ed2b",
+  "source": "gn-eurocontrol-icao",
+  "source_name": "Google News – EUROCONTROL et ICAO (cybersécurité, ATM)",
+  "category": "Acteurs",
+  "zone": "EU",
+  "title": "Inside EUROCONTROL’s Cloud Transformation with Red Hat - Technology Magazine",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQlJnbTJkb2tjOWJMU1RtdlNwM0swRG94WGNucldKWklDcE9BX0U0Y2lmZy1LbFp4SS1aa1hPbEUzekNiNktiNW1xU1VFSnBxNUwxbWxmWnRISHVzNTlIWEZXNXFqOTE3TDNlVmVJa1ViSDhEeWVpN3Q3cThxVUI1bjZBamxCbmxpQzFyRy13X3ZZcmM?oc=5",
+  "summary": "Inside EUROCONTROL’s Cloud Transformation with Red Hat Technology Magazine",
+  "published": "2026-09-01T07:00:00Z",
+  "collected": "2026-12-08T13:36:04Z"
+ },
+ {
   "id": "f56a77bb3b98e71f",
   "source": "gn-lu-acteurs",
   "source_name": "Google News – Acteurs aviation luxembourgeois",
@@ -5866,6 +6058,18 @@
   "summary": "Vu du ciel : Delta Air Lines, Aeromexico, Luxair, Alaska Airlines, United, American Airlines, Ryanair, Lufthansa, etc. LaQuotidienne.fr",
   "published": "2026-08-31T07:00:00Z",
   "collected": "2026-11-21T03:48:10Z"
+ },
+ {
+  "id": "228c9e0de061313d",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "En raison de la guerre en Iran: Luxair suspend ses vols prévus vers Abou Dabi et Dubaï - RTL Lëtzebuerg",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV0J6QWwzRGVUOE1TTFNJVzRpc3lEeU83TlNBd1Mxdjhwa2htYVBhQVFzVEtYRUpmbDhPRzk5Zlp6SFVnNEFJLUxfV3FfXzhkSHY4amZWa2RkQ1huNkVxdnVSRXhtaXU4MUZNZnFSTTRHX09LNzVmTmxtTnYwQ3ZjTXU5YzRjdndfMVlfMldpRWROYWRaNEVxcXVRdUF5OGloM1Mw?oc=5",
+  "summary": "En raison de la guerre en Iran: Luxair suspend ses vols prévus vers Abou Dabi et Dubaï RTL Lëtzebuerg",
+  "published": "2026-08-31T07:00:00Z",
+  "collected": "2026-12-08T13:36:04Z"
  },
  {
   "id": "2af8f0e654789afe",
@@ -5938,6 +6142,18 @@
   "summary": "Luxair reçoit ses deux premiers Boeing 737-8 Paperjam",
   "published": "2026-08-28T07:00:00Z",
   "collected": "2026-12-05T03:47:55Z"
+ },
+ {
+  "id": "5afaf2b3def26553",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Luxair modernise sa flotte: Les deux premiers Boeing 737-8 livrés au Findel - RTL Lëtzebuerg",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPel9iMmhrLUpxS1M0SWZXckNPR1lEUW9zT2lWWHJQbWF3UmtkOVdHaVN1a0h5YWFvS0FNNFBXQVdEb1lsUEREakl3WElWZnhYVElsVlhWU0V4eUladHo3M3Rua0FhbG5fUlp0QnR0MEJ2OEJPX3Y3Wm5wcm1WdEN1RlljbHNjTlE2V3B1NUoyel9oSmFtOV8tbkJ0SQ?oc=5",
+  "summary": "Luxair modernise sa flotte: Les deux premiers Boeing 737-8 livrés au Findel RTL Lëtzebuerg",
+  "published": "2026-08-28T07:00:00Z",
+  "collected": "2026-12-08T13:36:04Z"
  },
  {
   "id": "f36b68c8a27d3187",
@@ -6024,6 +6240,18 @@
   "collected": "2026-12-01T03:48:27Z"
  },
  {
+  "id": "da34fd1e7bd484f4",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Porto est la destination la plus desservie depuis le Findel, d’autres villes en forte progression - Virgule.lu",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOc2JYNFVmWGlZZHF2X01UUUE1MWs1X2VjQXJuZmxyeFBJMnZxUHJfTkkzOHhOdkNmTi1OX3ZDZkktajVLU09hZ2U5XzFtYk5TRUZJdzdDOFh3aFlRODVvWHV2T0kxQjkySUl6WHhSREhRZWI1RzFjSXZVOHFzaUVJMmNhV2NlaDF6Z1UtX2tOc3JFd2JhVkhRdWRtdFd6RmFFRWJ2SGFBSVotblFzZVRRZDAzLWxFOEJUeTBJMjlPVkRDMnFQQVh4alVob3BLZUpPYzFRNEtIbUl5Qno1?oc=5",
+  "summary": "Porto est la destination la plus desservie depuis le Findel, d’autres villes en forte progression Virgule.lu",
+  "published": "2026-08-22T07:00:00Z",
+  "collected": "2026-12-08T13:36:04Z"
+ },
+ {
   "id": "57e81f8f2752bf7a",
   "source": "gn-eurocontrol-icao",
   "source_name": "Google News – EUROCONTROL et ICAO (cybersécurité, ATM)",
@@ -6034,6 +6262,18 @@
   "summary": "CAAB steps up cyber security ahead of ICAO audit | News Bangladesh Sangbad Sangstha (BSS)",
   "published": "2026-08-20T07:00:00Z",
   "collected": "2026-11-24T03:47:48Z"
+ },
+ {
+  "id": "b07cfb4a2454b6f3",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "\"Inacceptable\": les bombardiers d’eau de Cargolux quittent leur base faute d’entraînement - RTL Lëtzebuerg",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSnNkZHhlRTV0eGxhUnNrc01la0VXWEowUl9IMFdweU0wU3Y3S3FIdUk1ZXpFaUdFbGlVdDNGVDRfZnJJalJNTUx3ckNZZUlMTHdlTFFjeDNNenZIM1FMM21TUnhrN0l4MnM2TTRKaXZzalJvLWNFUVBoY3MxWEFhb244eGthekpwV2pYdGRqem9kOXJ1UmNnRFRZdy1FRlZMSlJqT3MzRmE4Zlk2Q1Yxekg4Z2RMTF8yODgwQkVrMEtBTGRhRE5CLW5lQmw?oc=5",
+  "summary": "\"Inacceptable\": les bombardiers d’eau de Cargolux quittent leur base faute d’entraînement RTL Lëtzebuerg",
+  "published": "2026-08-19T07:00:00Z",
+  "collected": "2026-12-08T13:36:04Z"
  },
  {
   "id": "aa1038e2607e1376",
