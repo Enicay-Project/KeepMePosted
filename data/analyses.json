@@ -7286,5 +7286,134 @@
   "action": "Rien",
   "pourquoi": "Article commercial, hors sujet.",
   "analysed_at": "2026-12-07T03:50:35Z"
+ },
+ "ad2550513709891e": {
+  "resume": "Le CERT-EU signale une vulnérabilité zero-day critique dans Microsoft Exchange Server, affectant Outlook Web Access (CVE-2026-145693), publiée par Microsoft le 6 décembre. Selon l'extrait, elle peut mener à l'exécution arbitraire ; le statut d'exploitation et les correctifs sont à vérifier dans l'avis complet.",
+  "tags": [
+   "Vulnérabilité",
+   "Menace"
+  ],
+  "exigences": [
+   "IS.I.OR.205",
+   "IS.I.OR.220"
+  ],
+  "perimetre": "Les deux",
+  "score": 75,
+  "action": "Informer le CISO",
+  "pourquoi": "Toute organisation exposant Exchange on-premise avec OWA est concernée ; à vérifier côté DAC et, le cas échéant, relayer aux entités supervisées sans présumer de leur exposition.",
+  "analysed_at": "2026-12-08T03:50:17Z"
+ },
+ "2427af9fb91d8d85": {
+  "resume": "Message de l'OACI pour la Journée de l'aviation civile internationale (7 décembre), sur la transformation des ambitions mondiales en progrès durables.",
+  "tags": [
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Communication institutionnelle sans contenu cyber.",
+  "analysed_at": "2026-12-08T03:50:17Z"
+ },
+ "f994379a0cc422db": {
+  "resume": "La communauté aéronautique, réunie par l'OACI, trace l'avenir de la mobilité aérienne avancée (taxis aériens, drones de transport).",
+  "tags": [
+   "Drones",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 20,
+  "action": "Rien",
+  "pourquoi": "Contexte réglementaire futur ; la cybersécurité de ces systèmes n'est pas mentionnée.",
+  "analysed_at": "2026-12-08T03:50:17Z"
+ },
+ "340e71efa20efe6d": {
+  "resume": "L'ENISA publie une analyse de l'impact de l'intelligence artificielle sur la cryptographie post-quantique.",
+  "tags": [
+   "Gouvernance",
+   "Contexte"
+  ],
+  "exigences": [
+   "IS.I.OR.205"
+  ],
+  "perimetre": "Contexte",
+  "score": 30,
+  "action": "Lire",
+  "pourquoi": "Utile pour anticiper la migration cryptographique, sans effet immédiat sur Part-IS.",
+  "analysed_at": "2026-12-08T03:50:17Z"
+ },
+ "0046ff2beba93010": {
+  "resume": "L'EASA et EUROCONTROL publient une évaluation actualisée des émissions de CO2 « porte à porte » dans un rapport commun.",
+  "tags": [
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 5,
+  "action": "Rien",
+  "pourquoi": "Environnement, hors sujet.",
+  "analysed_at": "2026-12-08T03:50:17Z"
+ },
+ "f28d224f85904c3f": {
+  "resume": "Mena FN relaie la tenue au Qatar des réunions des groupes de travail de l'OACI sur la cybersécurité de l'aviation civile.",
+  "tags": [
+   "Réglementation",
+   "Gouvernance"
+  ],
+  "exigences": [],
+  "perimetre": "DAC",
+  "score": 40,
+  "action": "Suivre",
+  "pourquoi": "Même sujet que l'article déjà analysé.",
+  "doublon_de": "7384d4de31dca8a1",
+  "analysed_at": "2026-12-08T03:50:17Z"
+ },
+ "377989d97a33e790": {
+  "resume": "Singapore Airlines confirme 46 000 dossiers de réservation touchés par la fuite Amadeus.",
+  "tags": [
+   "Incident",
+   "Fournisseur",
+   "Supply chain"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 50,
+  "action": "Suivre",
+  "pourquoi": "Suite de la fuite Amadeus déjà suivie.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-12-08T03:50:17Z"
+ },
+ "3cb11eb0a25ae274": {
+  "resume": "Japan Airlines indique que 92 000 passagers sont touchés par la fuite chez Amadeus.",
+  "tags": [
+   "Incident",
+   "Fournisseur",
+   "Supply chain"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 50,
+  "action": "Suivre",
+  "pourquoi": "Suite de la fuite Amadeus déjà suivie.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-12-08T03:50:17Z"
+ },
+ "43c5935e17926c04": {
+  "resume": "ITdaily dresse un bilan de deux ans de NIS2 en Belgique et se demande si les entreprises sont mieux protégées.",
+  "tags": [
+   "NIS2",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 30,
+  "action": "Lire",
+  "pourquoi": "Retour d'expérience d'un pays voisin ayant transposé NIS2, utile en comparaison avec la transposition luxembourgeoise.",
+  "analysed_at": "2026-12-08T03:50:17Z"
  }
 }

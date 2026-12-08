@@ -432,5 +432,31 @@
     "note": "Augmentation de capital de lux-Airport : pour information."
    }
   ]
+ },
+ "2026-12-08": {
+  "date": "2026-12-08",
+  "synthese": "À traiter aujourd'hui : le CERT-EU signale une vulnérabilité zero-day critique dans Microsoft Exchange Server (OWA, CVE-2026-145693), publiée le 6 décembre ; à signaler au CISO pour vérifier l'exposition de la DAC et décider d'un relais aux entités supervisées. Rien de nouveau sur Part-IS, NIS2 ou le projet de loi 8364. La fuite Amadeus continue de s'étendre (Japan Airlines : 92 000 passagers). À lire à loisir : l'analyse de l'ENISA sur l'IA et la cryptographie post-quantique, et un bilan belge de deux ans de NIS2.",
+  "une": [
+   {
+    "id": "ad2550513709891e",
+    "note": "Exchange zero-day : informer le CISO, vérifier l'exposition OWA et envisager un relais aux entités."
+   },
+   {
+    "id": "904dfc7e6eeb2285",
+    "note": "Amadeus : JAL s'ajoute (92 000 passagers), évaluer avec le CISO."
+   },
+   {
+    "id": "b0754ed5d44dad30",
+    "note": "141 compagnies exposées : prestataire toujours inconnu."
+   },
+   {
+    "id": "43c5935e17926c04",
+    "note": "Bilan NIS2 en Belgique : point de comparaison pour le Luxembourg."
+   },
+   {
+    "id": "340e71efa20efe6d",
+    "note": "ENISA, IA et post-quantique : lecture de fond."
+   }
+  ]
  }
 }
