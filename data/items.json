@@ -1,5 +1,29 @@
 [
  {
+  "id": "577e2736ce557fcf",
+  "source": "cnpd",
+  "source_name": "CNPD – Actualités",
+  "category": "Réglementation",
+  "zone": "LU",
+  "title": "DPD 2027 : « La protection des enfants et des jeunes à l'ère du numérique »",
+  "link": "https://cnpd.public.lu/fr/actualites/national/2027/01/dpd2027.html",
+  "summary": "",
+  "published": "2026-12-09T03:47:49Z",
+  "collected": "2026-12-09T03:47:49Z"
+ },
+ {
+  "id": "2bd749f19ecb96be",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "L’État débloque 100 millions d’euros pour développer l’aéroport du Findel - Les Frontaliers",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc3VacFVzTzFDd1FhaHZXMHZJQ0lwbDdYRzZFRDVKaml4N2NyVlR0eloyWWFNMFVtTEpBRUZ0SDZXZXVIOTZtTFRzblpVZHVCUlNFRUFFYjZxUVBFM3dURm9MZkFNS0JhTnMxSTJQU05LR3FJOFdFd1ZsVFdHd05sbnoyZEpwNFJfUlRpRld4QjE5Qkt0eGZOeC14bUo0WUhNclVtbmxxOFk5TUFDTzgw?oc=5",
+  "summary": "L’État débloque 100 millions d’euros pour développer l’aéroport du Findel Les Frontaliers",
+  "published": "2026-12-08T14:00:00Z",
+  "collected": "2026-12-09T03:47:49Z"
+ },
+ {
   "id": "c8605687477e6d0c",
   "source": "gn-gnss",
   "source_name": "Google News – Brouillage et spoofing GNSS",
@@ -2364,6 +2388,18 @@
   "collected": "2026-11-21T03:48:10Z"
  },
  {
+  "id": "a8de58b54dddd261",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "East Texas A&M Researchers Test AI to Detect GPS Spoofing in Drones - Dronelife",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZDhLcjBibHgydGxHY2RuWGRBR01ENkE3cVdoMUdZV3g0Qm1VSnRDZEU3STRQTnBuR0otVFNtTXlYcC1halJZUGFLdVAtQ09uVkV6TV81SGlZR25QRU1SMDJIT0tmMExHQ2I2dHQydnNLeVBPT2JEaEk3SVowREtIb1pOYnRsTUdtS1BGdlV1SFJqcEdDYjVrZExvV3FSRTFuWXc?oc=5",
+  "summary": "East Texas A&M Researchers Test AI to Detect GPS Spoofing in Drones Dronelife",
+  "published": "2026-11-18T08:00:00Z",
+  "collected": "2026-12-09T03:47:49Z"
+ },
+ {
   "id": "e40a7b519ff40063",
   "source": "gn-supply",
   "source_name": "Google News – Fournisseurs critiques de l'aviation",
@@ -3238,6 +3274,18 @@
   "summary": "« Debout », Spectacle de Linda Findel – du 12 novembre au 10 décembre 2026, Strasbourg | Coze Coze Magazine",
   "published": "2026-11-05T12:57:55Z",
   "collected": "2026-11-21T03:48:10Z"
+ },
+ {
+  "id": "a146914d82ce366e",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "« Debout », Spectacle de Linda Findel – le 10 décembre 2026, Strasbourg | Coze - COZE Magazine",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92NXg3cHVPWWVSTEpQR1Y5d3NuTGQ3LW9CLWNqVE5FN0FiZ2lxZndRWExKaG1YNGJ0cVc0cnpQd3ZxVkYzdkZXQUE4ZUk1bTNuNmJSdzlCajMzZFpiM1lMOVVzRmRXclZYUU5nYQ?oc=5",
+  "summary": "« Debout », Spectacle de Linda Findel – le 10 décembre 2026, Strasbourg | Coze COZE Magazine",
+  "published": "2026-11-05T12:57:55Z",
+  "collected": "2026-12-09T03:47:49Z"
  },
  {
   "id": "22f597a2f49cf2bd",
