@@ -207,10 +207,11 @@
 "https://cert.europa.eu/publications/security-advisories/2026-020/",
 "https://cert.europa.eu/publications/security-advisories/2026-021/",
 "https://cert.europa.eu/publications/security-advisories/2026-022/",
-"https://cert.europa.eu/publications/security-advisories/2026-023/"
+"https://cert.europa.eu/publications/security-advisories/2026-023/",
+"https://cert.europa.eu/publications/security-advisories/2026-024/"
 ],
-"raw_links": 188,
-"matched": 23
+"raw_links": 194,
+"matched": 24
 },
 "circl": {
 "seen": [
@@ -238,6 +239,7 @@
 "https://www.circl.lu/pub/tr-104/",
 "https://www.circl.lu/pub/tr-105",
 "https://www.circl.lu/pub/tr-105/",
+"https://www.circl.lu/pub/tr-106/",
 "https://www.circl.lu/pub/tr-11/",
 "https://www.circl.lu/pub/tr-12/",
 "https://www.circl.lu/pub/tr-13/",
@@ -406,8 +408,8 @@
 "https://www.circl.lu/pub/tr-99/",
 "https://www.circl.lu/pub/traffic-light-protocol/"
 ],
-"raw_links": 223,
-"matched": 110
+"raw_links": 224,
+"matched": 111
 },
 "cnpd": {
 "seen": [

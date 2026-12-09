@@ -1,5 +1,41 @@
 [
  {
+  "id": "5940eded0761777c",
+  "source": "certeu-advisories",
+  "source_name": "CERT-EU – Avis de sécurité",
+  "category": "Vulnérabilité",
+  "zone": "EU",
+  "title": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys Wednesday, December 09, 2026 10:16:02 AM CET On 8 December 2026, Microsoft released security updates addressing two critical vulnerabilities affecting web servers running Microsoft Internet Information Services (IIS): -",
+  "link": "https://cert.europa.eu/publications/security-advisories/2026-024/",
+  "summary": "",
+  "published": "2026-12-09T15:20:44Z",
+  "collected": "2026-12-09T15:20:44Z"
+ },
+ {
+  "id": "c7253cfadfdbce7a",
+  "source": "circl",
+  "source_name": "CIRCL – Publications",
+  "category": "Menace",
+  "zone": "LU",
+  "title": "TR-106 NemesIIS and iis2bleed - Remote Code Execution and Information Disclosure in Microsoft IIS, ASP.NET and HTTP.sys",
+  "link": "https://www.circl.lu/pub/tr-106/",
+  "summary": "",
+  "published": "2026-12-09T15:20:44Z",
+  "collected": "2026-12-09T15:20:44Z"
+ },
+ {
+  "id": "3f880c8149f7c880",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "100 flights cancelled, airports in chaos: Amadeus outage disrupts Japan, company rules out cyberattack - شبكة تواصل الإخبارية",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84aF96UWw0NnlCamc5aHZXaVhyckd4YlVQSUxuZjJfa09qUjh1cXZqSVFqbVB2Ni0xd0J6d0o4VTl2QmR2bDBKWkMwWXg5MmRUcENB?oc=5",
+  "summary": "100 flights cancelled, airports in chaos: Amadeus outage disrupts Japan, company rules out cyberattack شبكة تواصل الإخبارية",
+  "published": "2026-12-09T13:00:42Z",
+  "collected": "2026-12-09T15:20:44Z"
+ },
+ {
   "id": "577e2736ce557fcf",
   "source": "cnpd",
   "source_name": "CNPD – Actualités",
@@ -4090,6 +4126,18 @@
   "summary": "Airlines Detail Amadeus Breach Impact; Full Scope Unclear thebeat.travel",
   "published": "2026-11-02T08:00:00Z",
   "collected": "2026-12-05T03:47:55Z"
+ },
+ {
+  "id": "eea2ebeb84576bf6",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Amadeus Breach Exposes Airline Booking Data for 37 Months, Malaysia Airlines Warns of Fake Messages - finance.biggo.com",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzU01iVE1XMW85Q3RqNllVSkEyb0Y5bTNMc29QRWhzbmdiX0M0b2FlLW53bHZXN0ZDdG5tRDVOM3BJeVJGWUpsb01SdzlFYXltVlRYak8xVlR2dXp4dlBSc084enl2RmFwazJhV1hFS1hrZl9keVE?oc=5",
+  "summary": "Amadeus Breach Exposes Airline Booking Data for 37 Months, Malaysia Airlines Warns of Fake Messages finance.biggo.com",
+  "published": "2026-11-01T14:37:01Z",
+  "collected": "2026-12-09T15:20:44Z"
  },
  {
   "id": "ba541b66fccc5bf0",
