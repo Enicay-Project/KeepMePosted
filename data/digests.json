@@ -458,5 +458,31 @@
     "note": "ENISA, IA et post-quantique : lecture de fond."
    }
   ]
+ },
+ "2026-12-09": {
+  "date": "2026-12-09",
+  "synthese": "La faille zero-day d'Exchange signalée hier par le CERT-EU reste le point à traiter avec le CISO. Rien de nouveau sur Part-IS, NIS2 ou le projet de loi 8364. Au Luxembourg, l'État débloque 100 millions d'euros pour développer le Findel, ce qui pourrait à terme élargir le périmètre informatique de lux-Airport. La collecte a surtout ramené d'anciens articles sur les survols de drones de septembre, regroupés sous le sujet existant.",
+  "une": [
+   {
+    "id": "ad2550513709891e",
+    "note": "Exchange zero-day : toujours à traiter avec le CISO."
+   },
+   {
+    "id": "2bd749f19ecb96be",
+    "note": "100 M€ pour le Findel : à suivre pour le périmètre Part-IS de lux-Airport."
+   },
+   {
+    "id": "263e6022764792c0",
+    "note": "Pré-dédouanement américain au Findel : échanges de données passagers à suivre."
+   },
+   {
+    "id": "3c32add0bd02ed2b",
+    "note": "Migration cloud d'EUROCONTROL : lecture de fond sur la chaîne ATM."
+   },
+   {
+    "id": "904dfc7e6eeb2285",
+    "note": "Amadeus : exposition des compagnies LU toujours à évaluer."
+   }
+  ]
  }
 }

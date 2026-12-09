@@ -7415,5 +7415,335 @@
   "action": "Lire",
   "pourquoi": "Retour d'expérience d'un pays voisin ayant transposé NIS2, utile en comparaison avec la transposition luxembourgeoise.",
   "analysed_at": "2026-12-08T03:50:17Z"
+ },
+ "577e2736ce557fcf": {
+  "resume": "La CNPD annonce le thème de la Journée de la protection des données 2027 : la protection des enfants et des jeunes à l'ère du numérique.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Thème sans lien avec l'aviation ni Part-IS.",
+  "analysed_at": "2026-12-09T03:50:35Z"
+ },
+ "2bd749f19ecb96be": {
+  "resume": "L'État luxembourgeois débloque 100 millions d'euros pour développer l'aéroport du Findel. Les projets financés ne sont pas détaillés dans le titre.",
+  "tags": [
+   "Acteur LU",
+   "Gouvernance"
+  ],
+  "exigences": [
+   "IS.I.OR.205"
+  ],
+  "perimetre": "Entités",
+  "score": 35,
+  "action": "Lire",
+  "pourquoi": "Les travaux d'extension peuvent toucher les systèmes d'information de lux-Airport (nouvelles infrastructures, prestataires) ; à suivre pour le périmètre Part-IS de l'exploitant.",
+  "analysed_at": "2026-12-09T03:50:35Z"
+ },
+ "c8605687477e6d0c": {
+  "resume": "Article de vulgarisation sur le fonctionnement du GPS (horloges atomiques, relativité) et la menace du brouillage.",
+  "tags": [
+   "GNSS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 15,
+  "action": "Rien",
+  "pourquoi": "Pédagogique, sans élément nouveau.",
+  "analysed_at": "2026-12-09T03:50:35Z"
+ },
+ "aba5a3ebaac9ecfa": {
+  "resume": "Le Luxemburger Wort constate que Cargolux perd du terrain sur le marché chinois du fret.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 15,
+  "action": "Rien",
+  "pourquoi": "Même sujet que l'article déjà analysé.",
+  "doublon_de": "f064ea76686cec7f",
+  "analysed_at": "2026-12-09T03:50:35Z"
+ },
+ "a8de58b54dddd261": {
+  "resume": "Des chercheurs d'East Texas A&M testent l'IA pour détecter l'usurpation GPS sur des drones.",
+  "tags": [
+   "GNSS",
+   "Drones",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 25,
+  "action": "Rien",
+  "pourquoi": "Recherche, contexte uniquement.",
+  "analysed_at": "2026-12-09T03:50:35Z"
+ },
+ "a146914d82ce366e": {
+  "resume": "Annonce d'un spectacle de l'humoriste Linda Findel à Strasbourg ; faux positif sur le mot « Findel ».",
+  "tags": [
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "analysed_at": "2026-12-09T03:50:35Z"
+ },
+ "263e6022764792c0": {
+  "resume": "Le Luxembourg étudie la possibilité d'installer au Findel des contrôles de pré-dédouanement américains.",
+  "tags": [
+   "Acteur LU",
+   "Gouvernance"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 30,
+  "action": "Lire",
+  "pourquoi": "Un tel dispositif impliquerait des échanges de données passagers avec les autorités américaines ; à suivre si le projet avance.",
+  "analysed_at": "2026-12-09T03:50:35Z"
+ },
+ "f87f04763516beec": {
+  "resume": "Sur les nuisances sonores du Findel, les riverains jugent la situation actuelle plus constructive.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 5,
+  "action": "Rien",
+  "pourquoi": "Hors périmètre de la sécurité de l'information.",
+  "analysed_at": "2026-12-09T03:50:35Z"
+ },
+ "e69943719bb6d44b": {
+  "resume": "Le Quotidien rapporte que les engins ayant survolé le Findel étaient d'envergure, et non de petits drones privés.",
+  "tags": [
+   "Drones",
+   "Acteur LU",
+   "Incident"
+  ],
+  "exigences": [],
+  "perimetre": "Les deux",
+  "score": 55,
+  "action": "Suivre",
+  "pourquoi": "Épisode déjà suivi des drones au Findel.",
+  "doublon_de": "c31d3ff2d7bd94c3",
+  "analysed_at": "2026-12-09T03:50:35Z"
+ },
+ "75623f21be7a5894": {
+  "resume": "Les autorités affirment qu'il n'y a pas de danger pour les citoyens après les survols de drones au Findel.",
+  "tags": [
+   "Drones",
+   "Acteur LU",
+   "Incident"
+  ],
+  "exigences": [],
+  "perimetre": "Les deux",
+  "score": 50,
+  "action": "Suivre",
+  "pourquoi": "Épisode déjà suivi des drones au Findel.",
+  "doublon_de": "c31d3ff2d7bd94c3",
+  "analysed_at": "2026-12-09T03:50:35Z"
+ },
+ "eec8a0740a152d9f": {
+  "resume": "Des drones survolent le Findel pour la deuxième fois en une semaine.",
+  "tags": [
+   "Drones",
+   "Acteur LU",
+   "Incident"
+  ],
+  "exigences": [],
+  "perimetre": "Les deux",
+  "score": 55,
+  "action": "Suivre",
+  "pourquoi": "Épisode déjà suivi des drones au Findel.",
+  "doublon_de": "c31d3ff2d7bd94c3",
+  "analysed_at": "2026-12-09T03:50:35Z"
+ },
+ "c9bc47c7b1822119": {
+  "resume": "Témoignage d'une passagère ayant mis 22 heures pour rentrer de Glasgow à cause de la fermeture du Findel liée aux drones.",
+  "tags": [
+   "Drones",
+   "Acteur LU",
+   "Incident"
+  ],
+  "exigences": [],
+  "perimetre": "Les deux",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Épisode déjà suivi des drones au Findel.",
+  "doublon_de": "c31d3ff2d7bd94c3",
+  "analysed_at": "2026-12-09T03:50:35Z"
+ },
+ "f4ac714166eda245": {
+  "resume": "Des drones non identifiés ont entraîné l'arrêt temporaire du Findel un vendredi soir de septembre.",
+  "tags": [
+   "Drones",
+   "Acteur LU",
+   "Incident"
+  ],
+  "exigences": [],
+  "perimetre": "Les deux",
+  "score": 55,
+  "action": "Suivre",
+  "pourquoi": "Épisode déjà suivi des drones au Findel.",
+  "doublon_de": "c31d3ff2d7bd94c3",
+  "analysed_at": "2026-12-09T03:50:35Z"
+ },
+ "ae50c8b4be1c666b": {
+  "resume": "La police lance un appel à témoins pour retrouver un voleur de téléphones au Findel.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 5,
+  "action": "Rien",
+  "pourquoi": "Hors périmètre de la sécurité de l'information.",
+  "analysed_at": "2026-12-09T03:50:35Z"
+ },
+ "170a429baeea066a": {
+  "resume": "Le Quotidien relaie l'appel à témoins de la police sur des vols de téléphones au Findel.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 5,
+  "action": "Rien",
+  "pourquoi": "Hors périmètre de la sécurité de l'information.",
+  "doublon_de": "ae50c8b4be1c666b",
+  "analysed_at": "2026-12-09T03:50:35Z"
+ },
+ "035ca1fac0f0f93e": {
+  "resume": "Portrait d'une jeune officière pilote de ligne chez Luxair.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "analysed_at": "2026-12-09T03:50:35Z"
+ },
+ "f2cb1f6cbbb3c13d": {
+  "resume": "Malgré la hausse du kérosène, Luxair maintient son programme de vols d'hiver.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 5,
+  "action": "Rien",
+  "pourquoi": "Hors périmètre de la sécurité de l'information.",
+  "analysed_at": "2026-12-09T03:50:35Z"
+ },
+ "56766fea196bc5ca": {
+  "resume": "Des joueurs du Bayern Munich transitent par le Findel.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "analysed_at": "2026-12-09T03:50:35Z"
+ },
+ "cc23680a102165d8": {
+  "resume": "Luxair annonce une nouvelle destination pour 2027.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 5,
+  "action": "Rien",
+  "pourquoi": "Hors périmètre de la sécurité de l'information.",
+  "analysed_at": "2026-12-09T03:50:35Z"
+ },
+ "3c32add0bd02ed2b": {
+  "resume": "Technology Magazine décrit la transformation cloud d'EUROCONTROL avec Red Hat.",
+  "tags": [
+   "Fournisseur",
+   "Supply chain",
+   "Contexte"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Contexte",
+  "score": 35,
+  "action": "Lire",
+  "pourquoi": "La migration cloud d'un acteur central de la gestion du trafic aérien concerne la sécurité de la chaîne ATM et les prestataires cloud.",
+  "analysed_at": "2026-12-09T03:50:35Z"
+ },
+ "228c9e0de061313d": {
+  "resume": "En raison de la guerre en Iran, Luxair suspend ses vols prévus vers Abou Dabi et Dubaï.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 20,
+  "action": "Rien",
+  "pourquoi": "Contexte géopolitique ; pas de volet cyber direct.",
+  "analysed_at": "2026-12-09T03:50:35Z"
+ },
+ "5afaf2b3def26553": {
+  "resume": "RTL annonce la livraison des deux premiers Boeing 737-8 de Luxair.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 5,
+  "action": "Rien",
+  "pourquoi": "Même sujet que l'article déjà analysé.",
+  "doublon_de": "844640c6a6a3444c",
+  "analysed_at": "2026-12-09T03:50:35Z"
+ },
+ "da34fd1e7bd484f4": {
+  "resume": "Porto est la destination la plus desservie depuis le Findel.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "analysed_at": "2026-12-09T03:50:35Z"
+ },
+ "b07cfb4a2454b6f3": {
+  "resume": "Les bombardiers d'eau basés chez Cargolux quittent leur base faute d'entraînement possible.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 5,
+  "action": "Rien",
+  "pourquoi": "Hors périmètre de la sécurité de l'information.",
+  "analysed_at": "2026-12-09T03:50:35Z"
  }
 }
