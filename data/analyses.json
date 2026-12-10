@@ -7745,5 +7745,146 @@
   "action": "Rien",
   "pourquoi": "Hors périmètre de la sécurité de l'information.",
   "analysed_at": "2026-12-09T03:50:35Z"
+ },
+ "5940eded0761777c": {
+  "resume": "Le CERT-EU signale deux vulnérabilités critiques corrigées par Microsoft le 8 décembre, touchant les serveurs web IIS, le .NET Framework et HTTP.sys. Les correctifs sont disponibles ; le statut d'exploitation est à vérifier dans l'avis complet.",
+  "tags": [
+   "Vulnérabilité",
+   "Menace"
+  ],
+  "exigences": [
+   "IS.I.OR.205",
+   "IS.I.OR.220"
+  ],
+  "perimetre": "Les deux",
+  "score": 72,
+  "action": "Informer le CISO",
+  "pourquoi": "IIS est très répandu, y compris pour des portails exposés ; à vérifier côté DAC et à relayer aux entités supervisées si pertinent, en complément de la faille Exchange du 7 décembre.",
+  "analysed_at": "2026-12-10T03:50:39Z"
+ },
+ "c7253cfadfdbce7a": {
+  "resume": "Le CIRCL publie l'avis TR-106 sur « NemesIIS » et « iis2bleed », des vulnérabilités d'exécution de code à distance et de fuite d'informations dans IIS, ASP.NET et HTTP.sys.",
+  "tags": [
+   "Vulnérabilité",
+   "Acteur LU"
+  ],
+  "exigences": [
+   "IS.I.OR.205"
+  ],
+  "perimetre": "Les deux",
+  "score": 70,
+  "action": "Informer le CISO",
+  "pourquoi": "Même sujet que l'avis CERT-EU, ici relayé par le CERT national luxembourgeois.",
+  "doublon_de": "5940eded0761777c",
+  "analysed_at": "2026-12-10T03:50:39Z"
+ },
+ "bdf163acf27b1ad2": {
+  "resume": "Une panne chez Amadeus a entraîné l'annulation de vols dans tout le Japon le 9 décembre. Amadeus exclut une cyberattaque et évoque une défaillance technique ; l'enregistrement de Cathay Pacific a aussi été perturbé.",
+  "tags": [
+   "Incident",
+   "Fournisseur",
+   "Supply chain"
+  ],
+  "exigences": [
+   "IS.I.OR.235",
+   "IS.I.OR.205"
+  ],
+  "perimetre": "Entités",
+  "score": 65,
+  "action": "Suivre",
+  "pourquoi": "Deuxième incident majeur chez Amadeus en quelques semaines ; illustre la dépendance des opérateurs à ce prestataire, point à intégrer dans leur gestion des risques fournisseurs, sans lien établi avec des entités luxembourgeoises.",
+  "analysed_at": "2026-12-10T03:50:39Z"
+ },
+ "3f880c8149f7c880": {
+  "resume": "Une centaine de vols ont été annulés au Japon après la panne d'Amadeus, qui écarte la piste d'une cyberattaque.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 55,
+  "action": "Suivre",
+  "pourquoi": "Même panne Amadeus du 9 décembre.",
+  "doublon_de": "bdf163acf27b1ad2",
+  "analysed_at": "2026-12-10T03:50:39Z"
+ },
+ "245913c4171962a2": {
+  "resume": "Amadeus attribue à une défaillance système la perturbation de l'enregistrement chez Cathay Pacific.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 55,
+  "action": "Suivre",
+  "pourquoi": "Même panne Amadeus du 9 décembre.",
+  "doublon_de": "bdf163acf27b1ad2",
+  "analysed_at": "2026-12-10T03:50:39Z"
+ },
+ "eea2ebeb84576bf6": {
+  "resume": "La fuite Amadeus aurait exposé 37 mois de données de réservation ; Malaysia Airlines met en garde contre de faux messages visant ses clients.",
+  "tags": [
+   "Incident",
+   "Fournisseur",
+   "Supply chain"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 50,
+  "action": "Suivre",
+  "pourquoi": "Suite de la fuite Amadeus déjà suivie ; le risque d'hameçonnage ciblé des passagers en découle.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-12-10T03:50:39Z"
+ },
+ "93474a884ad9e155": {
+  "resume": "Malaysia Airlines est touchée par la fuite de données chez Amadeus.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 50,
+  "action": "Suivre",
+  "pourquoi": "Suite de la fuite Amadeus déjà suivie.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-12-10T03:50:39Z"
+ },
+ "565d7bc8922084b7": {
+  "resume": "Luxair met à l'honneur six chefs étoilés dans son guide gastronomique.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "analysed_at": "2026-12-10T03:50:39Z"
+ },
+ "839082b18fb20ab8": {
+  "resume": "L'aéroport appelait en septembre à ne pas céder à la psychose après les survols de drones au Findel.",
+  "tags": [
+   "Drones",
+   "Acteur LU"
+  ],
+  "exigences": [],
+  "perimetre": "Les deux",
+  "score": 45,
+  "action": "Rien",
+  "pourquoi": "Épisode déjà suivi des drones au Findel.",
+  "doublon_de": "c31d3ff2d7bd94c3",
+  "analysed_at": "2026-12-10T03:50:39Z"
  }
 }

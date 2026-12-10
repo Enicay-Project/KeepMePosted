@@ -484,5 +484,31 @@
     "note": "Amadeus : exposition des compagnies LU toujours à évaluer."
    }
   ]
+ },
+ "2026-12-10": {
+  "date": "2026-12-10",
+  "synthese": "À traiter : le CERT-EU et le CIRCL signalent deux vulnérabilités critiques dans Microsoft IIS, .NET et HTTP.sys, corrigées le 8 décembre ; avec la faille Exchange du 7 décembre, cela justifie un point avec le CISO sur l'application des correctifs Microsoft, à la DAC et chez les entités. Amadeus a subi le 9 décembre une panne ayant annulé une centaine de vols au Japon ; l'entreprise exclut une cyberattaque, mais c'est son deuxième incident majeur en quelques semaines après la fuite de données. Rien de nouveau sur Part-IS, NIS2 ou le projet de loi 8364.",
+  "une": [
+   {
+    "id": "5940eded0761777c",
+    "note": "Failles IIS/HTTP.sys : informer le CISO et vérifier les correctifs."
+   },
+   {
+    "id": "ad2550513709891e",
+    "note": "Exchange zero-day : à traiter avec les correctifs IIS."
+   },
+   {
+    "id": "bdf163acf27b1ad2",
+    "note": "Panne Amadeus : nourrit l'analyse de dépendance fournisseur des opérateurs."
+   },
+   {
+    "id": "904dfc7e6eeb2285",
+    "note": "Fuite Amadeus : risque d'hameçonnage ciblé des passagers."
+   },
+   {
+    "id": "b0754ed5d44dad30",
+    "note": "141 compagnies exposées : prestataire toujours inconnu."
+   }
+  ]
  }
 }
