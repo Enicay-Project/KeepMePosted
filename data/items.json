@@ -1,5 +1,41 @@
 [
  {
+  "id": "d093614a9d2983e9",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Courses et repas sur le pouce: un Proxy Delhaize va s’installer au Findel - Virgule.lu",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZGpkQnNDVmdNY1h2RXFiVjNjRExKZE9iVW1WWlVjc1E4RWZKcGY2cE41OEtnaGxnXzVzZzh0OW9NclN6clR0bG85eXdLRnNlM0xSdG1CYkI5ZDFQX0Z1VDFMUDl6RHdKWV9ReWZqY3lYdkNHamkzeUxRYV9SSWFjNHRFNElucjc4b3VxaGZ3eUlhUk9UTkt1YUNxbjBBZTc5aHBwcURmRURWQS16VE8wSGFnbXAyTWZnZXlGZGFnQkotV3dYUzZWcm1XTVVzQ1U?oc=5",
+  "summary": "Courses et repas sur le pouce: un Proxy Delhaize va s’installer au Findel Virgule.lu",
+  "published": "2026-12-10T12:44:00Z",
+  "collected": "2026-12-10T17:09:39Z"
+ },
+ {
+  "id": "a5204f37d8c1f497",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Global software company apologises after outage affects Japan flights - The Independent",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQejRTMzg4SkFGdUN0WDFXengwN3FoUHp5RnhqYUZFcVRiZUZzdXl3czNsZ2xFdjJtbWNTMmhRdnBjczRLNWRJTUpMWGxXeFlFekY4ZVZ0X1pYRUZZTlJ6WmE2R0xJTy0ydE9UckJuZ05tYTFwMktDcXUxSUZoUnc3U0tfbWFpSjlxQlBDU0NOQ19KUkZmOTVnZmFEZE5ONURSVEFGM1o5ZUY4dEliOHFr?oc=5",
+  "summary": "Global software company apologises after outage affects Japan flights The Independent",
+  "published": "2026-12-10T05:29:00Z",
+  "collected": "2026-12-10T17:09:39Z"
+ },
+ {
+  "id": "e6e53130f01a1f54",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Amadeus outage disrupts flights across Asia - Aerospace Global News",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbjBZby1BSExnQU5aYW1DU3dVZGlObG9xRU8zcHR3TGpCR2VRQ2Y3bnd3elBvUkRKSzRheFhyZ0ZpTnhTSHI0RkZnWXdxTUhCS2FRYnREUzBTNFhJSUhnZWZleE8xT19zNzBtVVZTb0dNZ1R2UTJpUDFIc05nQV9ham01Tm1QOVlKSTF5M3dn?oc=5",
+  "summary": "Amadeus outage disrupts flights across Asia Aerospace Global News",
+  "published": "2026-12-09T19:15:07Z",
+  "collected": "2026-12-10T17:09:39Z"
+ },
+ {
   "id": "565d7bc8922084b7",
   "source": "gn-lu-acteurs",
   "source_name": "Google News – Acteurs aviation luxembourgeois",
@@ -6502,29 +6538,5 @@
   "summary": "ADS-B Data Analysis for GNSS Interference Mapping Inside GNSS",
   "published": "2026-08-13T07:00:00Z",
   "collected": "2026-11-24T03:47:48Z"
- },
- {
-  "id": "89a80f82348ff26d",
-  "source": "gn-gouv-lu-aviation",
-  "source_name": "Google News – gouvernement.lu (DAC, aviation)",
-  "category": "Acteurs",
-  "zone": "LU",
-  "title": "Centres Aéro-médicaux et Médecins agréés pour examens aéro-médicaux - Direction de l'aviation civile (DAC)",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc3hNYjBUdi0xRUl0V00tRnF1Sy1yTUNPcXNOLWVqQzRoX3RZeGZ0WW0wZTg2dUxOVjBnQ0ZpTVhDZnRaUWlFekFGUWtoNnFSdXpDU2ZqSVNtZFk5eHRhUXdxVUZCQ1lxNmZlV3FpUnhvV1VuTWhGaWFPNDBRQkJFS25QR1R2SnhXclRZS0NVSGMxd3dVREhNX3ZITjNsWnAwY3c?oc=5",
-  "summary": "Centres Aéro-médicaux et Médecins agréés pour examens aéro-médicaux Direction de l'aviation civile (DAC)",
-  "published": "2026-08-12T07:00:00Z",
-  "collected": "2026-11-23T11:05:37Z"
- },
- {
-  "id": "dbecf6e52ec0a2ad",
-  "source": "gn-gouv-lu-aviation",
-  "source_name": "Google News – gouvernement.lu (DAC, aviation)",
-  "category": "Acteurs",
-  "zone": "LU",
-  "title": "Centres Aéro-médicaux et Médecins agréés pour examens aéro-médicaux - Le gouvernement luxembourgeois",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc3hNYjBUdi0xRUl0V00tRnF1Sy1yTUNPcXNOLWVqQzRoX3RZeGZ0WW0wZTg2dUxOVjBnQ0ZpTVhDZnRaUWlFekFGUWtoNnFSdXpDU2ZqSVNtZFk5eHRhUXdxVUZCQ1lxNmZlV3FpUnhvV1VuTWhGaWFPNDBRQkJFS25QR1R2SnhXclRZS0NVSGMxd3dVREhNX3ZITjNsWnAwY3c?oc=5",
-  "summary": "Centres Aéro-médicaux et Médecins agréés pour examens aéro-médicaux Le gouvernement luxembourgeois",
-  "published": "2026-08-12T07:00:00Z",
-  "collected": "2026-12-01T19:47:47Z"
  }
 ]
