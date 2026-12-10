@@ -1,5 +1,17 @@
 [
  {
+  "id": "565d7bc8922084b7",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Luxair met six étoilés à l'honneur dans son guide gastronomique - Lequotidien",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa2NEZGw1YndMckpsTXVJZTRxVWxjTUFLX2Noc1lVbzRhbDBiZmFXV1FzRlZYQkNySFhqQUo3UW1MY3B3MXRyemhrT0FuUWJHenVxY0hHZkRjMkc3cklBaFJ1VVoxZEJhejNXUWRMT0FqQ3JoekZDRGExZThiZXYzRGlmVnI4WWxGZ1BTX0ZiNDcyMS1IV2NuNWJRRWdmOFhvRzJZUGpIclBUWnF6?oc=5",
+  "summary": "Luxair met six étoilés à l'honneur dans son guide gastronomique Lequotidien",
+  "published": "2026-12-09T17:14:47Z",
+  "collected": "2026-12-10T03:47:43Z"
+ },
+ {
   "id": "5940eded0761777c",
   "source": "certeu-advisories",
   "source_name": "CERT-EU – Avis de sécurité",
@@ -24,6 +36,18 @@
   "collected": "2026-12-09T15:20:44Z"
  },
  {
+  "id": "bdf163acf27b1ad2",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus - BBC",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PUUc0TXFkdmRUR1lOWmNXZzRUOUpLWkZnQlB5Tmpldk5Edk1PYUFRVTdfcU42dWxoN2J3SjN2MExvTDhyVllqS2pBc1N4bDBjNGc5QVkxWjR3a3M?oc=5",
+  "summary": "Flights cancelled across Japan after outage hits travel software firm Amadeus BBC",
+  "published": "2026-12-09T14:14:29Z",
+  "collected": "2026-12-10T03:47:43Z"
+ },
+ {
   "id": "3f880c8149f7c880",
   "source": "gn-supply",
   "source_name": "Google News – Fournisseurs critiques de l'aviation",
@@ -34,6 +58,18 @@
   "summary": "100 flights cancelled, airports in chaos: Amadeus outage disrupts Japan, company rules out cyberattack شبكة تواصل الإخبارية",
   "published": "2026-12-09T13:00:42Z",
   "collected": "2026-12-09T15:20:44Z"
+ },
+ {
+  "id": "245913c4171962a2",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Amadeus blames system glitch for Cathay Pacific check-in disruption - South China Morning Post",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdVRTTVhROVJHMGh0VFZ6Skt1ZFNCOUdYWlVKcUFvdTBuaDFDQUtzT1NNbDFsWk1LZVRNUkJCRU5GcTBwYVVOUW90ckxWaFVieDktWGFGNXAwWFBrNUpuTlpKeDFlWDRhaDFkSE5VelYtQXdfV2hJVVlJN2REZzdIU3diY2RNSFhHYk9mYlA2YXlLT3djLU1PQTVsSHh0QWdpcEtJS1NsS3JBLUhGcUdJd0lRWm43TkpkZUFtNDNvMHpsWnZpMHNiR3UtS3ZBZTQzUFp5adIB1AFBVV95cUxOLXBWbURlTHppVnF6ZFhnVXk2M0tub1pza0Q1dWhKeERsZ285WVktZ1NLN0RIQmRFWDJfZGRZUk9vLTdydkktaU9VdmgwbE9KczEzZkxsWjMwcDZ0VXctSmpRaEdVWGR2aHBvdmZBREVpQkhjZ3VaUWo0aFlycUV5TFNwekloNTN1TUk5YWZjWmQtUkJpcFhuMWxEc29oc3pYVjBna0JabEpzajhZa3p2S0F1NUN4SGRreWY2OEpjWTJfSEdiS29NaGRnT0h5akJuMXY5bQ?oc=5",
+  "summary": "Amadeus blames system glitch for Cathay Pacific check-in disruption South China Morning Post",
+  "published": "2026-12-09T06:30:12Z",
+  "collected": "2026-12-10T03:47:43Z"
  },
  {
   "id": "577e2736ce557fcf",
@@ -4332,6 +4368,18 @@
   "collected": "2026-12-01T19:47:47Z"
  },
  {
+  "id": "93474a884ad9e155",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Malaysia Airlines hit by major Amadeus cybersecurity breach - Newswav",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbm5GRVV6QXFfODliVXNrTDluTGt2MGN6VjVkQjYxaThGM2Uzd3k1UFVCeWkwRlBaYmdXaUxhWW1ic2RRdDdoZEFlZFlDRlZSZGxlZGlfYzdfTnppQTdTbzdDeFlrQ1ZVOUlKN242WllCNmctbmFpcndRdnV3elRRbWRoUi1LZHgtRVUwVWFIZ1pYSVJfZEU3WDZ5MHVjaUFFVXc?oc=5",
+  "summary": "Malaysia Airlines hit by major Amadeus cybersecurity breach Newswav",
+  "published": "2026-11-01T07:00:00Z",
+  "collected": "2026-12-10T03:47:43Z"
+ },
+ {
   "id": "1b7764ed9c5ae724",
   "source": "gn-supply",
   "source_name": "Google News – Fournisseurs critiques de l'aviation",
@@ -5374,6 +5422,18 @@
   "summary": "GPS ‘instability’ disrupts Embraer E2 jets as investigation launched Aerospace Global News",
   "published": "2026-09-23T07:00:00Z",
   "collected": "2026-11-24T03:47:48Z"
+ },
+ {
+  "id": "839082b18fb20ab8",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "«Des drones au Findel? Pas de psychose» à l'aéroport - L'essentiel",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYVJHQUZlRVl1dVBsbDFobF9GU1dnM0l6azVlMUxxUzRVX3lBYnltME9MMlhDMVhDVnZCODExNWVqd04ycTBIdEVZR2JDeFZSekptTlVLWFN1Q09nNkNycWNXbzU5Y1YtdHAzOWQ2Y3IwZmtxc0R0bFhpeDFBSk5tZ1QwRzRUTldNdVQyU3ZnZm5JTXdJN2lTclh4U0ZfNHJIQTBmZEZkMk5OcXk1Q3hoTlh3?oc=5",
+  "summary": "«Des drones au Findel? Pas de psychose» à l'aéroport L'essentiel",
+  "published": "2026-09-23T07:00:00Z",
+  "collected": "2026-12-10T03:47:43Z"
  },
  {
   "id": "ab52fe1f058b724c",
