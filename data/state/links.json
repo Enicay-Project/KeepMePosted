@@ -6,6 +6,7 @@
 "https://www.easa.europa.eu/en/newsroom-and-events/news/easa-and-eurocontrol-publish-updated-assessment-gate-gate-co2-emissions-joint-report",
 "https://www.easa.europa.eu/en/newsroom-and-events/news/easa-further-improves-refueleu-aviation-reporting-version-3-sustainability-portal",
 "https://www.easa.europa.eu/en/newsroom-and-events/news/easa-launches-passenger-survey-ethics-ai-aviation",
+"https://www.easa.europa.eu/en/newsroom-and-events/news/easa-management-board-appoints-new-members-board-appeal",
 "https://www.easa.europa.eu/en/newsroom-and-events/news/easa-provides-complete-easy-access-rules-publication-history-xml",
 "https://www.easa.europa.eu/en/newsroom-and-events/news/easa-published-revision-november-2026-easy-access-rules-air-traffic-controllers-licensing-and",
 "https://www.easa.europa.eu/en/newsroom-and-events/news/easa-publishes-annual-safety-review-2026",
@@ -18,8 +19,8 @@
 "https://www.easa.europa.eu/en/newsroom-and-events/news/sunny-swift-threat-and-error-management-part-1",
 "https://www.easa.europa.eu/en/newsroom-and-events/news/updated-guidance-organisations-using-easa-organisation-approval-tool"
 ],
-"raw_links": 1314,
-"matched": 12
+"raw_links": 1312,
+"matched": 11
 },
 "easa-press": {
 "seen": [
@@ -38,11 +39,12 @@
 "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/faa-and-easa-pledge-cooperation-new-era-aviation",
 "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/helicopters-connect-protect-and-save-european-rotors-and",
 "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/helicopters-connect-protect-and-save-european-rotors-and-hoisting-demonstration-highlight-vital-role",
+"https://www.easa.europa.eu/en/newsroom-and-events/press-releases/iata-and-easa-share-lithium-battery-safety-tips-christmas-travellers",
 "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/norways-civil-aviation-authority-and-european-union-aviation",
 "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/norways-civil-aviation-authority-and-european-union-aviation-safety-agency-easa-unite-zerac25-power",
 "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/thibauld-jongen-appointed-easa-certification-director"
 ],
-"raw_links": 1316,
+"raw_links": 1314,
 "matched": 12
 },
 "easa-npa": {
@@ -100,7 +102,7 @@
 "https://www.easa.europa.eu/en/document-library/notices-of-proposed-amendment/npa-2026-02",
 "https://www.easa.europa.eu/en/document-library/notices-of-proposed-amendment/npa-2026-03"
 ],
-"raw_links": 1565,
+"raw_links": 1563,
 "matched": 50
 },
 "easa-decisions": {
@@ -158,7 +160,7 @@
 "https://www.easa.europa.eu/en/document-library/agency-decisions/executive-activities",
 "https://www.easa.europa.eu/en/document-library/agency-decisions/finance-and-business-activities"
 ],
-"raw_links": 1485,
+"raw_links": 1483,
 "matched": 49
 },
 "enisa-news": {
@@ -243,6 +245,8 @@
 "https://www.circl.lu/pub/tr-105",
 "https://www.circl.lu/pub/tr-105/",
 "https://www.circl.lu/pub/tr-106/",
+"https://www.circl.lu/pub/tr-107/",
+"https://www.circl.lu/pub/tr-108/",
 "https://www.circl.lu/pub/tr-11/",
 "https://www.circl.lu/pub/tr-12/",
 "https://www.circl.lu/pub/tr-13/",
@@ -411,8 +415,8 @@
 "https://www.circl.lu/pub/tr-99/",
 "https://www.circl.lu/pub/traffic-light-protocol/"
 ],
-"raw_links": 224,
-"matched": 111
+"raw_links": 226,
+"matched": 113
 },
 "cnpd": {
 "seen": [
@@ -423,6 +427,7 @@
 "https://cnpd.public.lu/fr/actualites/international/2026/11/cnpd-gpa-comite-executif.html",
 "https://cnpd.public.lu/fr/actualites/international/2026/11/daaz-gpa-award.html",
 "https://cnpd.public.lu/fr/actualites/international/2026/11/edpb-privacy-for-kids.html",
+"https://cnpd.public.lu/fr/actualites/international/2026/12/echw-2026.html",
 "https://cnpd.public.lu/fr/actualites/national/2026/09/daprolab-17sept.html",
 "https://cnpd.public.lu/fr/actualites/national/2026/09/dpai-sep2026.html",
 "https://cnpd.public.lu/fr/actualites/national/2026/10/daaz-gpa-awards.html",
@@ -431,12 +436,14 @@
 "https://cnpd.public.lu/fr/actualites/national/2026/10/vulnerabilites-php.html",
 "https://cnpd.public.lu/fr/actualites/national/2026/11/assermentation-deux-membres-suppleants.html",
 "https://cnpd.public.lu/fr/actualites/national/2026/11/conference-cnpd-cnil-ico-nov26.html",
+"https://cnpd.public.lu/fr/actualites/national/2026/11/congres-cnel-leonora.html",
 "https://cnpd.public.lu/fr/actualites/national/2026/11/dpbasics-en-nov2026.html",
 "https://cnpd.public.lu/fr/actualites/national/2026/11/dpbasics-nov2026.html",
 "https://cnpd.public.lu/fr/actualites/national/2026/11/dpia-nov2026.html",
 "https://cnpd.public.lu/fr/actualites/national/2026/11/remi-plenary-nov2026.html",
 "https://cnpd.public.lu/fr/actualites/national/2026/11/renouvellement-partiel-du-college.html",
 "https://cnpd.public.lu/fr/actualites/national/2026/12/daprolab-10dec26.html",
+"https://cnpd.public.lu/fr/actualites/national/2026/12/data-summit-2026.html",
 "https://cnpd.public.lu/fr/actualites/national/2026/12/dpbasics-dec2026.html",
 "https://cnpd.public.lu/fr/actualites/national/2026/12/dpia-dec2026.html",
 "https://cnpd.public.lu/fr/actualites/national/2027/01/dpd2027.html"
@@ -446,6 +453,7 @@
 },
 "icao-news": {
 "seen": [
+"https://www.icao.int/news/65-countries-sign-air-service-deals-opening-way-new-routes-and-more-flights",
 "https://www.icao.int/news/cop-31-icao-champions-global-approach-aviation-emissions",
 "https://www.icao.int/news/delegates-support-renewed-leadership-icao-drive-investment-aviation-and-air-connectivity",
 "https://www.icao.int/news/ethiopia-indonesia-oman-and-turkiye-elected-icao-council",
