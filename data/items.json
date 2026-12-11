@@ -1,5 +1,53 @@
 [
  {
+  "id": "f0e9c2128744a038",
+  "source": "certeu-advisories",
+  "source_name": "CERT-EU – Avis de sécurité",
+  "category": "Vulnérabilité",
+  "zone": "EU",
+  "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products Thursday, December 10, 2026 11:19:17 PM CET On 10 December 2026, Citrix published a security bulletin addressing 12 vulnerabilities affecting NetScaler ADC, NetScaler Gateway and NetScaler SVM, among which 4 are critical. An attacker ca",
+  "link": "https://cert.europa.eu/publications/security-advisories/2026-027/",
+  "summary": "",
+  "published": "2026-12-11T03:49:18Z",
+  "collected": "2026-12-11T03:49:18Z"
+ },
+ {
+  "id": "eb249068d1e7de31",
+  "source": "certeu-advisories",
+  "source_name": "CERT-EU – Avis de sécurité",
+  "category": "Vulnérabilité",
+  "zone": "EU",
+  "title": "2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway Thursday, December 10, 2026 02:36:06 PM CET On 9 December 2026, Cisco published a security advisory addressing a code injection vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway",
+  "link": "https://cert.europa.eu/publications/security-advisories/2026-026/",
+  "summary": "",
+  "published": "2026-12-11T03:49:18Z",
+  "collected": "2026-12-11T03:49:18Z"
+ },
+ {
+  "id": "47cfcce55aebdc67",
+  "source": "certeu-advisories",
+  "source_name": "CERT-EU – Avis de sécurité",
+  "category": "Vulnérabilité",
+  "zone": "EU",
+  "title": "2026-025: Critical Vulnerability in F5 BIG-IP Access Policy Manager Thursday, December 10, 2026 02:35:33 PM CET On 9 December 2026, F5 published a security advisory and an out-of-band security notification addressing a critical vulnerability affecting BIG-IP Access Policy Manager (APM) with a config",
+  "link": "https://cert.europa.eu/publications/security-advisories/2026-025/",
+  "summary": "",
+  "published": "2026-12-11T03:49:18Z",
+  "collected": "2026-12-11T03:49:18Z"
+ },
+ {
+  "id": "e38efb816a521ec8",
+  "source": "gn-nis2-lu",
+  "source_name": "Google News – NIS2 au Luxembourg",
+  "category": "Réglementation",
+  "zone": "LU",
+  "title": "Cybersécurité, le compromis parlementaire étend les obligations bien au-delà des sites critiques - Politique Matin",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLUhXbWFZbUl0UEdSbDlrUkFVQWl6bVA3QjZZWF9SUzNFVXR0MWJaRWZFRmJta00xZFJWdVJpTFdncC1XTmk5Y2NZUHNoaXc1VjNmQjJleGFhQTk0eVpSNVRVV2g3eUJUZGxJeG8zendmclJ0QzNPSlgwVnlTUHNQbklxc09xRW9NN0E?oc=5",
+  "summary": "Cybersécurité, le compromis parlementaire étend les obligations bien au-delà des sites critiques Politique Matin",
+  "published": "2026-12-11T02:46:38Z",
+  "collected": "2026-12-11T03:49:18Z"
+ },
+ {
   "id": "d093614a9d2983e9",
   "source": "gn-lu-acteurs",
   "source_name": "Google News – Acteurs aviation luxembourgeois",

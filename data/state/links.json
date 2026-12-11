@@ -18,7 +18,7 @@
 "https://www.easa.europa.eu/en/newsroom-and-events/news/sunny-swift-threat-and-error-management-part-1",
 "https://www.easa.europa.eu/en/newsroom-and-events/news/updated-guidance-organisations-using-easa-organisation-approval-tool"
 ],
-"raw_links": 1315,
+"raw_links": 1314,
 "matched": 12
 },
 "easa-press": {
@@ -208,10 +208,13 @@
 "https://cert.europa.eu/publications/security-advisories/2026-021/",
 "https://cert.europa.eu/publications/security-advisories/2026-022/",
 "https://cert.europa.eu/publications/security-advisories/2026-023/",
-"https://cert.europa.eu/publications/security-advisories/2026-024/"
+"https://cert.europa.eu/publications/security-advisories/2026-024/",
+"https://cert.europa.eu/publications/security-advisories/2026-025/",
+"https://cert.europa.eu/publications/security-advisories/2026-026/",
+"https://cert.europa.eu/publications/security-advisories/2026-027/"
 ],
-"raw_links": 194,
-"matched": 24
+"raw_links": 212,
+"matched": 27
 },
 "circl": {
 "seen": [
