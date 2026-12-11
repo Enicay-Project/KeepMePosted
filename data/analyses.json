@@ -7886,5 +7886,108 @@
   "pourquoi": "Épisode déjà suivi des drones au Findel.",
   "doublon_de": "c31d3ff2d7bd94c3",
   "analysed_at": "2026-12-10T03:50:39Z"
+ },
+ "f0e9c2128744a038": {
+  "resume": "Le CERT-EU signale le bulletin Citrix du 10 décembre corrigeant 12 vulnérabilités dans les produits NetScaler, dont certaines critiques. Le statut d'exploitation est à vérifier dans l'avis complet.",
+  "tags": [
+   "Vulnérabilité",
+   "Menace"
+  ],
+  "exigences": [
+   "IS.I.OR.205",
+   "IS.I.OR.220"
+  ],
+  "perimetre": "Les deux",
+  "score": 70,
+  "action": "Informer le CISO",
+  "pourquoi": "NetScaler est un point d'accès distant courant et historiquement très exploité ; à vérifier à la DAC et à relayer aux entités si elles en utilisent.",
+  "analysed_at": "2026-12-11T03:52:49Z"
+ },
+ "eb249068d1e7de31": {
+  "resume": "Le CERT-EU signale une vulnérabilité critique d'injection de code dans Cisco Secure Email Gateway, publiée par Cisco le 9 décembre.",
+  "tags": [
+   "Vulnérabilité",
+   "Menace"
+  ],
+  "exigences": [
+   "IS.I.OR.205"
+  ],
+  "perimetre": "Les deux",
+  "score": 62,
+  "action": "Lire",
+  "pourquoi": "Passerelle de messagerie exposée par nature ; à vérifier si la DAC ou les entités l'utilisent.",
+  "analysed_at": "2026-12-11T03:52:49Z"
+ },
+ "47cfcce55aebdc67": {
+  "resume": "Le CERT-EU signale une vulnérabilité critique dans F5 BIG-IP Access Policy Manager, objet d'un avis et d'une notification hors cycle de F5 le 9 décembre.",
+  "tags": [
+   "Vulnérabilité",
+   "Menace"
+  ],
+  "exigences": [
+   "IS.I.OR.205"
+  ],
+  "perimetre": "Les deux",
+  "score": 65,
+  "action": "Lire",
+  "pourquoi": "Équipement d'accès distant ; une publication hors cycle suggère une urgence, à vérifier dans l'avis.",
+  "analysed_at": "2026-12-11T03:52:49Z"
+ },
+ "e38efb816a521ec8": {
+  "resume": "Politique Matin indique que le compromis parlementaire sur un texte de cybersécurité étend les obligations bien au-delà des sites critiques. Il s'agit vraisemblablement de la transposition française de NIS2 (loi résilience), non de la loi luxembourgeoise.",
+  "tags": [
+   "NIS2",
+   "Réglementation"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 40,
+  "action": "Lire",
+  "pourquoi": "Point de comparaison pour la transposition luxembourgeoise (projet de loi 8364) ; aucun effet direct au Luxembourg.",
+  "analysed_at": "2026-12-11T03:52:49Z"
+ },
+ "d093614a9d2983e9": {
+  "resume": "Un magasin Proxy Delhaize va ouvrir au Findel.",
+  "tags": [
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "analysed_at": "2026-12-11T03:52:49Z"
+ },
+ "a5204f37d8c1f497": {
+  "resume": "Amadeus présente ses excuses après la panne qui a perturbé des vols au Japon.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 55,
+  "action": "Suivre",
+  "pourquoi": "Même panne Amadeus du 9 décembre.",
+  "doublon_de": "bdf163acf27b1ad2",
+  "analysed_at": "2026-12-11T03:52:49Z"
+ },
+ "e6e53130f01a1f54": {
+  "resume": "La panne d'Amadeus a perturbé des vols dans plusieurs pays d'Asie.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 55,
+  "action": "Suivre",
+  "pourquoi": "Même panne Amadeus du 9 décembre.",
+  "doublon_de": "bdf163acf27b1ad2",
+  "analysed_at": "2026-12-11T03:52:49Z"
  }
 }

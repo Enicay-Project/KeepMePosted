@@ -510,5 +510,35 @@
     "note": "141 compagnies exposées : prestataire toujours inconnu."
    }
   ]
+ },
+ "2026-12-11": {
+  "date": "2026-12-11",
+  "synthese": "Semaine chargée en vulnérabilités critiques : après Exchange et IIS, le CERT-EU signale des failles chez Citrix NetScaler (12 vulnérabilités), F5 BIG-IP APM (correctif hors cycle) et Cisco Secure Email Gateway, tous des équipements exposés en bordure de réseau. À regrouper pour un point avec le CISO sur l'état des correctifs à la DAC et un éventuel relais groupé aux entités. Rien de nouveau sur Part-IS ni sur le projet de loi 8364 ; la transposition française de NIS2 avance avec un périmètre élargi, utile comme comparaison. Amadeus s'est excusé pour sa panne du 9 décembre.",
+  "une": [
+   {
+    "id": "f0e9c2128744a038",
+    "note": "Citrix NetScaler : informer le CISO, équipement très ciblé."
+   },
+   {
+    "id": "47cfcce55aebdc67",
+    "note": "F5 BIG-IP APM : correctif hors cycle, vérifier l'exposition."
+   },
+   {
+    "id": "eb249068d1e7de31",
+    "note": "Cisco Secure Email Gateway : vérifier l'usage."
+   },
+   {
+    "id": "5940eded0761777c",
+    "note": "IIS/HTTP.sys : à traiter avec le lot de correctifs Microsoft."
+   },
+   {
+    "id": "e38efb816a521ec8",
+    "note": "Transposition française de NIS2 : point de comparaison pour le 8364."
+   },
+   {
+    "id": "bdf163acf27b1ad2",
+    "note": "Panne Amadeus : excuses publiques, dépendance fournisseur à noter."
+   }
+  ]
  }
 }
