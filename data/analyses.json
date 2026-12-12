@@ -7989,5 +7989,173 @@
   "pourquoi": "Même panne Amadeus du 9 décembre.",
   "doublon_de": "bdf163acf27b1ad2",
   "analysed_at": "2026-12-11T03:52:49Z"
+ },
+ "4de1312a6e4ea174": {
+  "resume": "Ryanair révèle qu'une fuite chez son prestataire de paiement APEXX a exposé les données personnelles d'environ 500 000 passagers. L'incident ne touche pas directement les systèmes de la compagnie, mais un sous-traitant.",
+  "tags": [
+   "Incident",
+   "Fournisseur",
+   "Supply chain"
+  ],
+  "exigences": [
+   "IS.I.OR.235",
+   "IS.I.OR.230"
+  ],
+  "perimetre": "Entités",
+  "score": 62,
+  "action": "Suivre",
+  "pourquoi": "Nouvel exemple de compromission par un prestataire, après Amadeus ; argument concret pour la maîtrise des tiers exigée par Part-IS, sans lien établi avec des compagnies luxembourgeoises.",
+  "analysed_at": "2026-12-12T03:51:54Z"
+ },
+ "4a02f970000f6943": {
+  "resume": "Revue hebdomadaire de SecurityWeek ; elle mentionne notamment une intrusion à l'aéroport de Singapour-Changi touchant 1,7 million de voyageurs, sans détail dans l'extrait.",
+  "tags": [
+   "Incident",
+   "Menace"
+  ],
+  "exigences": [
+   "IS.I.OR.230"
+  ],
+  "perimetre": "Contexte",
+  "score": 45,
+  "action": "Suivre",
+  "pourquoi": "Une intrusion d'ampleur chez un grand aéroport est un cas d'étude utile pour lux-Airport ; à creuser quand d'autres sources le détailleront.",
+  "analysed_at": "2026-12-12T03:51:54Z"
+ },
+ "5c4eb7faaec02c34": {
+  "resume": "Le CIRCL publie l'avis TR-108 sur les vulnérabilités de Microsoft Exchange Server de décembre 2026.",
+  "tags": [
+   "Vulnérabilité",
+   "Acteur LU"
+  ],
+  "exigences": [
+   "IS.I.OR.205"
+  ],
+  "perimetre": "Les deux",
+  "score": 70,
+  "action": "Informer le CISO",
+  "pourquoi": "Même sujet que l'avis CERT-EU sur Exchange, relayé par le CERT national.",
+  "doublon_de": "ad2550513709891e",
+  "analysed_at": "2026-12-12T03:51:54Z"
+ },
+ "13cee699fe79d21d": {
+  "resume": "Le CIRCL publie l'avis TR-107 sur une exécution de code à distance dans Microsoft IIS (CVE-2026-105519).",
+  "tags": [
+   "Vulnérabilité",
+   "Acteur LU"
+  ],
+  "exigences": [
+   "IS.I.OR.205"
+  ],
+  "perimetre": "Les deux",
+  "score": 68,
+  "action": "Informer le CISO",
+  "pourquoi": "Même sujet que l'avis CERT-EU sur IIS.",
+  "doublon_de": "5940eded0761777c",
+  "analysed_at": "2026-12-12T03:51:54Z"
+ },
+ "b2b3649ca32d414b": {
+  "resume": "La page NIS2 de la Commission ajoute deux actualités du 11 décembre : un « EU Grand Challenge » pour développer des solutions européennes de cybersécurité fondées sur l'IA, et l'accord politique sur les portefeuilles européens d'entreprise (European Business Wallets). Aucun changement de la directive NIS2.",
+  "tags": [
+   "NIS2",
+   "Réglementation",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 30,
+  "action": "Lire",
+  "pourquoi": "Contexte réglementaire européen, sans obligation nouvelle pour la DAC ou les entités.",
+  "analysed_at": "2026-12-12T03:51:54Z"
+ },
+ "fbeee1998498a1cb": {
+  "resume": "Paperjam rapporte que trois communes luxembourgeoises s'engagent dans une démarche de mise en conformité NIS2.",
+  "tags": [
+   "NIS2",
+   "Acteur LU"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 35,
+  "action": "Lire",
+  "pourquoi": "Signal de l'appropriation de NIS2 au Luxembourg avant l'adoption du projet de loi 8364 ; utile pour suivre la maturité nationale.",
+  "analysed_at": "2026-12-12T03:51:54Z"
+ },
+ "54f6f3a0c74678ab": {
+  "resume": "Le conseil d'administration de l'EASA nomme de nouveaux membres de la chambre de recours.",
+  "tags": [
+   "Gouvernance",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Gouvernance interne de l'EASA, sans lien avec Part-IS.",
+  "analysed_at": "2026-12-12T03:51:54Z"
+ },
+ "fec8555fdd906078": {
+  "resume": "L'IATA et l'EASA diffusent des conseils de sécurité sur les batteries au lithium pour les voyages de Noël.",
+  "tags": [
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Sécurité des vols, hors sujet.",
+  "analysed_at": "2026-12-12T03:51:54Z"
+ },
+ "9a4247870bbba5be": {
+  "resume": "65 pays signent des accords de services aériens lors d'une réunion organisée par l'OACI.",
+  "tags": [
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 5,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "analysed_at": "2026-12-12T03:51:54Z"
+ },
+ "555109dad3697266": {
+  "resume": "La CNPD a accueilli à Luxembourg l'European Case Handling Workshop 2026, réunissant des autorités européennes de protection des données.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Protection des données, sans lien direct avec Part-IS.",
+  "analysed_at": "2026-12-12T03:51:54Z"
+ },
+ "1d54a18e838a6c4a": {
+  "resume": "La CNPD a participé au Data Summit Luxembourg 2026.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 5,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "analysed_at": "2026-12-12T03:51:54Z"
+ },
+ "1513a139b67d1119": {
+  "resume": "La CNEL présente l'outil LEONORA aux représentants des élèves du pays.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 5,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "doublon_de": "091c539baedcb198",
+  "analysed_at": "2026-12-12T03:51:54Z"
  }
 }

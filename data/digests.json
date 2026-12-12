@@ -540,5 +540,31 @@
     "note": "Panne Amadeus : excuses publiques, dépendance fournisseur à noter."
    }
   ]
+ },
+ "2026-12-12": {
+  "date": "2026-12-12",
+  "synthese": "Les vulnérabilités Microsoft (Exchange, IIS) et celles de Citrix, F5 et Cisco restent le sujet prioritaire à traiter avec le CISO ; le CIRCL vient à son tour de publier ses avis sur Exchange et IIS. Ryanair signale une fuite chez son prestataire de paiement APEXX (500 000 passagers) et une intrusion à l'aéroport de Changi toucherait 1,7 million de voyageurs : deux nouveaux cas de compromission via un tiers ou un aéroport, utiles pour illustrer IS.I.OR.235 auprès des entités. Rien de nouveau sur Part-IS ni sur le projet de loi 8364.",
+  "une": [
+   {
+    "id": "ad2550513709891e",
+    "note": "Exchange : avis CIRCL TR-108 publié, correctifs à confirmer."
+   },
+   {
+    "id": "f0e9c2128744a038",
+    "note": "Citrix NetScaler : toujours à vérifier."
+   },
+   {
+    "id": "4de1312a6e4ea174",
+    "note": "Ryanair via APEXX : cas d'école de risque fournisseur."
+   },
+   {
+    "id": "4a02f970000f6943",
+    "note": "Intrusion à Changi : à creuser, cas d'étude pour lux-Airport."
+   },
+   {
+    "id": "fbeee1998498a1cb",
+    "note": "Communes et NIS2 : signal de maturité nationale."
+   }
+  ]
  }
 }
