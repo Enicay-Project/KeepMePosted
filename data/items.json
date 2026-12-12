@@ -1,5 +1,29 @@
 [
  {
+  "id": "1fe6492617efa630",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Data breaches hit European budget airlines including Ryanair and Wizz Air - CNBC",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdFMtdE9taFlzeTFyLTc2WUpwN3dsU1NvelJDMUhzN3ZMdXRnYjVHZ2VDckNlbTM2QkJ0WWgydjdqdzFkWXAzQlVMU2RoWUtoN3owY2hqYWtPb3pHT3ZjWVhSeE1pVVJ3Q3kxVU56U2ZqaDNDMU8yWE94bVdkNWFISEhhTWVuLWFBMmdERlBHNzBfOVBsSjdPZmtxTE5TNXlnOHFYZUFtbUt2UdIBrwFBVV95cUxQdEgxblFHZXFHZXhxOXdSUUtmYkZXTnFveTZmVmNuMHBucGoweWIyOHRKdnd6YmR2TDVvc0hwY2JPZGZRMEsxNWxJVDkxUllaejlwSUZxN1BXbDNGSHJPdGlaVmlrcktBMENYZWVvdGh6djhQRlZvemhVRFpzWktwMm1hclFGaG90bHJnbGVvdXZxOTltZ19UNnVFMVRyamxMeGU0YjBvVDFwdHlIb0NR?oc=5",
+  "summary": "Data breaches hit European budget airlines including Ryanair and Wizz Air CNBC",
+  "published": "2026-12-12T09:02:13Z",
+  "collected": "2026-12-12T17:13:35Z"
+ },
+ {
+  "id": "05e034127c5e8cf2",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Multiple budget airlines hit with cyberattacks, exposing more than 500,000 passengers’ data - Philenews",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOelNHRmVRQ3Yyc19lank4MGczRzMyLWtlVDVTdVdWUjBNVjBCR0M3ZzBPUGxKNlVteExuejVuS3dQZUlrLUxkTmczWlRvTmxhYm5LVEFVajB4c0I0VG1QRWxXT1pKSVdJYVlWX2U1OGJrRmVZeVVYa1RuQ001cG9UZkFRNWVJeTc0WEljdXE0OVFya0hNLWxTMFNjZkt3UQ?oc=5",
+  "summary": "Multiple budget airlines hit with cyberattacks, exposing more than 500,000 passengers’ data Philenews",
+  "published": "2026-12-12T08:34:10Z",
+  "collected": "2026-12-12T17:13:35Z"
+ },
+ {
   "id": "4de1312a6e4ea174",
   "source": "bleeping",
   "source_name": "BleepingComputer",
@@ -4608,6 +4632,30 @@
   "collected": "2026-12-10T03:47:43Z"
  },
  {
+  "id": "e562ce13cec53d3d",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Malaysia Airlines warns customers after Amadeus data breach - Latest news from Azerbaijan",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdG9zcWJlMzZ3X1pvQWlRSDIyaWtKaUJqTnF5cWNVbWllZjJwdGR0dkZ6TzFkQ2pxV3VJVUo0OFVwQl9tSzVDUmc3Q3pMWFlyZFBrOEhMQi1rMklMSzBUZG5Ha3JGMm5ib1hkWVkyYk5wWHdRNmdIOUhxenViZk8yTTF0cC1qWDg?oc=5",
+  "summary": "Malaysia Airlines warns customers after Amadeus data breach Latest news from Azerbaijan",
+  "published": "2026-11-01T07:00:00Z",
+  "collected": "2026-12-12T17:13:35Z"
+ },
+ {
+  "id": "9b195415c144bdea",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Malaysia Airlines Amadeus Breach: Aug 2023-Sept 2026 [2026] - shattered.io",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM2VHREhZemNIdUJUdUNJaXVPSUpFQmhoODg3RDJjMGI1YVdFb1dEMVNpM0ZCdXVJX21VVGxldWNVcGR3ZXFDNWFyQWdZaXJHd2c5Vlo3bU9nWGplb3ZkRGNsWGNwMTVZLW16WGY2SWdsam1kbVBMbmtOV2N1aWN6STBZWmRSRklqcGxjZkpQaw?oc=5",
+  "summary": "Malaysia Airlines Amadeus Breach: Aug 2023-Sept 2026 [2026] shattered.io",
+  "published": "2026-11-01T03:59:51Z",
+  "collected": "2026-12-12T17:13:35Z"
+ },
+ {
   "id": "1b7764ed9c5ae724",
   "source": "gn-supply",
   "source_name": "Google News – Fournisseurs critiques de l'aviation",
@@ -6682,17 +6730,5 @@
   "summary": "Skyband develops LEO-powered PNT unit to validate GPS on aircraft Runway Girl",
   "published": "2026-08-16T07:00:00Z",
   "collected": "2026-11-24T03:47:48Z"
- },
- {
-  "id": "5cf404a9525dab0b",
-  "source": "gn-gnss",
-  "source_name": "Google News – Brouillage et spoofing GNSS",
-  "category": "Menace",
-  "zone": "INT",
-  "title": "Interdisciplinary Waterloo team wins international Airbus “Fly Your Ideas” competition - University of Waterloo",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcHRzdXExZW5ya0RmM2NxczllNEZNS1B0bmMtX1IwMEtySllzOTFVMTh4Zlc4UklRNUpTM2ZEUmM4WERlZWdZRXRVRExYbGd0WEt0V0xJSXg0YjdJWUlIdHdfakY4Q1VIZ3RTYWttcFlIbTAyekZYV0dVSzllWmRRb0pzT0VETURCVTFj?oc=5",
-  "summary": "Interdisciplinary Waterloo team wins international Airbus “Fly Your Ideas” competition University of Waterloo",
-  "published": "2026-08-14T07:00:00Z",
-  "collected": "2026-11-24T12:50:28Z"
  }
 ]
