@@ -8157,5 +8157,99 @@
   "pourquoi": "Hors sujet.",
   "doublon_de": "091c539baedcb198",
   "analysed_at": "2026-12-12T03:51:54Z"
+ },
+ "1fe6492617efa630": {
+  "resume": "CNBC rapporte que plusieurs compagnies européennes à bas coût, dont Ryanair et Wizz Air, sont touchées par des fuites de données. Le titre ne précise pas si toutes passent par le même prestataire.",
+  "tags": [
+   "Incident",
+   "Fournisseur",
+   "Supply chain"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 62,
+  "action": "Suivre",
+  "pourquoi": "Même vague que la fuite Ryanair chez APEXX ; si un prestataire de paiement commun est en cause, d'autres compagnies européennes pourraient être touchées.",
+  "doublon_de": "4de1312a6e4ea174",
+  "analysed_at": "2026-12-13T03:51:44Z"
+ },
+ "b5f113db9b370fce": {
+  "resume": "Version de l'article CNBC citant Ryanair et Jet2 parmi les compagnies à bas coût touchées.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 60,
+  "action": "Suivre",
+  "pourquoi": "Même vague de fuites.",
+  "doublon_de": "4de1312a6e4ea174",
+  "analysed_at": "2026-12-13T03:51:44Z"
+ },
+ "05e034127c5e8cf2": {
+  "resume": "Plusieurs compagnies à bas coût ont été visées par des cyberattaques exposant les données de plus de 500 000 passagers.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 60,
+  "action": "Suivre",
+  "pourquoi": "Même vague de fuites.",
+  "doublon_de": "4de1312a6e4ea174",
+  "analysed_at": "2026-12-13T03:51:44Z"
+ },
+ "5bfb35be3f0bdd99": {
+  "resume": "Simple Flying explique comment 140 avions ont traversé 19 minutes de brouillage GPS grâce aux systèmes de navigation de secours. L'article décrit les procédures et équipements de repli des équipages.",
+  "tags": [
+   "GNSS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 35,
+  "action": "Lire",
+  "pourquoi": "Utile pour comprendre la résilience opérationnelle face au brouillage, à mettre en regard des analyses de risques des opérateurs.",
+  "analysed_at": "2026-12-13T03:51:44Z"
+ },
+ "e562ce13cec53d3d": {
+  "resume": "Malaysia Airlines prévient ses clients après la fuite Amadeus.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 45,
+  "action": "Rien",
+  "pourquoi": "Suite de la fuite Amadeus déjà suivie.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-12-13T03:51:44Z"
+ },
+ "9b195415c144bdea": {
+  "resume": "Selon shattered.io, la fuite Amadeus chez Malaysia Airlines couvrirait la période d'août 2023 à septembre 2026.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 45,
+  "action": "Rien",
+  "pourquoi": "Suite de la fuite Amadeus déjà suivie.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-12-13T03:51:44Z"
  }
 }

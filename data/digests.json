@@ -566,5 +566,31 @@
     "note": "Communes et NIS2 : signal de maturité nationale."
    }
   ]
+ },
+ "2026-12-13": {
+  "date": "2026-12-13",
+  "synthese": "La fuite Ryanair s'élargit : CNBC cite aussi Wizz Air et Jet2 parmi les compagnies à bas coût touchées, avec plus de 500 000 passagers exposés ; reste à savoir si un même prestataire de paiement est en cause. Les correctifs critiques de la semaine (Exchange, IIS, Citrix, F5, Cisco) restent le point à traiter avec le CISO. Rien de nouveau sur Part-IS, NIS2 ou le projet de loi 8364.",
+  "une": [
+   {
+    "id": "4de1312a6e4ea174",
+    "note": "Fuites chez les compagnies à bas coût : identifier le prestataire commun éventuel."
+   },
+   {
+    "id": "ad2550513709891e",
+    "note": "Exchange : correctifs à confirmer avec le CISO."
+   },
+   {
+    "id": "f0e9c2128744a038",
+    "note": "Citrix NetScaler : toujours à vérifier."
+   },
+   {
+    "id": "4a02f970000f6943",
+    "note": "Intrusion à Changi : en attente de détails."
+   },
+   {
+    "id": "5bfb35be3f0bdd99",
+    "note": "Brouillage GPS : bon exemple de résilience opérationnelle."
+   }
+  ]
  }
 }
