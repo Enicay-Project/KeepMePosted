@@ -1,5 +1,53 @@
 [
  {
+  "id": "b6c595493995e055",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Exercice de Prise d'otage sur Vol Luxair: La Police Luxembourgeoise en Action - L'essentiel",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObjl0X0hpNlA1Q09nSENLVnhrczNpc0ZJSU16LU10c1N2UGw0UmRyMExFaVFxLUhGYm52WGpxeHhPWG9MU0tYbTc5VWh5SkE5QTFOQ0lmTHN6THpfWGV3V3RZUUdlX3VsNHRkSmhBZU1ib2VwVzk4RHRER05uQUFRTWg2Z3lDR2VDZlpZVWFOeUZOblAyWTNvSU15SkEyZ25EWHdORGx1N09fSzRjdnR5dg?oc=5",
+  "summary": "Exercice de Prise d'otage sur Vol Luxair: La Police Luxembourgeoise en Action L'essentiel",
+  "published": "2026-12-14T17:44:47Z",
+  "collected": "2026-12-14T17:54:32Z"
+ },
+ {
+  "id": "2a0b5d94bcc6c469",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Exercice au Findel: L'unité spéciale simule une prise d’otages à bord d’un avion - RTL Lëtzebuerg",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT2RTek03cDBTTTBQRjFkMVNlN0JWN1A4QVZEcnJmWWlBVnVwanozZDhQd2xRSTJwelB0XzltdFM1c2hhVnBQOFg4dG1LUnhEcFR2WWp0bnVvTGFWV0l4M0JKbGhlS29HYjJQZUZVR05nb19oQnhoZXJyWmF0amRLRDkyOEQtSmk3UUZNaUFjR1lyWmc4SkRKRUdmMXdkX2VFdkljVW1EYXA?oc=5",
+  "summary": "Exercice au Findel: L'unité spéciale simule une prise d’otages à bord d’un avion RTL Lëtzebuerg",
+  "published": "2026-12-14T16:54:00Z",
+  "collected": "2026-12-14T17:54:32Z"
+ },
+ {
+  "id": "bd2589ec1f3a06dd",
+  "source": "therecord",
+  "source_name": "The Record",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Poland’s national airline confirms data theft as cyberattacks hit European aviation",
+  "link": "https://therecord.media/poland-airline-cyberattack-europe",
+  "summary": "LOT Polish Airlines, confirmed over the weekend that hackers stole customer data after compromising a third-party supplier — the latest in a string of cyber incidents affecting the European aviation industry.",
+  "published": "2026-12-14T13:15:00Z",
+  "collected": "2026-12-14T17:54:32Z"
+ },
+ {
+  "id": "829b7a62a9289ccd",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Data breaches hit European budget airlines including Ryanair and Jet2 - Reuters",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc2l3UTZQbFVYWHBSSlZpZXhHMVJoWWMwU0UyRGFOV204QkM5cnM4bFFJb2lfNWNZenRoNEFiYmFRaEU0UWdqQXg4VWZjYVluYm5Pc1Z2ZXdYTk01el9JVWlxMVRQTmFIQkl1VXBGS1F4VUpWMnkzT1ZaWlpUMmt3dzZLOVpXdkw2V1ltTlk0UmY0VFhTQV9ZWHM3aGw1b0tQOGlpV1pac2hkV21FdFdTcXpNbDJrMy1xVWlfdEQxMjdOaUNXTW5IeVV3?oc=5",
+  "summary": "Data breaches hit European budget airlines including Ryanair and Jet2 Reuters",
+  "published": "2026-12-12T23:21:08Z",
+  "collected": "2026-12-14T17:54:32Z"
+ },
+ {
   "id": "1fe6492617efa630",
   "source": "gn-supply",
   "source_name": "Google News – Fournisseurs critiques de l'aviation",
@@ -34,6 +82,18 @@
   "summary": "Multiple budget airlines hit with cyberattacks, exposing more than 500,000 passengers’ data Philenews",
   "published": "2026-12-12T08:34:10Z",
   "collected": "2026-12-12T17:13:35Z"
+ },
+ {
+  "id": "83f5a73beeed3152",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Data breaches hit European budget airlines including Ryanair and Wizz Air - The Mighty 790 KFGO",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNck4tZk9IdHQ5S01kaW4xNmZrMEZUMjVaUHljdE03WkNodDlNYjFObTloOUxvNnhwbXFHc1NfMXlUZFY2dkpTOVZYX1Vub1l2UjRPNXdzcnZhVUdoNTlsVjBSa21TWDhNX0xSbWdnM0VZb2drVW04SHRPLUZISEs3Snk2cFBfMVVzRmZqOW1Iby1LcmI5c1JuTGcwZFg3RXFDdng3d2haY2ozbldVaV93NA?oc=5",
+  "summary": "Data breaches hit European budget airlines including Ryanair and Wizz Air The Mighty 790 KFGO",
+  "published": "2026-12-11T20:30:27Z",
+  "collected": "2026-12-14T17:54:32Z"
  },
  {
   "id": "4de1312a6e4ea174",
@@ -3564,6 +3624,18 @@
   "collected": "2026-12-05T03:47:55Z"
  },
  {
+  "id": "dbc518c88a69f330",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Finnair Says 116,000 Reservations Have Been Compromised in Massive Data Breach - paddleyourownkanoo.com",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQmVaMDNkWlR5anVYOXM3ZGxzc3VNUUdYbFJQZGhCeHRtRFVTTUVwaGgxWTdyWXVaMVZvUkwyY0xKNkhTNFp3cUJ0S1M5QjBjNFNKYnJ4SmxjRXJmS3B2SEdDZTcxMUFBekl4VVMwV08tVWtlTXo1WFVGMGdUUER1YnpYS1l5RnpQZzk4a3BVaExoNWI1aURMSktQSGhwOTdobklYLVBmMXY4SnJZb3AycDgwZmJHU0M4c0ZBUlRtTTdQdw?oc=5",
+  "summary": "Finnair Says 116,000 Reservations Have Been Compromised in Massive Data Breach paddleyourownkanoo.com",
+  "published": "2026-11-09T08:00:00Z",
+  "collected": "2026-12-14T17:54:32Z"
+ },
+ {
   "id": "3e6846e76d493a64",
   "source": "gn-lu-acteurs",
   "source_name": "Google News – Acteurs aviation luxembourgeois",
@@ -6790,17 +6862,5 @@
   "summary": "Les bombardiers d'eau de Cargolux crispent en Belgique L'essentiel",
   "published": "2026-08-18T07:00:00Z",
   "collected": "2026-11-21T03:48:10Z"
- },
- {
-  "id": "c5b829690977f52b",
-  "source": "gn-gnss",
-  "source_name": "Google News – Brouillage et spoofing GNSS",
-  "category": "Menace",
-  "zone": "INT",
-  "title": "Skyband develops LEO-powered PNT unit to validate GPS on aircraft - Runway Girl",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYVZBYUxveVNiV1ZuU1hJaTRRaS14SGZSdkpsdFZWMW1JT241RG40My1Tb1ZtWWthenpOdXJHamxhVGxoSVhlaERsVHFTYjg5R0FjLUFXM2tHX2NrTDJ3WklsMHh0dnBpX216Y082MlZSd2dZTFZNc2I5TWdxZjhIUEVNczdvMHZHalVrU28tanFEczhiMVJuMzljSlZaeFZTSnBoUjJISQ?oc=5",
-  "summary": "Skyband develops LEO-powered PNT unit to validate GPS on aircraft Runway Girl",
-  "published": "2026-08-16T07:00:00Z",
-  "collected": "2026-11-24T03:47:48Z"
  }
 ]
