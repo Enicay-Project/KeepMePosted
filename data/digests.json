@@ -592,5 +592,31 @@
     "note": "Brouillage GPS : bon exemple de résilience opérationnelle."
    }
   ]
+ },
+ "2026-12-14": {
+  "date": "2026-12-14",
+  "synthese": "Journée calme : rien de nouveau sur Part-IS, NIS2 ou le projet de loi 8364, et seulement quatre articles anciens, rattachés à des sujets déjà suivis (brouillage GPS en mer du Nord, drones au Findel). Les priorités de la semaine restent valables : correctifs critiques Microsoft, Citrix, F5 et Cisco à faire le point avec le CISO, et vague de fuites de données chez les compagnies à bas coût via un prestataire de paiement.",
+  "une": [
+   {
+    "id": "ad2550513709891e",
+    "note": "Exchange : correctifs à confirmer avec le CISO."
+   },
+   {
+    "id": "f0e9c2128744a038",
+    "note": "Citrix NetScaler : toujours à vérifier."
+   },
+   {
+    "id": "4de1312a6e4ea174",
+    "note": "Fuites chez les compagnies à bas coût : prestataire commun à identifier."
+   },
+   {
+    "id": "bdf163acf27b1ad2",
+    "note": "Panne Amadeus : dépendance fournisseur."
+   },
+   {
+    "id": "ded066a30cf62d47",
+    "note": "Brouillage en mer du Nord : nouveaux articles, sujet suivi."
+   }
+  ]
  }
 }

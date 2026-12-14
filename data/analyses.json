@@ -8251,5 +8251,62 @@
   "pourquoi": "Suite de la fuite Amadeus déjà suivie.",
   "doublon_de": "904dfc7e6eeb2285",
   "analysed_at": "2026-12-13T03:51:44Z"
+ },
+ "11ac498ea5bc0e72": {
+  "resume": "Des experts redoutent un incident comparable au MH17 après des brouillages GPS attribués à la Russie. L'article relève surtout de l'analyse et de l'alerte médiatique.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même épisode que le brouillage attribué au navire russe au-dessus du Royaume-Uni, déjà suivi.",
+  "doublon_de": "ded066a30cf62d47",
+  "analysed_at": "2026-12-14T03:52:44Z"
+ },
+ "c7a83b56618a314e": {
+  "resume": "Selon la presse britannique, 140 avions britanniques auraient été brouillés par un navire de guerre russe présumé au-dessus de la mer du Nord.",
+  "tags": [
+   "GNSS",
+   "Menace",
+   "Incident"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 45,
+  "action": "Rien",
+  "pourquoi": "Même épisode, déjà suivi.",
+  "doublon_de": "ded066a30cf62d47",
+  "analysed_at": "2026-12-14T03:52:44Z"
+ },
+ "36a7751a459b962f": {
+  "resume": "En septembre, Le Quotidien annonçait le lancement d'une riposte face aux alertes drones au Findel.",
+  "tags": [
+   "Drones",
+   "Acteur LU"
+  ],
+  "exigences": [],
+  "perimetre": "Les deux",
+  "score": 45,
+  "action": "Rien",
+  "pourquoi": "Épisode déjà suivi du renforcement antidrone.",
+  "doublon_de": "ab13319aa824f95b",
+  "analysed_at": "2026-12-14T03:52:44Z"
+ },
+ "4f5737cf2f293944": {
+  "resume": "La liaison vers Dubaï ne reprendra pas cet hiver et ne reviendra pas avant 2027.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Hors périmètre.",
+  "doublon_de": "228c9e0de061313d",
+  "analysed_at": "2026-12-14T03:52:44Z"
  }
 }
