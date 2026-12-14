@@ -960,6 +960,18 @@
   "collected": "2026-11-27T03:47:50Z"
  },
  {
+  "id": "11ac498ea5bc0e72",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Experts fear MH17-like incident after Russia reportedly jams GPS signals - WION",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ191Q2ZjcmNTS1Y2enNjSXdRWjZpSDRONDRwYzkyWlB4M3h1a2NpN0U2aDg3MS1vUnRGSEY1c0doUGNNUjRIYTFyS2ViMl90UXhHdlF6TXNjNF83YkZPaS1PM0l5UGhUVkZsOXFKSUh6MnJQUW5HdDVWNzF5N1dUa0c3SDlsc3NwWmlIU3gzRzBMb0lEUl9FdXNnTU11ZzF6dlkyRmdqd3ZOdUpSenBNcWR1b0RIcjDSAbwBQVVfeXFMT2ZwR3ZiOWVkQ3pNLU1BYzd4aXlJUHZfSWI5TVN2SHFaQndyVm5yTEowUVdqV1NTaXhaLWJXVGVJam1hc1lseE80c0NsMmYyVUltXzFmTkVmUzZPWVQ4SGdOVVp5dVRIalIwVDdrdUdyblBtcHV2d0NDM01XVjA1cGhuWnZqUVQ5czA4UGRYYkN4OXh6bnZtaU1TLXl4QlVZaDVqZ0s1amxvNzlFSlJTZ19ZWmE3N2dDTjR1UFk?oc=5",
+  "summary": "Experts fear MH17-like incident after Russia reportedly jams GPS signals WION",
+  "published": "2026-11-26T08:00:00Z",
+  "collected": "2026-12-14T03:49:14Z"
+ },
+ {
   "id": "c297cb564296200b",
   "source": "gn-lu-acteurs",
   "source_name": "Google News – Acteurs aviation luxembourgeois",
@@ -1138,6 +1150,18 @@
   "summary": "Russian warship suspected of jamming GPS signals of 140 flights near UK Hromadske",
   "published": "2026-11-25T08:29:00Z",
   "collected": "2026-11-25T11:37:45Z"
+ },
+ {
+  "id": "c7a83b56618a314e",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "140 British Planes “Jammed” by Alleged Russian Warship Over North Sea, Pilots Fly Blind: UK Media Claims - EurAsian Times",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2QjF1NFM3N0YwbEJyTlhBU2RCeGc5aV8zcll1VExLZUx0cEIxaFBYVG53MnlRa1BWalAyUzNuV0plMERQZ29fQjUyd0NoVFpueXNfSDFZeV8xOHVXSXBmVzU0WXdhY3lHVnR3bmRibko3UUh0X3dGaFdyeWLSAXxBVV95cUxQdkIxdTRTNzdGMGxCck5YQVNkQnhnOWlfM3JZdVRMS2VMdHBCMWhQWFRudzJ5UWtQVmpQMlMzbldKZTBEUGdvX0I1MndDaFRabnlzX0gxWXlfMTh1V0lwZlc1NFl3YWN5R1Z0d25kYm5KN1FIdF93RmhXcnli?oc=5",
+  "summary": "140 British Planes “Jammed” by Alleged Russian Warship Over North Sea, Pilots Fly Blind: UK Media Claims EurAsian Times",
+  "published": "2026-11-25T08:00:00Z",
+  "collected": "2026-12-14T03:49:14Z"
  },
  {
   "id": "4475f784c4d3a8d2",
@@ -5890,6 +5914,18 @@
   "summary": "Drones à Lux-Airport : Justine a mis 22 heures pour revenir de Glasgow TV Lux - Naturellement Proche",
   "published": "2026-09-21T07:00:00Z",
   "collected": "2026-12-08T13:36:04Z"
+ },
+ {
+  "id": "36a7751a459b962f",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "(+) Alerte aux drones au Findel : la riposte est lancée - Lequotidien",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb1BpYWpyd2RwNlN4WjZvaG4wVnpFckI2RHNUX0RhMkprNl9SWkVFU09hUHZPM3ZHSERNT3hYSFhYeC13ZnR1ZjB0T3N6N2wxTERDNWxMU3ZYVUkxNWtCS3Z3Q3FtSWZlOV9wWThXXzhGZlFjallPOWoteDBWUG1sNEM3Vm5xVFJGUWt0QzVFZjFpY1Z0SjNqZFJpZS1NRVY4TE5xcw?oc=5",
+  "summary": "(+) Alerte aux drones au Findel : la riposte est lancée Lequotidien",
+  "published": "2026-09-21T07:00:00Z",
+  "collected": "2026-12-14T03:49:14Z"
  },
  {
   "id": "9d154eaa5c972319",
