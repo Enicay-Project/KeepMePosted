@@ -1,6 +1,7 @@
 Cybersecurity | EASA
 Skip to main content
 RSS
+Filters
 Search
 Type
 Acceptable Means of Compliance (AMC) and Guidance Material (GM)
@@ -39,8 +40,10 @@ Technical cooperation project
 Terms of Reference
 Type Certificate Data Sheets (TCDS)
 Working Arrangement
-24 Jul 2025
-Agency Decision
+Filters
+Close filters
+Grid
+List
 ED Decision 2025/013/R
 Regular update of the AMC & GM to Regulations (EU) 2022/1645 and 2023/203 | AMC & GM to the Articles of Regulations (EU) 2022/1645 and 2023/203 — Issue 1, Amendment 1
 24 Jul 2025
@@ -51,11 +54,11 @@ Regular update of the AMC & GM to Regulations (EU) 2022/1645 and 2023/203 | AMC 
 Agency Decision
 ED Decision 2025/015/R
 Regular update of the AMC & GM to Regulations (EU) 2022/1645 and 2023/203 | AMC & GM to Part-IS.AR — Issue 1, Amendment 1
-19 May 2025
+24 Jul 2025
 Agency Decision
 ED Decision 2025/011/ED
 Establishment of requirements for Agency-approved training courses in accordance with article 92(1)1 of Regulation (EU) 2018/1139
-13 Jul 2023
+19 May 2025
 Agency Decision
 ED Decision 2023/009/R
 Management of information security risks - Development of acceptable means of compliance and guidance material to support the Part-IS regulatory package implementation
@@ -63,27 +66,35 @@ Management of information security risks - Development of acceptable means of co
 Agency Decision
 ED Decision 2023/010/R
 Management of information security risks - Development of acceptable means of compliance and guidance material to support the Part-IS regulatory package implementation
-20 Dec 2022
+13 Jul 2023
 Agency Decision
 ED Decision 2022/022/R
 AMC and GM to Implementing Regulation (EU) 2021/664 — Issue 1
-13 Jul 2023
-Acceptable Means of Compliance (AMC) and Guidance Material (GM)
+20 Dec 2022
+Agency Decision
 AMC & GM to ATM/ANS.AR — Issue 1, Amendment 4
+Publication status:
 Official Publication
 13 Jul 2023
 Acceptable Means of Compliance (AMC) and Guidance Material (GM)
 AMC & GM to Part-145 — Issue 2, Amendment 6
+Publication status:
 Official Publication
 13 Jul 2023
 Acceptable Means of Compliance (AMC) and Guidance Material (GM)
 AMC & GM to Part-ADR.AR — Issue 1, Amendment 9
+Publication status:
 Official Publication
 13 Jul 2023
 Acceptable Means of Compliance (AMC) and Guidance Material (GM)
 AMC & GM to Part-ARA — Issue 1, Amendment 12
+Publication status:
 Official Publication
 13 Jul 2023
 Acceptable Means of Compliance (AMC) and Guidance Material (GM)
 AMC & GM to Part-ARO — Issue 3, Amendment 15
+Publication status:
 Official Publication
+13 Jul 2023
+Acceptable Means of Compliance (AMC) and Guidance Material (GM)
+Load More

@@ -19,8 +19,8 @@
 "https://www.easa.europa.eu/en/newsroom-and-events/news/sunny-swift-threat-and-error-management-part-1",
 "https://www.easa.europa.eu/en/newsroom-and-events/news/updated-guidance-organisations-using-easa-organisation-approval-tool"
 ],
-"raw_links": 1313,
-"matched": 11
+"raw_links": 1307,
+"matched": 10
 },
 "easa-press": {
 "seen": [
@@ -37,6 +37,7 @@
 "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/eurocontrol-and-easa-launch-avenir-environmental-catalogue-strengthen-environmental-transparency",
 "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/europe-aviation-strives-more-modern-and-efficient-atm-europe",
 "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/faa-and-easa-pledge-cooperation-new-era-aviation",
+"https://www.easa.europa.eu/en/newsroom-and-events/press-releases/first-europes-major-air-traffic-control-system-manufacturers-approved-under-new-eu-atmans-equipment",
 "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/helicopters-connect-protect-and-save-european-rotors-and",
 "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/helicopters-connect-protect-and-save-european-rotors-and-hoisting-demonstration-highlight-vital-role",
 "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/iata-and-easa-share-lithium-battery-safety-tips-christmas-travellers",
@@ -44,7 +45,7 @@
 "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/norways-civil-aviation-authority-and-european-union-aviation-safety-agency-easa-unite-zerac25-power",
 "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/thibauld-jongen-appointed-easa-certification-director"
 ],
-"raw_links": 1314,
+"raw_links": 1306,
 "matched": 12
 },
 "easa-npa": {
@@ -465,6 +466,7 @@
 "https://www.icao.int/news/icao-talks-result-strengthened-cooperation-among-middle-eastern-states-aviation-issues",
 "https://www.icao.int/news/international-civil-aviation-day-turning-global-ambition-lasting-progress",
 "https://www.icao.int/news/new-exhibition-highlights-progress-towards-eliminating-aviation-fatalities",
+"https://www.icao.int/news/states-must-work-together-protect-civil-aviation-conflict-zones-multiply-and-shift-0",
 "https://www.icao.int/news/stronger-regulatory-frameworks-will-strengthen-civil-aviation-worldwide"
 ],
 "raw_links": 243,

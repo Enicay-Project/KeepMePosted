@@ -1,5 +1,53 @@
 [
  {
+  "id": "0ddcc18c13f55119",
+  "source": "easa-press",
+  "source_name": "EASA – Communiqués de presse",
+  "category": "Réglementation",
+  "zone": "EU",
+  "title": "First of Europe's major air traffic control system manufacturers approved under the new EU ATM/ANS equipment framework",
+  "link": "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/first-europes-major-air-traffic-control-system-manufacturers-approved-under-new-eu-atmans-equipment",
+  "summary": "",
+  "published": "2026-12-15T22:00:21Z",
+  "collected": "2026-12-15T22:00:21Z"
+ },
+ {
+  "id": "b6a5a78f8be7f211",
+  "source": "easa-cyber",
+  "source_name": "EASA – Page cybersécurité / Part-IS",
+  "category": "Réglementation",
+  "zone": "EU",
+  "title": "Page modifiée : EASA – Page cybersécurité / Part-IS",
+  "link": "https://www.easa.europa.eu/en/domains/cybersecurity#maj-2026-12-15",
+  "summary": "Ajouté : Filters | Filters | Close filters | Grid | List | 24 Jul 2025 | 19 May 2025 | 13 Jul 2023 | 20 Dec 2022 | Agency Decision | Publication status: | Publication status: | Publication status: | Publication status: | Publication status: | 13 Jul 2023 | Acceptable Means of Compliance (AMC) and Guidance Material (GM) | Load More — Retiré : 24 Jul 2025 | Agency Decision | 19 May 2025 | 13 Jul 2023 | 20 Dec 2022 | 13 Jul 2023 | Acceptable Means of Compliance (AMC) and Guidance Material (GM",
+  "published": "2026-12-15T22:00:21Z",
+  "collected": "2026-12-15T22:00:21Z"
+ },
+ {
+  "id": "59d0ef1ea3a36855",
+  "source": "icao-news",
+  "source_name": "ICAO – Actualités",
+  "category": "Réglementation",
+  "zone": "INT",
+  "title": "States must work together to protect civil aviation as conflict zones multiply and shift",
+  "link": "https://www.icao.int/news/states-must-work-together-protect-civil-aviation-conflict-zones-multiply-and-shift-0",
+  "summary": "",
+  "published": "2026-12-15T22:00:21Z",
+  "collected": "2026-12-15T22:00:21Z"
+ },
+ {
+  "id": "9b19d282dbba0a06",
+  "source": "gn-nis2-lu",
+  "source_name": "Google News – NIS2 au Luxembourg",
+  "category": "Réglementation",
+  "zone": "LU",
+  "title": "NIS2 : trois mois pour corriger les manquements des administrations à la cybersécurité - Juriguide",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbXp0M3g1dW5qMGJiblFpZUZoZk1vRlVaRk1RblNXR1lfdDFmeVp5V21vcXNBeXg4QUdYM25JOVBneUNweVBKUThCSGpyeS1zWnR3OUt0R1FzamZGX3lMMWZ0VFlmcXJLcExVSTh6RktxS2swRGdKTU5ISlZGRWlxSDNsbGp1TUI5ZXkwSHRQcm95Q1ItZDhJUHlQblkzWXd5?oc=5",
+  "summary": "NIS2 : trois mois pour corriger les manquements des administrations à la cybersécurité Juriguide",
+  "published": "2026-12-15T09:36:43Z",
+  "collected": "2026-12-15T22:00:21Z"
+ },
+ {
   "id": "b6c595493995e055",
   "source": "gn-lu-acteurs",
   "source_name": "Google News – Acteurs aviation luxembourgeois",
@@ -82,6 +130,18 @@
   "summary": "Multiple budget airlines hit with cyberattacks, exposing more than 500,000 passengers’ data Philenews",
   "published": "2026-12-12T08:34:10Z",
   "collected": "2026-12-12T17:13:35Z"
+ },
+ {
+  "id": "1f24af1b20eaeede",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Data breach hits European airlines including Ryanair and Wizz Air - Bilyonaryo Business",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWEZBWXJpN0h2SlFsdFJFenJuOEl2dEdNSGFFcmc0b1hFMVZ2TXRtM3VlQWtCNTI4ZmNoY0VGcDNjRmpnX1hLbWlqWjFqLUdZUXJlNWlacjhlMEJyNkpoa3dCSlJzZlg1UVU2enkzYWV6OThEb3VkVVdyMlpqY2gtYzlialh0OXlFdnZERmctWVE1LWs?oc=5",
+  "summary": "Data breach hits European airlines including Ryanair and Wizz Air Bilyonaryo Business",
+  "published": "2026-12-12T04:21:46Z",
+  "collected": "2026-12-15T22:00:21Z"
  },
  {
   "id": "83f5a73beeed3152",
@@ -312,6 +372,18 @@
   "collected": "2026-12-10T17:09:39Z"
  },
  {
+  "id": "c6ff0ae31267ecb1",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "LX-FLL : Pilatus PC-12 NGX exploité par Jetfly Aviation - Avi-Go",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaM1VEUWxsM3h5QmVUVVJLN1VLc19YS25kVnlzLUxUOG12M3QwQ0tFNEtpMTNCVG9PMXVQQVVreHAwMGY0SmNneDBJN2NTbXFpOVRKUTl0N0FGUlg5U1h1UzRLVWtHQnFMUTBWbGV2WGh4TnJaVlV3Wk1vUkZTQQ?oc=5",
+  "summary": "LX-FLL : Pilatus PC-12 NGX exploité par Jetfly Aviation Avi-Go",
+  "published": "2026-12-10T08:00:00Z",
+  "collected": "2026-12-15T22:00:21Z"
+ },
+ {
   "id": "a5204f37d8c1f497",
   "source": "gn-supply",
   "source_name": "Google News – Fournisseurs critiques de l'aviation",
@@ -394,6 +466,18 @@
   "summary": "100 flights cancelled, airports in chaos: Amadeus outage disrupts Japan, company rules out cyberattack شبكة تواصل الإخبارية",
   "published": "2026-12-09T13:00:42Z",
   "collected": "2026-12-09T15:20:44Z"
+ },
+ {
+  "id": "e084472725744adf",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "100 flights cancelled, airports in chaos: Amadeus outage disrupts Japan, company rules out cyberattack - WION",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbW1NT0ViMHFndFM1WTNiT1QyeGF3cWhNNnlCWldhcTIwNVl1eG1LTmQzZ0VncWJTRzRuWjY2WXJXMlE2SXNMVXg3RHZ1MlNhQTBMWkxyMExFbkZnLWZfR09PQ09kWjlKRmFVNGhWWUdpZ2M2SGdoTlp4eHFiY19nVWREU2VMS21GelplMzRCaTBWSUZta0NsQnh3TnpieS0tcVVWRTJjU1J4Q1pyY2RvUVFOQ1JnXzhaZjZRbC13YW9XSGFMRzBkaHdXVVJ4anNRR0lqeVRHbGtCV2fSAeABQVVfeXFMTlRaeWIwb2hFUWEwUFVtZVlvR21lamo1YVFaUGNKTzJWM0FQanM3ajAtZEEzN0JZT0JLSzk1WkFhTkFkM2VaMWZ2LU91dGdvNlcwel9ScjlaRnBjY2lKUk9BLVBZU3RzY2JMdkFaM0IwMjc4NGh1bXhEek16alZPMGZMTnlRWFpwOHBYX2hpanZ5UGR0RkRvd2c4SGF6WmtoZnBBcnNiYUZubEpSbUotSFdJenV0UmFHc1Jpc2NSRm13Vnd6MFlZU1pwUndfQzJ2Vk9HUVotV2ZoQ24teHhqM3M?oc=5",
+  "summary": "100 flights cancelled, airports in chaos: Amadeus outage disrupts Japan, company rules out cyberattack WION",
+  "published": "2026-12-09T12:38:00Z",
+  "collected": "2026-12-15T22:00:21Z"
  },
  {
   "id": "245913c4171962a2",
@@ -948,6 +1032,18 @@
   "collected": "2026-11-28T10:46:37Z"
  },
  {
+  "id": "bacc69fdeab12b6a",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Electronic Warfare Pressure on NATO’s Northern Flank: Large-Scale GPS Interference as an Indicator of a New Phase of Hybrid Confrontation in the Baltic Region - Robert Lansing Institute",
+  "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQdGxnRXp2ajJyUEdtcmhrX25MQlFvNERPX1JqMUR5dzBaNzRScGkxUFlpZWpNUWpBQ29XSzVkTVpvc05aVUZnOTJiTnV6bXhsazhQS256bUxSbUF1RlByRUJiSmV6ZjA1eWhiX2U4Z1g4MEFXUkt0Q1dFU2JKLXFpM256VXcyMlg2a2NVd0VfYjhWb181MFk5MHZKc0h1Y3J0eUlYbUQ5XzNBck9jU25nNUVwdmlWRVBYZ1gzMlBLcF9MLWcxX19IVXgtbUtqRkN5ZkxkOFdLaklWYzJtdkhYdWtpb0FRNzcyZnhRbmVJRzdoVGZySkZWWVhkNmpJX29sSTA5SFp6a3hhbmVQTHVtbFVzamE3MUgzVGhqNzI5VTh3REU?oc=5",
+  "summary": "Electronic Warfare Pressure on NATO’s Northern Flank: Large-Scale GPS Interference as an Indicator of a New Phase of Hybrid Confrontation in the Baltic Region Robert Lansing Institute",
+  "published": "2026-11-27T13:27:02Z",
+  "collected": "2026-12-15T22:00:21Z"
+ },
+ {
   "id": "4ef89d3b2d9549e7",
   "source": "gn-gnss",
   "source_name": "Google News – Brouillage et spoofing GNSS",
@@ -1054,6 +1150,18 @@
   "summary": "Luxaviation Group lance une application repensée pour ses clients charter, courtiers et propriétaires d'aéronefs Avi-Go",
   "published": "2026-11-26T08:00:00Z",
   "collected": "2026-12-15T03:49:08Z"
+ },
+ {
+  "id": "d3ba81d2809df25a",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Flight Centre cyber incident puts vendor cover back in focus - Insurance Business",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdk5QVnUzckNRemZpSFRzUUVaOTZMTkZTZWVZYWgtVXBPSDJDUDFaTU5GaDBpZGdHcTBuX0w3dWx4RWZGMVdPTzNtZjJYYWZaZDNQRk4xVGlxenB0dmtGZUJTSmFCRWFxOW1wU3ZfV0Z5ZmhiVDVTZ1JfY3o5eTY5SW5UYWNlQWFwellfc2k3OTF0QkJsQlc1VldxOC1QYzMxN1RVVTZ5XzkxLWRBXzRPLUczZ1ZxNlFpNGdVM0szOERnQQ?oc=5",
+  "summary": "Flight Centre cyber incident puts vendor cover back in focus Insurance Business",
+  "published": "2026-11-26T08:00:00Z",
+  "collected": "2026-12-15T22:00:21Z"
  },
  {
   "id": "c297cb564296200b",
@@ -3058,6 +3166,18 @@
   "summary": "Multiple flights affected by suspected GNSS jamming Travel Radar",
   "published": "2026-11-16T08:00:00Z",
   "collected": "2026-12-05T11:03:54Z"
+ },
+ {
+  "id": "b1ec0a2433f67fcb",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Around 80 aircraft over Belgium, Netherlands, eastern England and north-west Germany lose GPS signal; jamming from North Sea suspected - Avi-Go",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNYmdMUHhfRWhUd2ZrRFdDSFBPNVFRZllwOVNyeHdvTlI4amV1QlNCeURfamVKdnFzTHNkNE92c3ZpSDhfS2dWN0h3YjNhNzNmZGpTQl9vbnJwZEVCbzVOc3JhdXhieFFFUUNvVldrc1Q2MFE?oc=5",
+  "summary": "Around 80 aircraft over Belgium, Netherlands, eastern England and north-west Germany lose GPS signal; jamming from North Sea suspected Avi-Go",
+  "published": "2026-11-16T08:00:00Z",
+  "collected": "2026-12-15T22:00:21Z"
  },
  {
   "id": "c504a22d9d5d1f20",
@@ -5100,6 +5220,18 @@
   "collected": "2026-12-08T03:47:39Z"
  },
  {
+  "id": "008e545390518788",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Cathay Pacific joins growing list of airlines hit by data breach - Cargo Facts",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWktOaWVlTHdpb0hZbzJfN2huY3ZEdWlzWXlhX2RTeldaTHR1X0ZDd0RnWnFjVm1LUld3Sy1lUUdVU1NYMmFwREV4aVlJX1hBaTRqdElnY09La2hfTGlDZzRFRG9OR293Sk5YdXR6UGVOTVE0R1FleHRnd05kM1VhalZJNTJ0TUtTcUZ0cFVDLVhWMHdtSlF0bzFTS0pzSUxSelRlMmdweDlaZw?oc=5",
+  "summary": "Cathay Pacific joins growing list of airlines hit by data breach Cargo Facts",
+  "published": "2026-10-30T07:00:00Z",
+  "collected": "2026-12-15T22:00:21Z"
+ },
+ {
   "id": "a4f2d515325ad341",
   "source": "gn-supply",
   "source_name": "Google News – Fournisseurs critiques de l'aviation",
@@ -6226,6 +6358,18 @@
   "summary": "FAA orders inspections of air inlet cowls on some Trent 700-powered Airbus A330s to prevent engine ice ingestion Aviacionline",
   "published": "2026-09-17T07:00:00Z",
   "collected": "2026-11-21T03:15:00Z"
+ },
+ {
+  "id": "f951621ed7237308",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Luxaviation atteint 232 aéroports de destination en août, soit 5 de moins que les 237 de juillet - Avi-Go",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlRjVtSlVJTzVWdVFkaGVMOXVoMmIxTG55ckcyTWtWNWNJeEdyOXJ0elM5aVlacVA3Q3NzbHdPMnAxR2VIeGRSUHZmVW5QVmVZaHY1cUZYcm5xeXdIQ0tZQUFtZkx5ZmFPeTdDTjN0enF6WGhqQXBYbEVXZ01MQQ?oc=5",
+  "summary": "Luxaviation atteint 232 aéroports de destination en août, soit 5 de moins que les 237 de juillet Avi-Go",
+  "published": "2026-09-17T07:00:00Z",
+  "collected": "2026-12-15T22:00:21Z"
  },
  {
   "id": "5e986744f04a60b6",
