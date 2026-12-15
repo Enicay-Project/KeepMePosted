@@ -240,6 +240,18 @@
   "collected": "2026-12-11T18:34:29Z"
  },
  {
+  "id": "b9cedae259f471c3",
+  "source": "gn-nis2-lu",
+  "source_name": "Google News – NIS2 au Luxembourg",
+  "category": "Réglementation",
+  "zone": "LU",
+  "title": "Trois communes s’engagent dans la mise en conformité NIS2 - Paperjam",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUVlEakItd3pUaHNkaDNpVmh4LXB1WHR3OEJXUkc4N2J0X3pianp2N0s1WW5uejR5bWtLUk8xYlZHTzdMb1NDeUV6SmlLRmowcEQtbUdhZXBaemJSN05tU2lNbHZsVjhuellWNHNPcWtvMDdwR0dLc0ZaMThDRTVCelBPNjZHdDZrX2tDUA?oc=5",
+  "summary": "Trois communes s’engagent dans la mise en conformité NIS2 Paperjam",
+  "published": "2026-12-11T06:29:46Z",
+  "collected": "2026-12-15T03:49:08Z"
+ },
+ {
   "id": "f0e9c2128744a038",
   "source": "certeu-advisories",
   "source_name": "CERT-EU – Avis de sécurité",
@@ -1030,6 +1042,18 @@
   "summary": "Experts fear MH17-like incident after Russia reportedly jams GPS signals WION",
   "published": "2026-11-26T08:00:00Z",
   "collected": "2026-12-14T03:49:14Z"
+ },
+ {
+  "id": "55c8b40f6f5fd235",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Luxaviation Group lance une application repensée pour ses clients charter, courtiers et propriétaires d'aéronefs - Avi-Go",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBrTWdWal9VV3JkYzhqRVhnb3FUdlc0SnQ1N2lVRTNfbmh1T0p4Mm0ySGNtUlNjVk91OG9oZjJtZFZvQkZ6SVBwbDlEZzBOZmVTM2tZd29SSjg3Q1hkdkFQRjktTEcxaHdYTXVCZmdaT08yWWtiaEp6ejE3akdLdw?oc=5",
+  "summary": "Luxaviation Group lance une application repensée pour ses clients charter, courtiers et propriétaires d'aéronefs Avi-Go",
+  "published": "2026-11-26T08:00:00Z",
+  "collected": "2026-12-15T03:49:08Z"
  },
  {
   "id": "c297cb564296200b",
@@ -3264,6 +3288,18 @@
   "collected": "2026-11-26T03:47:46Z"
  },
  {
+  "id": "ee759840fcf46613",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "US flights resume after nationwide ground stop - The National",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbVoxeTEtbEY0UDVQU3l0SjVXQUxQTVhVYU5sQWhuOVpEZlpXcTBqUS1KTVotc1Q4WklpMGwxQmRRem5XSTRIVmhMWnZCT1pMdkhvbEtJYVpiYWhYRjhmZ1pKYWZYTlUza09YeGhFZC1UcFJaR3l0YUcxdVZPQXBkbTVDYWZ2QXoyMF9jNXlhWjZFeDJJQ3F2SVROZw?oc=5",
+  "summary": "US flights resume after nationwide ground stop The National",
+  "published": "2026-11-13T08:00:00Z",
+  "collected": "2026-12-15T03:49:08Z"
+ },
+ {
   "id": "8320673863cfe57b",
   "source": "gn-gouv-lu-aviation",
   "source_name": "Google News – gouvernement.lu (DAC, aviation)",
@@ -4534,6 +4570,18 @@
   "summary": "Airlines Detail Amadeus Breach Impact; Full Scope Unclear thebeat.travel",
   "published": "2026-11-02T08:00:00Z",
   "collected": "2026-12-05T03:47:55Z"
+ },
+ {
+  "id": "e36b2a4df6fd207c",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Airlines flying in and out of Australian airports impacted by customer data breach - Sky News Australia",
+  "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQSzZBa055TVY5NFFnQ2xqTnladWlNN0lrNENRc3ppa0hETVlNdG1YN05NdGJOcXQ0ZWJzZFlJcVE2eGNjUVVwcjhRcktwNlpyTG9OMWM2TGpST21uWUN3NzBreDRESVcxZXRiMDYxa2d2amFrdGxHOTJRdkN6VlVzMHNSTWVGNkkxWTYtN2VfbU10QUtRbzk5SEczcnZ5bW9TdmstZHRJcW1LeGozSUtiWTNtN1NlVk1TVmd3NmZGbEVFY2dqc1ozS0otMTBNeGFqakFnVVFmaXhMbUJEVEVvYWdDSmVuMk50SlRVSTQzSHdRU0pnRDVaTldqcHlpZXRuWmZ2M1NPdWhBOGpxMmNhM0VXX29lLXA3?oc=5",
+  "summary": "Airlines flying in and out of Australian airports impacted by customer data breach Sky News Australia",
+  "published": "2026-11-02T08:00:00Z",
+  "collected": "2026-12-15T03:49:08Z"
  },
  {
   "id": "eea2ebeb84576bf6",
