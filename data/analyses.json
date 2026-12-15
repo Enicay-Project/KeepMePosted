@@ -8308,5 +8308,153 @@
   "pourquoi": "Hors périmètre.",
   "doublon_de": "228c9e0de061313d",
   "analysed_at": "2026-12-14T03:52:44Z"
+ },
+ "bd2589ec1f3a06dd": {
+  "resume": "LOT Polish Airlines confirme le vol de données clients après la compromission d'un fournisseur tiers. The Record y voit le dernier d'une série d'incidents cyber frappant l'aviation européenne, après Ryanair, Wizz Air et Jet2.",
+  "tags": [
+   "Incident",
+   "Fournisseur",
+   "Supply chain"
+  ],
+  "exigences": [
+   "IS.I.OR.235",
+   "IS.I.OR.230"
+  ],
+  "perimetre": "Entités",
+  "score": 70,
+  "action": "Informer le CISO",
+  "pourquoi": "La répétition des compromissions via des fournisseurs dans l'aviation européenne justifie un message de sensibilisation aux entités supervisées sur la maîtrise des tiers ; le fournisseur en cause n'est pas nommé, aucun lien établi avec le Luxembourg.",
+  "analysed_at": "2026-12-15T03:51:44Z"
+ },
+ "829b7a62a9289ccd": {
+  "resume": "Reuters rapporte que des fuites de données touchent plusieurs compagnies européennes à bas coût, dont Ryanair et Jet2.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 60,
+  "action": "Suivre",
+  "pourquoi": "Même vague de fuites.",
+  "doublon_de": "4de1312a6e4ea174",
+  "analysed_at": "2026-12-15T03:51:44Z"
+ },
+ "83f5a73beeed3152": {
+  "resume": "Reprise de la dépêche sur les fuites touchant Ryanair et Wizz Air.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 55,
+  "action": "Rien",
+  "pourquoi": "Même vague de fuites.",
+  "doublon_de": "4de1312a6e4ea174",
+  "analysed_at": "2026-12-15T03:51:44Z"
+ },
+ "b6c595493995e055": {
+  "resume": "La police luxembourgeoise a mené un exercice de prise d'otages à bord d'un avion de Luxair au Findel.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 15,
+  "action": "Rien",
+  "pourquoi": "Sûreté physique, hors périmètre Part-IS.",
+  "analysed_at": "2026-12-15T03:51:44Z"
+ },
+ "2a0b5d94bcc6c469": {
+  "resume": "RTL décrit l'exercice de l'unité spéciale simulant une prise d'otages à bord d'un avion au Findel.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 15,
+  "action": "Rien",
+  "pourquoi": "Même exercice.",
+  "doublon_de": "b6c595493995e055",
+  "analysed_at": "2026-12-15T03:51:44Z"
+ },
+ "b9cedae259f471c3": {
+  "resume": "Paperjam : trois communes luxembourgeoises s'engagent dans la mise en conformité NIS2.",
+  "tags": [
+   "NIS2",
+   "Acteur LU"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 30,
+  "action": "Rien",
+  "pourquoi": "Même article déjà analysé.",
+  "doublon_de": "fbeee1998498a1cb",
+  "analysed_at": "2026-12-15T03:51:44Z"
+ },
+ "55c8b40f6f5fd235": {
+  "resume": "Luxaviation Group lance une application repensée pour ses clients charter, courtiers et propriétaires d'aéronefs.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 20,
+  "action": "Rien",
+  "pourquoi": "Nouveau service numérique d'un acteur luxembourgeois ; à garder en tête pour son périmètre Part-IS, sans signal de risque.",
+  "analysed_at": "2026-12-15T03:51:44Z"
+ },
+ "ee759840fcf46613": {
+  "resume": "Les vols ont repris aux États-Unis après un arrêt au sol national en novembre. Le titre ne précise pas la cause.",
+  "tags": [
+   "Incident",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 25,
+  "action": "Rien",
+  "pourquoi": "Incident américain de novembre, cause non précisée ; contexte.",
+  "analysed_at": "2026-12-15T03:51:44Z"
+ },
+ "dbc518c88a69f330": {
+  "resume": "Finnair indique que 116 000 réservations ont été compromises dans la fuite Amadeus.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 45,
+  "action": "Rien",
+  "pourquoi": "Suite de la fuite Amadeus déjà suivie.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-12-15T03:51:44Z"
+ },
+ "e36b2a4df6fd207c": {
+  "resume": "Des compagnies desservant les aéroports australiens sont touchées par une fuite de données clients, vraisemblablement celle d'Amadeus.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 45,
+  "action": "Rien",
+  "pourquoi": "Suite probable de la fuite Amadeus.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-12-15T03:51:44Z"
  }
 }

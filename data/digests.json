@@ -618,5 +618,31 @@
     "note": "Brouillage en mer du Nord : nouveaux articles, sujet suivi."
    }
   ]
+ },
+ "2026-12-15": {
+  "date": "2026-12-15",
+  "synthese": "À traiter : LOT Polish Airlines confirme à son tour un vol de données clients via un fournisseur tiers, après Ryanair, Wizz Air et Jet2 la semaine dernière ; The Record parle d'une série visant l'aviation européenne. Cela mérite un point avec le CISO sur l'opportunité d'un message de sensibilisation aux entités supervisées sur la maîtrise des tiers (IS.I.OR.235), sans lien établi à ce stade avec des compagnies luxembourgeoises. Les correctifs critiques de la semaine passée restent à confirmer. Rien de nouveau sur Part-IS, NIS2 ou le projet de loi 8364.",
+  "une": [
+   {
+    "id": "bd2589ec1f3a06dd",
+    "note": "LOT via fournisseur : proposer au CISO un message aux entités sur le risque tiers."
+   },
+   {
+    "id": "4de1312a6e4ea174",
+    "note": "Ryanair, Wizz Air, Jet2 : même vague, prestataire à identifier."
+   },
+   {
+    "id": "ad2550513709891e",
+    "note": "Exchange : correctifs à confirmer."
+   },
+   {
+    "id": "f0e9c2128744a038",
+    "note": "Citrix NetScaler : toujours à vérifier."
+   },
+   {
+    "id": "55c8b40f6f5fd235",
+    "note": "Nouvelle application Luxaviation : pour information."
+   }
+  ]
  }
 }
