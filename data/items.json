@@ -1,5 +1,53 @@
 [
  {
+  "id": "39960292badc7957",
+  "source": "gn-nis2-lu",
+  "source_name": "Google News – NIS2 au Luxembourg",
+  "category": "Réglementation",
+  "zone": "LU",
+  "title": "Cybersécurité : 24 heures pour déclarer une attaque grave - Juriguide",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONlFOVmpSaWplSzlRaUNMaHhXaEFyREdLcFlJbUdVM1JQT3p1bTB5VVk1N3liR3ZQcTRseWVhSjFQeHV1OUE3ZmJXbi1SSmlHV19uSFFmUlJUdVliWHBmeVlXOVRVZEJ1WGowRHd3WnV0NWVnQjkzV2tTYkx3RTlMVGEzUEt5OHpGSFZ3NGJGVHhnd3Ew?oc=5",
+  "summary": "Cybersécurité : 24 heures pour déclarer une attaque grave Juriguide",
+  "published": "2026-12-16T08:00:00Z",
+  "collected": "2026-12-16T13:41:02Z"
+ },
+ {
+  "id": "a81118ad7540682c",
+  "source": "gn-nis2-lu",
+  "source_name": "Google News – NIS2 au Luxembourg",
+  "category": "Réglementation",
+  "zone": "LU",
+  "title": "Nis2: quand une cyberattaque se transforme en bataille juridique - Paperjam",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObmZlaEFhY041V19IaS1qYTVBX1Y4VDBGYUVZYUdRQWd1bXBTbF82czJvZmhtUEhhZE9iYjVvcHJac0RoMDBJLXp3d2k5SVdRM0lmTlE3V2xtOC1XTUZyd05GZ1NnSWNLX0FYaHNNRHJTVnBwdFNRcXVfWmhtRE51NnJ5RWJhZzJlRE10TmRBdldpNUlzNkE?oc=5",
+  "summary": "Nis2: quand une cyberattaque se transforme en bataille juridique Paperjam",
+  "published": "2026-12-16T05:04:24Z",
+  "collected": "2026-12-16T13:41:02Z"
+ },
+ {
+  "id": "6ab4da07dca55fc3",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Exclusif: Luxaviation fait patienter ses créanciers - Reporter.lu",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbHBteDloeDFKS1BOM1I4cXNmQlcxNmxZZWEyREtrRlpHcGNBM3Z5TGVlSlFUVjVodi0xZnlfX1R2SC0zSUVvSm1ZTjNkRldoN3NXdENIWTVVUEM1NUNTZkJTcjB5X0c1MGNYcjIxb0xQbDRkOVk3Z2pMbVlSZUljOVUtdFhkdE9IOHFIY3dveGNCbU5SS0VFeE5Oa2ppVTQ?oc=5",
+  "summary": "Exclusif: Luxaviation fait patienter ses créanciers Reporter.lu",
+  "published": "2026-12-16T04:01:00Z",
+  "collected": "2026-12-16T13:41:02Z"
+ },
+ {
+  "id": "1c3f1dcdc0efc694",
+  "source": "gn-nis2-lu",
+  "source_name": "Google News – NIS2 au Luxembourg",
+  "category": "Réglementation",
+  "zone": "LU",
+  "title": "Cybersécurité : le Sénat adopte définitivement la loi Résilience, les décrets restent attendus - Politique Matin",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT0tBSXZDLUxoQmFFZDN0Z1R0NEE1SFVIOGQzLUp3ekhhYU1jUHlzNzg2dFNLT3RsM3hlTkpWSGYyeVN1cDJMd2xuZktRTWdWS0h6bnRHQzMxR0JPQ0lKNVZfdDlpLXB4RmpTdDdGdGg0ZGh6T1FILS1NVTY2LU9Zdm5rRVdDOU1TRmFCdkdhdHg3eDNxalFoYzFBMA?oc=5",
+  "summary": "Cybersécurité : le Sénat adopte définitivement la loi Résilience, les décrets restent attendus Politique Matin",
+  "published": "2026-12-15T23:52:13Z",
+  "collected": "2026-12-16T13:41:02Z"
+ },
+ {
   "id": "0ddcc18c13f55119",
   "source": "easa-press",
   "source_name": "EASA – Communiqués de presse",
@@ -46,6 +94,18 @@
   "summary": "NIS2 : trois mois pour corriger les manquements des administrations à la cybersécurité Juriguide",
   "published": "2026-12-15T09:36:43Z",
   "collected": "2026-12-15T22:00:21Z"
+ },
+ {
+  "id": "b9e771da11d693cb",
+  "source": "gn-eurocontrol-icao",
+  "source_name": "Google News – EUROCONTROL et ICAO (cybersécurité, ATM)",
+  "category": "Acteurs",
+  "zone": "EU",
+  "title": "VATM hosts ICAO iPack Validation Mission on Mitigating GNSS Radio Frequency Interference (GNSS RFI) - VATM",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYjhkdV9lTnE2Rmx0QzRZdTUtWHR4eXdPSGlHeVdKMXFXNkQtTWRwajMzQ0ZsdEw4aGIzWnFQeDlTSkpvaVNkcFhXb1BxY3pXZGJvaWZ5MXd1WXRrWjlTbmJGeVFJT1hvQWlwSVh2dHhLaXhYOVlaSFN3YkZtdFVxSDZBamFtRllzcXBJTDNQQklzSUIxRWloT3h4Z0tsemd5VmVCYXJlVXVGSnE2b3RVRWYxMHBudjE4bnc?oc=5",
+  "summary": "VATM hosts ICAO iPack Validation Mission on Mitigating GNSS Radio Frequency Interference (GNSS RFI) VATM",
+  "published": "2026-12-15T03:15:00Z",
+  "collected": "2026-12-16T13:41:02Z"
  },
  {
   "id": "b6c595493995e055",
@@ -948,6 +1008,30 @@
   "collected": "2026-11-30T12:07:14Z"
  },
  {
+  "id": "8f78f90f2fd818ba",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Aéroport du Luxembourg : découvrez 7 destinations dépaysantes à moins de 100 € aller-retour en décembre - Actu.fr",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOR2psamJHdFpOay1sT1VsLUMybUdYeXBZUWNjOFlPTExqQ1J4SmdraDZWdUlBMkF3Yk5FbC04YWFwazRtVnBPUXNvODExSm02TUF6bjFhbHpKdGk5aXFGWU9pZXpQMi1wcExUd1lFYmNXZHRwM1BMay1XemtjcUFyQ2s4WDlWS2JyMXA0ZTVsMU41WjdhS0Y0STJ2OEZxbTc0bjJEQ29USDhUZHlPTmRLa1FQbllFM1Q1NmtxSGdwa3hhOUtuZ2c2SlVSWEtjWU5RNVVV?oc=5",
+  "summary": "Aéroport du Luxembourg : découvrez 7 destinations dépaysantes à moins de 100 € aller-retour en décembre Actu.fr",
+  "published": "2026-11-30T08:00:00Z",
+  "collected": "2026-12-16T13:41:02Z"
+ },
+ {
+  "id": "1b624b79ac0e1a3d",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Luxaviation UK ajoute un Bombardier Challenger 350 à sa flotte de charter, sa sixième acquisition de 2026 - Avi-Go",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kWTBTd1dSNEJGenN4b2xKNEIteWczVmoyUGY2T0tkZlk5OGd3c2dkLTFmRlNLZnp3R3hEMU1yXzNmcDdhMHhPLVdIRHBKbzdsdjJGRkhsM2lNSGhSMVltMVREMVNqR3Q1R081cUpObGQ4eUV4LUR0bVJEanN5Zw?oc=5",
+  "summary": "Luxaviation UK ajoute un Bombardier Challenger 350 à sa flotte de charter, sa sixième acquisition de 2026 Avi-Go",
+  "published": "2026-11-30T08:00:00Z",
+  "collected": "2026-12-16T13:41:02Z"
+ },
+ {
   "id": "c6b386f55dd85dee",
   "source": "gn-supply",
   "source_name": "Google News – Fournisseurs critiques de l'aviation",
@@ -1354,6 +1438,18 @@
   "summary": "140 British Planes “Jammed” by Alleged Russian Warship Over North Sea, Pilots Fly Blind: UK Media Claims EurAsian Times",
   "published": "2026-11-25T08:00:00Z",
   "collected": "2026-12-14T03:49:14Z"
+ },
+ {
+  "id": "6360a8249776b631",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Russian Warship Suspected in GPS Disruptions Affecting 140 Flights Over the North Sea - Nice-Matin",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNODd1aGhwa1VDSHpPdXZKbEtpZjUwSDFNMVNEWTJlanhkOERNLUVoRmY0RzNSeHltVDRoSE4tVVQ3bmRjR251SVNBVEFURE1qcExTN0dkS3IxcVJuVXMzbmZOWmlYRGNSZk9RZHRUTmNrT2xxSUdoRlp2ZWRlUHdRZ0VwbWpzY09BUHNEREhod2JONjNESjRNVHZlSHBmd3ZfeTlxejNLVnJhUW9fM3NkR1VZSHprZmRaUXgtWVFUdHNzcjZ4bFZxM0d3UjFXOF9BclA1RTgxQW05TDA?oc=5",
+  "summary": "Russian Warship Suspected in GPS Disruptions Affecting 140 Flights Over the North Sea Nice-Matin",
+  "published": "2026-11-25T08:00:00Z",
+  "collected": "2026-12-16T13:41:02Z"
  },
  {
   "id": "4475f784c4d3a8d2",
@@ -1800,6 +1896,18 @@
   "collected": "2026-11-30T12:07:14Z"
  },
  {
+  "id": "119974af3f71cded",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Russian warship ‘jammed signal’ of BA and easyJet flights - Yahoo",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRzh2WmZsNUFHT2xua2dMNDQxTHhnaXhwamp5RzdsWEZSOTgtMFZTSnVDZlBkSGoxdEFwTXhhZ0xZd0JEUVRRQTRNYzhhSDQ1dnVtMS1rZER6SFNqSnJNc1BiajQxd1FtdmZSVDNKWXB5NlhCV3k1aWlwTllGU1FzNW9reTZudHFPYkVlVzRnbUJSZGs?oc=5",
+  "summary": "Russian warship ‘jammed signal’ of BA and easyJet flights Yahoo",
+  "published": "2026-11-24T08:00:00Z",
+  "collected": "2026-12-16T13:41:02Z"
+ },
+ {
   "id": "2b4bb2ce7b0d52b6",
   "source": "gn-gouv-lu-aviation",
   "source_name": "Google News – gouvernement.lu (DAC, aviation)",
@@ -1942,6 +2050,18 @@
   "summary": "Drones suspects au Findel : les réponses du gouvernement attendues aujourd'hui RTL Lëtzebuerg",
   "published": "2026-11-23T07:33:00Z",
   "collected": "2026-11-23T11:05:37Z"
+ },
+ {
+  "id": "0b14f43f5f2f60e1",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Record €18m fine for an IT service provider to the aviation sector: Reuse of customer data - Norton Rose Fulbright",
+  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOcWM2S183VHZMb1d2WlJ0QmRiMVg3RmJTYXdiRU9RNXIwdDYtcFlac3p3NWRhWEpKV0VuUDd6Y1ptdVhkQ2dScnhyek5KVFpaQzR6Umg0MjZJaDRpdkhrdDJGaGp6NEhGdXZlRURNRVc2dk1jVGppeWIwX1BWTUQ0VjJfckQ2cDhXM0Z0NDBOaGNwdnhZYXBXVjd5TmF5OEZZX0E1QU1DS2ZfZlRzUmhjNjVDc29XYi1oVVFTWGNTVnFOczhBeHdubUNDRGJuSDZLZldKUWY1YjhjbUd5SFRtM29LRGVIWmwyZk9kWlZyWE5Odw?oc=5",
+  "summary": "Record €18m fine for an IT service provider to the aviation sector: Reuse of customer data Norton Rose Fulbright",
+  "published": "2026-11-22T04:06:22Z",
+  "collected": "2026-12-16T13:41:02Z"
  },
  {
   "id": "394787f3837ccccb",
@@ -3178,6 +3298,18 @@
   "summary": "Around 80 aircraft over Belgium, Netherlands, eastern England and north-west Germany lose GPS signal; jamming from North Sea suspected Avi-Go",
   "published": "2026-11-16T08:00:00Z",
   "collected": "2026-12-15T22:00:21Z"
+ },
+ {
+  "id": "a3a8d11b03278ccb",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Dozens of planes lose GPS near Schiphol in jamming attack - DutchNews.nl",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNnRjeEkySGQtWXNpckIxeXJ6UUJ6X1pQbmRWWl9VR2Mtd3Rqdm16dXdfc05hbUNILW9qU3pOR3ViYjIteHVkdkZISjJadVEweHZmUjd2bnFTWTNZR1FwdExtUjRYc3JIeVl2LVlpLXVsT3VGQXdZX0wzclNpT3V3Q1ZMclpCbDlpWnRKWmlvQkt1dmVxT3c?oc=5",
+  "summary": "Dozens of planes lose GPS near Schiphol in jamming attack DutchNews.nl",
+  "published": "2026-11-16T08:00:00Z",
+  "collected": "2026-12-16T13:41:02Z"
  },
  {
   "id": "c504a22d9d5d1f20",
@@ -7042,17 +7174,5 @@
   "summary": "\"Inacceptable\": les bombardiers d’eau de Cargolux quittent leur base faute d’entraînement RTL Lëtzebuerg",
   "published": "2026-08-19T07:00:00Z",
   "collected": "2026-12-08T13:36:04Z"
- },
- {
-  "id": "aa1038e2607e1376",
-  "source": "gn-lu-acteurs",
-  "source_name": "Google News – Acteurs aviation luxembourgeois",
-  "category": "Acteurs",
-  "zone": "LU",
-  "title": "Les bombardiers d'eau de Cargolux crispent en Belgique - L'essentiel",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdC0yTTNDQTRJMnBxM1RkdkxkWGRySGxrd2VidW9aaHozampPVjl4MzNDV1JrZUItOW5FYTlSSmVrOS11MzVaMm43ODk0cVlLVHZuZzlxeE9paFQzcmlub2VYQmd5VWwzZ0RDOXJiSHhMaU0ya0lUWFg1dTZEX3VxbHpDRUZVUFdMMFVvZ21uT2N2cWFfbTRxc1ZMMU9IZnluWXIwR2dsNWRmUk84aUE?oc=5",
-  "summary": "Les bombardiers d'eau de Cargolux crispent en Belgique L'essentiel",
-  "published": "2026-08-18T07:00:00Z",
-  "collected": "2026-11-21T03:48:10Z"
  }
 ]
