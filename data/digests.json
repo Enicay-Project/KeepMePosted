@@ -644,5 +644,31 @@
     "note": "Nouvelle application Luxaviation : pour information."
    }
   ]
+ },
+ "2026-12-16": {
+  "date": "2026-12-16",
+  "synthese": "Rien de nouveau sur Part-IS, NIS2 ou le projet de loi 8364 : la page cybersécurité de l'EASA a seulement changé de mise en page. L'EASA approuve le premier fabricant européen de systèmes de contrôle aérien dans le nouveau cadre des équipements ATM/ANS, à lire pour les fournisseurs de l'ANA. La série de fuites via des fournisseurs (LOT, Ryanair, Wizz Air, Jet2) reste le sujet à porter au CISO, avec la confirmation des correctifs critiques de la semaine dernière.",
+  "une": [
+   {
+    "id": "bd2589ec1f3a06dd",
+    "note": "Fuites via fournisseurs : message de sensibilisation aux entités à proposer au CISO."
+   },
+   {
+    "id": "0ddcc18c13f55119",
+    "note": "Cadre équipements ATM/ANS : vérifier s'il porte des exigences de sécurité de l'information."
+   },
+   {
+    "id": "ad2550513709891e",
+    "note": "Exchange : correctifs à confirmer."
+   },
+   {
+    "id": "9b19d282dbba0a06",
+    "note": "NIS2 et administrations : retour d'expérience utile pour la DAC."
+   },
+   {
+    "id": "c4cd91df0e38d630",
+    "note": "Brouillage mer du Nord : zone proche du Luxembourg."
+   }
+  ]
  }
 }

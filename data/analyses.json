@@ -8456,5 +8456,176 @@
   "pourquoi": "Suite probable de la fuite Amadeus.",
   "doublon_de": "904dfc7e6eeb2285",
   "analysed_at": "2026-12-15T03:51:44Z"
+ },
+ "0ddcc18c13f55119": {
+  "resume": "L'EASA approuve le premier grand fabricant européen de systèmes de contrôle du trafic aérien dans le nouveau cadre européen des équipements ATM/ANS. Ce cadre fait certifier ou déclarer les équipements directement auprès de l'Agence.",
+  "tags": [
+   "Réglementation",
+   "Fournisseur"
+  ],
+  "exigences": [],
+  "perimetre": "Les deux",
+  "score": 40,
+  "action": "Lire",
+  "pourquoi": "Le nouveau cadre des équipements ATM/ANS touche les fournisseurs de l'ANA ; à lire pour voir si des exigences de sécurité de l'information s'y appliquent.",
+  "analysed_at": "2026-12-16T03:49:27Z"
+ },
+ "b6a5a78f8be7f211": {
+  "resume": "La page cybersécurité de l'EASA a changé de mise en page (filtres, vue grille ou liste). Aucun nouveau document : la dernière décision reste l'ED 2025/013/R de juillet 2025 sur les AMC et GM de Part-IS.",
+  "tags": [
+   "Part-IS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Changement d'affichage sans contenu réglementaire nouveau.",
+  "analysed_at": "2026-12-16T03:49:27Z"
+ },
+ "59d0ef1ea3a36855": {
+  "resume": "L'OACI appelle les États à coopérer pour protéger l'aviation civile face à la multiplication et au déplacement des zones de conflit.",
+  "tags": [
+   "Menace",
+   "Gouvernance"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 30,
+  "action": "Rien",
+  "pourquoi": "Contexte géopolitique ; les zones de conflit sont aussi la source du brouillage GNSS, sans élément nouveau ici.",
+  "analysed_at": "2026-12-16T03:49:27Z"
+ },
+ "9b19d282dbba0a06": {
+  "resume": "Juriguide indique qu'un délai de trois mois est donné aux administrations pour corriger leurs manquements en cybersécurité au titre de NIS2. Le pays concerné n'est pas précisé dans le titre ; vraisemblablement la France.",
+  "tags": [
+   "NIS2",
+   "Réglementation"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 30,
+  "action": "Lire",
+  "pourquoi": "Retour d'expérience sur l'application de NIS2 aux administrations, pertinent car la DAC pourrait être concernée après la transposition luxembourgeoise.",
+  "analysed_at": "2026-12-16T03:49:27Z"
+ },
+ "1f24af1b20eaeede": {
+  "resume": "Reprise de la dépêche sur les fuites touchant Ryanair et Wizz Air.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 50,
+  "action": "Rien",
+  "pourquoi": "Même vague de fuites.",
+  "doublon_de": "4de1312a6e4ea174",
+  "analysed_at": "2026-12-16T03:49:27Z"
+ },
+ "c6ff0ae31267ecb1": {
+  "resume": "Fiche d'un Pilatus PC-12 NGX immatriculé LX-FLL et exploité par Jetfly Aviation.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "analysed_at": "2026-12-16T03:49:27Z"
+ },
+ "e084472725744adf": {
+  "resume": "WION rapporte l'annulation d'une centaine de vols au Japon après la panne d'Amadeus, qui exclut une cyberattaque.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 50,
+  "action": "Rien",
+  "pourquoi": "Même panne Amadeus du 9 décembre.",
+  "doublon_de": "bdf163acf27b1ad2",
+  "analysed_at": "2026-12-16T03:49:27Z"
+ },
+ "bacc69fdeab12b6a": {
+  "resume": "Le Robert Lansing Institute analyse les brouillages GPS de grande ampleur sur le flanc nord de l'OTAN comme le signe d'une nouvelle phase de confrontation hybride dans la Baltique.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Analyse de fond sur un sujet déjà suivi.",
+  "doublon_de": "aeadc89a7aa8d7eb",
+  "analysed_at": "2026-12-16T03:49:27Z"
+ },
+ "d3ba81d2809df25a": {
+  "resume": "Un incident cyber chez Flight Centre, agence de voyages, remet en lumière la couverture d'assurance des fournisseurs.",
+  "tags": [
+   "Incident",
+   "Fournisseur",
+   "Supply chain"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Contexte",
+  "score": 25,
+  "action": "Rien",
+  "pourquoi": "Agence de voyages hors périmètre Part-IS ; contexte sur le risque tiers.",
+  "analysed_at": "2026-12-16T03:49:27Z"
+ },
+ "b1ec0a2433f67fcb": {
+  "resume": "Environ 80 avions au-dessus de la Belgique, des Pays-Bas, de l'est de l'Angleterre et du nord-ouest de l'Allemagne ont perdu le signal GPS ; un brouillage depuis la mer du Nord est soupçonné.",
+  "tags": [
+   "GNSS",
+   "Menace",
+   "Incident"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 50,
+  "action": "Rien",
+  "pourquoi": "Épisode de Schiphol déjà suivi ; la zone touchée est proche du Luxembourg.",
+  "doublon_de": "c4cd91df0e38d630",
+  "analysed_at": "2026-12-16T03:49:27Z"
+ },
+ "008e545390518788": {
+  "resume": "Cathay Pacific rejoint la liste des compagnies touchées par la fuite Amadeus.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 45,
+  "action": "Rien",
+  "pourquoi": "Suite de la fuite Amadeus déjà suivie.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-12-16T03:49:27Z"
+ },
+ "f951621ed7237308": {
+  "resume": "Luxaviation a desservi 232 aéroports en août, contre 237 en juillet.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Statistique commerciale, hors sujet.",
+  "analysed_at": "2026-12-16T03:49:27Z"
  }
 }
