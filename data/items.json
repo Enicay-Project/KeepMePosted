@@ -1,5 +1,53 @@
 [
  {
+  "id": "411485994810649d",
+  "source": "easa-news",
+  "source_name": "EASA – Actualités",
+  "category": "Réglementation",
+  "zone": "EU",
+  "title": "Stakeholder Survey on Higher Airspace Operations (HAO): Safety, Sustainability and Cybersecurity",
+  "link": "https://www.easa.europa.eu/en/newsroom-and-events/news/stakeholder-survey-higher-airspace-operations-hao-safety-sustainability-and-cybersecurity",
+  "summary": "",
+  "published": "2026-12-17T03:49:18Z",
+  "collected": "2026-12-17T03:49:18Z"
+ },
+ {
+  "id": "ae9ee60708089336",
+  "source": "gn-nis2-lu",
+  "source_name": "Google News – NIS2 au Luxembourg",
+  "category": "Réglementation",
+  "zone": "LU",
+  "title": "NIS2 en France : êtes-vous concerné ? 13 étapes, 90 min - shattered.io",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVGlmVE9NREhQdWlqa0phbVZ5VHBMeXQxeWJlZmhWb3FtYUNKYXlWSUtzY09lT0puZWxsVjdyNmRGVEhQQ1ZFYVBVSFFmZ1FJU04xNFRINVNCV0xTYmtYS2pHQmZIUjRRdVF6d2F5OW0tMi04QlA2eFhPU2hoeGZGTkk3Z095Y09CVXdzaXVEcDROZw?oc=5",
+  "summary": "NIS2 en France : êtes-vous concerné ? 13 étapes, 90 min shattered.io",
+  "published": "2026-12-16T20:50:41Z",
+  "collected": "2026-12-17T03:49:18Z"
+ },
+ {
+  "id": "a5e757e864e405f9",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Luxair transporte un nombre record de passagers, mais s’attend à perdre plus de 20 millions d’euros - Virgule.lu",
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUzU4TU5QbkdRWVpTTkJzWURDNWdQc1ZHWDZuc2RldC05aVI1cTAwcEZZU3dMRkFYY3I4T0dnSEdVa0xPaW1udDFfODVaSjZpTGwyc005UlVTQl90NWhpUE1hQVJIWFRDRVRDRjYyUjlfcUVJMXhVVTNjNVg4YXVvRWNVYWwxbm1STE5nQTJvazVPc1FnQnNKX1o4QWo5ZzVhQzV3RVMxR253TDVQeVo1U0FXbnZZRjdCZUpfVlU4QVNTdU9hUDB5Si1sOVI4RDhSSmlkYzNQN19jTTFTamc?oc=5",
+  "summary": "Luxair transporte un nombre record de passagers, mais s’attend à perdre plus de 20 millions d’euros Virgule.lu",
+  "published": "2026-12-16T16:54:23Z",
+  "collected": "2026-12-17T03:49:18Z"
+ },
+ {
+  "id": "407b7927e53afb99",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Luxair: une année 2026 difficile malgré un record de passagers - L'essentiel",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRS1kWVB3aW9ObkQ3Y2QwWnlJOU9ZdllQSkYzMFpqb3MyQzBJY3ZkOFR3bUQ5eGFMM3NiUzJ2LWU5MUhSVWZDX0I4S0w0cDRYaS1MeGdhaTd6TzNIQVFHdUFvUW5nMUxvdm1iVzRma2JzX1JNR3Y3WWYtaTRsd1h6SVJPMlJvX0RsV1pUNFZVa0lyT3l2Y2d6RERCYTNZNGxZZGVqQ056UDk?oc=5",
+  "summary": "Luxair: une année 2026 difficile malgré un record de passagers L'essentiel",
+  "published": "2026-12-16T14:10:32Z",
+  "collected": "2026-12-17T03:49:18Z"
+ },
+ {
   "id": "39960292badc7957",
   "source": "gn-nis2-lu",
   "source_name": "Google News – NIS2 au Luxembourg",
@@ -12,6 +60,18 @@
   "collected": "2026-12-16T13:41:02Z"
  },
  {
+  "id": "f2a434a108ea47d7",
+  "source": "gn-nis2-lu",
+  "source_name": "Google News – NIS2 au Luxembourg",
+  "category": "Réglementation",
+  "zone": "LU",
+  "title": "Cybersécurité : les entreprises auront 24 heures pour signaler un incident grave - Juriguide",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONlFOVmpSaWplSzlRaUNMaHhXaEFyREdLcFlJbUdVM1JQT3p1bTB5VVk1N3liR3ZQcTRseWVhSjFQeHV1OUE3ZmJXbi1SSmlHV19uSFFmUlJUdVliWHBmeVlXOVRVZEJ1WGowRHd3WnV0NWVnQjkzV2tTYkx3RTlMVGEzUEt5OHpGSFZ3NGJGVHhnd3Ew?oc=5",
+  "summary": "Cybersécurité : les entreprises auront 24 heures pour signaler un incident grave Juriguide",
+  "published": "2026-12-16T08:00:00Z",
+  "collected": "2026-12-17T03:49:18Z"
+ },
+ {
   "id": "a81118ad7540682c",
   "source": "gn-nis2-lu",
   "source_name": "Google News – NIS2 au Luxembourg",
@@ -22,6 +82,18 @@
   "summary": "Nis2: quand une cyberattaque se transforme en bataille juridique Paperjam",
   "published": "2026-12-16T05:04:24Z",
   "collected": "2026-12-16T13:41:02Z"
+ },
+ {
+  "id": "b37e35cde2cc7022",
+  "source": "gn-nis2-lu",
+  "source_name": "Google News – NIS2 au Luxembourg",
+  "category": "Réglementation",
+  "zone": "LU",
+  "title": "Nis2: quand une cyberattaque se transforme en bataille juridique - Paperjam News",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObmZlaEFhY041V19IaS1qYTVBX1Y4VDBGYUVZYUdRQWd1bXBTbF82czJvZmhtUEhhZE9iYjVvcHJac0RoMDBJLXp3d2k5SVdRM0lmTlE3V2xtOC1XTUZyd05GZ1NnSWNLX0FYaHNNRHJTVnBwdFNRcXVfWmhtRE51NnJ5RWJhZzJlRE10TmRBdldpNUlzNkE?oc=5",
+  "summary": "Nis2: quand une cyberattaque se transforme en bataille juridique Paperjam News",
+  "published": "2026-12-16T05:04:24Z",
+  "collected": "2026-12-17T03:49:18Z"
  },
  {
   "id": "6ab4da07dca55fc3",
@@ -864,6 +936,18 @@
   "collected": "2026-12-04T03:29:51Z"
  },
  {
+  "id": "328febe91cb9f349",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "GPS jamming hits northern Europe in two November waves; analyst says a 'dark ship' south of Åland may have caused the Stockholm interference - Avi-Go",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BcTdpcklfcHRnbktpb3hHVWdqMGU0UEpYa2xseEJBZzU2ZVZlWXo1T1hZTXFFQ3dzWHd3VFY2NENGdnY3NF9jUEZmUVh0azZFOTlYOUh3SG1rSVFfbV9QdG1oVmNkRnY3T3FlYXJ2d01rSms?oc=5",
+  "summary": "GPS jamming hits northern Europe in two November waves; analyst says a 'dark ship' south of Åland may have caused the Stockholm interference Avi-Go",
+  "published": "2026-12-03T08:00:00Z",
+  "collected": "2026-12-17T03:49:18Z"
+ },
+ {
   "id": "b0754ed5d44dad30",
   "source": "gn-supply",
   "source_name": "Google News – Fournisseurs critiques de l'aviation",
@@ -1246,6 +1330,18 @@
   "summary": "Flight Centre cyber incident puts vendor cover back in focus Insurance Business",
   "published": "2026-11-26T08:00:00Z",
   "collected": "2026-12-15T22:00:21Z"
+ },
+ {
+  "id": "b58aa22c41b6c351",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "GPS jamming hit 140 flights off UK coast, Russian ship suspected | Tap to know more | Inshorts - Inshorts",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPczE2X1FVNFZXc0x0RUg4S3RfV1laOTNfeXRmZGRmdkdWc2hzdThUOXViMVFsS3pRSER5X0lmTVc2ZzlIWEJ3aTU1OTZxZ3VFd012emh3STAtMmp3YXNEYmVtanhUd1FOUllRY1JpNnd3YnhNUGFhVnVoQjV0VkVlMjBUX2V1RzB3d0FRUzlTOUNOeEEtTVAtb0pleFlzemdzaDhRN2FNbGFseTjSAbABQVVfeXFMTW1oRzNyaFVIX2ZtWVplZFdPcWxXRm1MeEdJR1g5bUg0cXBvd2trMmRrdnRHbkpzWmN5RUhWNXJiOS1IY2U4MGdEYkkwRmY0UzdJcXBkT2tIV1pCcFlac2o1YlhBdVF5VUFyb290bFhHN0JpekhyVmtqZzBoY09ISTY4d2N2VGhVTm5TOW1yWWd3Y0VYcXlZTEJNWW9odEdDa0J0T0RBaFVSWjh2SnRqSDI?oc=5",
+  "summary": "GPS jamming hit 140 flights off UK coast, Russian ship suspected | Tap to know more | Inshorts Inshorts",
+  "published": "2026-11-26T08:00:00Z",
+  "collected": "2026-12-17T03:49:18Z"
  },
  {
   "id": "c297cb564296200b",
@@ -2928,6 +3024,18 @@
   "collected": "2026-11-21T03:13:53Z"
  },
  {
+  "id": "35c3e1f47d189cbd",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Suspected GPS Jamming Over The Netherlands Affects Dozens of Aircraft - Aero-News Network",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc2NSS1JFdUNRakN5S0hQT25rQzhUa1hQbnMxa0ZoYldhVU1zdHZ6RmRLMFp0b1A0aEdOWkJnalI2UGhtTlhCUTRZR0doLU9yU1pFMEZFSGJOV0hSMVRHQVhoMDViNURTbk9yZUh6d1BGQ2g4YXNsYjMyQkF0RHF1eEM4ZDA2dVNHNXBJZjQ5OG5rQVA3LXpr?oc=5",
+  "summary": "Suspected GPS Jamming Over The Netherlands Affects Dozens of Aircraft Aero-News Network",
+  "published": "2026-11-20T08:00:00Z",
+  "collected": "2026-12-17T03:49:18Z"
+ },
+ {
   "id": "9a1ef0c6d2f16986",
   "source": "gn-gnss",
   "source_name": "Google News – Brouillage et spoofing GNSS",
@@ -3982,6 +4090,18 @@
   "summary": "What’s next after airlines? Asia data breach raises wider cyber fears South China Morning Post",
   "published": "2026-11-06T08:00:00Z",
   "collected": "2026-11-24T03:47:48Z"
+ },
+ {
+  "id": "5559ec688395189d",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "The Department of Know: LLM jacking, Asia rocked by Amadeus, freezers still getting hacked - CISO Series",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSjdHZnJpMzlQbmVOaGNZZEtUYXlmR0VndTJ0cjB0clhOZWtwSi1zaEdGbG5IVXBTby1LSEpsQnpETVZDMWZValdocFJxbUMyZFBZSVdvSVJyZVBKbkFJTExtTlZtM1pQdVUtdHd5TlpUMWoyRy1pOXdja1NDOE55bE1ueTVLN25xNnM1ZVRubzZaUGg1N3pmQmVkdXZBQ3B6S0tXeUpBRHVCZFdSVzlPSA?oc=5",
+  "summary": "The Department of Know: LLM jacking, Asia rocked by Amadeus, freezers still getting hacked CISO Series",
+  "published": "2026-11-06T08:00:00Z",
+  "collected": "2026-12-17T03:49:18Z"
  },
  {
   "id": "faec82d428f4a0bd",
@@ -5362,6 +5482,18 @@
   "summary": "Cathay Pacific joins growing list of airlines hit by data breach Cargo Facts",
   "published": "2026-10-30T07:00:00Z",
   "collected": "2026-12-15T22:00:21Z"
+ },
+ {
+  "id": "6a2091f710d69c43",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Cathay Pacific says data from 53,000 bookings compromised in Amadeus cyberattack - SCMP",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQnA3TjJIbHZhck1XNGRUNzc4dGE3QVlkSm90YlJBWjFuLXJwS3FjVy1qRXFfZ2l4Z2xDVzE5cW5xQkNkLVQyeDJqdEpheUdzMlZvbXdNNGoxYzRzYUctTzRtd3hRNG1ub2FJc0Y3YmFvN1ZaMG51b3FOel9qRVFEdDlRTzdyZ1FLMnFKSlEzR1ZrckpPNU5WYW5oMHVZdGRnbFpsSzdQVnh5MU9YNlBiNHRPV29nZ01oZzdVSllqWXR2V3piX0tKanhQelN5UdIBzgFBVV95cUxQbUpqMjlkQldzLVh1bnpxaUltclkwMldNMUpzMFhHcHRWV1M1akxkV0gtRkhMN1hPaWtxMDY0a1YzcktoQ2xKWC16Q1MzMjdsUkozYzltTE52a0dKSmJ1aDVYNjRHT1E5VmFzUDhCNVRsUzJmdlJJanZsNnhxS3hmMHBaUnFwOTQwNUJKdEctVTlRRlM0RWNQQ3F6S0NVNjlIY3dSSkx6bXVzZmFPamtiMExSTXEwUTk5RGIwUHFMVTQ2YTBqWG9BRGJocjMtUQ?oc=5",
+  "summary": "Cathay Pacific says data from 53,000 bookings compromised in Amadeus cyberattack SCMP",
+  "published": "2026-10-30T07:00:00Z",
+  "collected": "2026-12-17T03:49:18Z"
  },
  {
   "id": "a4f2d515325ad341",
