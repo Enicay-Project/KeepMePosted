@@ -1,5 +1,29 @@
 [
  {
+  "id": "3995338f8bca7f57",
+  "source": "chd-8364",
+  "source_name": "Chambre des Députés – Projet de loi 8364 (transposition NIS2)",
+  "category": "Réglementation",
+  "zone": "LU",
+  "title": "Page modifiée : Chambre des Députés – Projet de loi 8364 (transposition NIS2)",
+  "link": "https://www.chd.lu/fr/dossier/8364#maj-2026-12-17",
+  "summary": "Ajouté : Dernière mise à jour · 13.04.2026 — Retiré : Document de dépôt | Dernière mise à jour · 11.05.2026 | Auteur | Luc Frieden | Date de dépôt | 13.03.2024 | Commission | Commission des Institutions |",
+  "published": "2026-12-17T08:45:44Z",
+  "collected": "2026-12-17T08:45:44Z"
+ },
+ {
+  "id": "07ef8864e3504201",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Faut-il craindre de longues files d’attente au Findel pendant les fêtes ? - Virgule.lu",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObEh2ZnVtdVAtUlhoMnJkcXV2Zl80eDRrZGhaVV9CU2FzeW9nVXJwNlBrU2taU3NaSTVjR29yaUlyUjVnMnJEUnRFSjVGU2NTNE5SZGxBSjIwN2pvX1ZDQlN0cUhXYXJpeHhKUlAySllqQzJzSmFKQnVYeXFPeDNCMl81OUxXbEZwaGpsQjFMMm45U0F0T0NvLWw5aXZNQTVDNVpZUUpwZlVFdmlOOVB0Um1KbDgxcVhUUmhV?oc=5",
+  "summary": "Faut-il craindre de longues files d’attente au Findel pendant les fêtes ? Virgule.lu",
+  "published": "2026-12-17T06:25:08Z",
+  "collected": "2026-12-17T08:45:44Z"
+ },
+ {
   "id": "411485994810649d",
   "source": "easa-news",
   "source_name": "EASA – Actualités",
@@ -274,6 +298,18 @@
   "summary": "Data breach hits European airlines including Ryanair and Wizz Air Bilyonaryo Business",
   "published": "2026-12-12T04:21:46Z",
   "collected": "2026-12-15T22:00:21Z"
+ },
+ {
+  "id": "fb944e8cd80137c0",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Data breaches hit European airlines, including Ryanair and Wizz Air - The Straits Times",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY3R2UWRwbnhBd25xamIwM2lKQlRtUEVTbGxaeXlGeUNvcXFraFRRR2JFckRROWp4d2FEUFJEZmVxMkpuYzUteGpOXzNSbWpwekhkNXZXZUU2cmVkeWh4SnhyUzJoeWZ0Q0Y2bVd1YnlXdWVWTDVSQU9CUkJsZnBjODM3REp3TnpvM3lNMFRDWXl5UzZhOFFFT3ZwYkE4a2xKR3BsRFlwV3ZLUEk?oc=5",
+  "summary": "Data breaches hit European airlines, including Ryanair and Wizz Air The Straits Times",
+  "published": "2026-12-12T03:05:00Z",
+  "collected": "2026-12-17T08:45:44Z"
  },
  {
   "id": "83f5a73beeed3152",
@@ -2002,6 +2038,18 @@
   "summary": "Russian warship ‘jammed signal’ of BA and easyJet flights Yahoo",
   "published": "2026-11-24T08:00:00Z",
   "collected": "2026-12-16T13:41:02Z"
+ },
+ {
+  "id": "e0034f10800b5968",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Middle East Airspace: Current Operational Picture – International Ops 2026 - Ops Group",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1OWpZR0kxYjU0QTZwblY3Uy1CbkRxcTYwamRMS2lkXzVxV3NYNUQzTWJaSm1sckxGWGRmQlFWVXUtbjUtelFBbW1Ya2M1N2FZN0ZGWTMxUHJmbk03eVM5VEx4Nzl0SVpjeEw2LW9xOHJyRHQtcDZqbUJWcEE?oc=5",
+  "summary": "Middle East Airspace: Current Operational Picture – International Ops 2026 Ops Group",
+  "published": "2026-11-24T08:00:00Z",
+  "collected": "2026-12-17T08:45:44Z"
  },
  {
   "id": "2b4bb2ce7b0d52b6",
@@ -4102,6 +4150,18 @@
   "summary": "The Department of Know: LLM jacking, Asia rocked by Amadeus, freezers still getting hacked CISO Series",
   "published": "2026-11-06T08:00:00Z",
   "collected": "2026-12-17T03:49:18Z"
+ },
+ {
+  "id": "5a0b373019f37024",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "What’s next after airlines? Asia data breach raises wider cyber fears - SCMP",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT1VLU2haU2hlNjVxTHhmSGtuRDYxd2J5aDBSb1U2d0hTV2NqbjZfMFZUR0h6cFFZSHJmM0c5dFhvczByT0dlV1BVWlF2LU9USFliQ01OZ2lzM1RCSTIxMHhvQ3g5Y3NzNXBTUUlDYlFnNjB1elBOdVZrMnR2STdiWFdsR0x4YTJPVmhRRTZWR3VvOGZRYWhTRmF1ZFZwQ0ExLU8yOHVGOEt4cDNQSWVQRGlHb1IxbXplUkYyWWpnOHLSAcABQVVfeXFMUGNCaWRXdXhQVkZ6OGxKVnlaSnJOQlhIVFZWcDRVX2UzNlI3NGpETVNaTm5pbVFCZ1hnR2Y4T3BIc1ZobVcwajRadUc3YVNaaWtxTzl3Z3BfVEdYV1drcmp6MmFSOEk4R19iXzMwOWZWS0hjSC1uS0hsSkdoV0k4LW9JSGxPNEEzaFQ3c1c2cHBCNUJIUnFKdXJub0RENFBxMEQxcEhmYmNqcDhlcU11aWNqd2R6ZGt5aUsxMUZtZE5a?oc=5",
+  "summary": "What’s next after airlines? Asia data breach raises wider cyber fears SCMP",
+  "published": "2026-11-06T08:00:00Z",
+  "collected": "2026-12-17T08:45:44Z"
  },
  {
   "id": "faec82d428f4a0bd",
@@ -6276,6 +6336,18 @@
   "collected": "2026-12-10T03:47:43Z"
  },
  {
+  "id": "d78b19e33cf2b4b5",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Darrel Myers: «La meilleure protection consiste à ne pas laisser les drones non autorisés s’approcher des aéroports» - Virgule.lu",
+  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQamk5UGpQaG1URVZTUkdrRjlaWlNvQUVsb1ZPdmhFanVYdk1RY1VFb0d1LVRUbldMX3RiZFVncC0zU1dYeHo4ZjVlYVY5cUM0Wk10d25YcEdWZ1ZIaEtPanExNUNacFRzNnhHR2dYRG1KckVXQ2NIVFNXcWlENlIxa1doWHl2YXp5Um1iaDN5LXhyUy1icllFSkE0TE5OSnIzWmRoaUl4QmlZTDU5emd0MkJPSmhfZUdjUkxjM01qTGJfQUJ1YXBVOHM2WmV1VDFpc3o5M2JueDNLN0IwQmhfQzRkWl9NX1Q3NTZVV0EwODVMeFE?oc=5",
+  "summary": "Darrel Myers: «La meilleure protection consiste à ne pas laisser les drones non autorisés s’approcher des aéroports» Virgule.lu",
+  "published": "2026-09-23T07:00:00Z",
+  "collected": "2026-12-17T08:45:44Z"
+ },
+ {
   "id": "ab52fe1f058b724c",
   "source": "gn-lu-acteurs",
   "source_name": "Google News – Acteurs aviation luxembourgeois",
@@ -7294,17 +7366,5 @@
   "summary": "CAAB steps up cyber security ahead of ICAO audit | News Bangladesh Sangbad Sangstha (BSS)",
   "published": "2026-08-20T07:00:00Z",
   "collected": "2026-11-24T03:47:48Z"
- },
- {
-  "id": "b07cfb4a2454b6f3",
-  "source": "gn-lu-acteurs",
-  "source_name": "Google News – Acteurs aviation luxembourgeois",
-  "category": "Acteurs",
-  "zone": "LU",
-  "title": "\"Inacceptable\": les bombardiers d’eau de Cargolux quittent leur base faute d’entraînement - RTL Lëtzebuerg",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSnNkZHhlRTV0eGxhUnNrc01la0VXWEowUl9IMFdweU0wU3Y3S3FIdUk1ZXpFaUdFbGlVdDNGVDRfZnJJalJNTUx3ckNZZUlMTHdlTFFjeDNNenZIM1FMM21TUnhrN0l4MnM2TTRKaXZzalJvLWNFUVBoY3MxWEFhb244eGthekpwV2pYdGRqem9kOXJ1UmNnRFRZdy1FRlZMSlJqT3MzRmE4Zlk2Q1Yxekg4Z2RMTF8yODgwQkVrMEtBTGRhRE5CLW5lQmw?oc=5",
-  "summary": "\"Inacceptable\": les bombardiers d’eau de Cargolux quittent leur base faute d’entraînement RTL Lëtzebuerg",
-  "published": "2026-08-19T07:00:00Z",
-  "collected": "2026-12-08T13:36:04Z"
  }
 ]
