@@ -8627,5 +8627,310 @@
   "action": "Rien",
   "pourquoi": "Statistique commerciale, hors sujet.",
   "analysed_at": "2026-12-16T03:49:27Z"
+ },
+ "411485994810649d": {
+  "resume": "L'EASA lance une consultation des parties prenantes sur les opérations en très haute altitude (Higher Airspace Operations), couvrant la sécurité, la durabilité et la cybersécurité.",
+  "tags": [
+   "Réglementation",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "DAC",
+  "score": 40,
+  "action": "Lire",
+  "pourquoi": "Consultation EASA incluant un volet cybersécurité ; à regarder pour voir si elle annonce des exigences futures, sans impact immédiat sur Part-IS.",
+  "analysed_at": "2026-12-17T03:52:05Z"
+ },
+ "1c3f1dcdc0efc694": {
+  "resume": "Le Sénat français adopte définitivement la loi Résilience, qui transpose NIS2 en France ; les décrets d'application restent attendus. Le texte prévoit notamment une notification des incidents graves sous 24 heures.",
+  "tags": [
+   "NIS2",
+   "Réglementation"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 45,
+  "action": "Lire",
+  "pourquoi": "Transposition aboutie chez un voisin, point de comparaison direct pour le projet de loi 8364 et l'articulation NIS2/Part-IS.",
+  "analysed_at": "2026-12-17T03:52:05Z"
+ },
+ "39960292badc7957": {
+  "resume": "Juriguide résume l'obligation de déclarer une attaque grave sous 24 heures prévue par la loi Résilience.",
+  "tags": [
+   "NIS2",
+   "Réglementation"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 35,
+  "action": "Rien",
+  "pourquoi": "Même texte que la loi Résilience.",
+  "doublon_de": "1c3f1dcdc0efc694",
+  "analysed_at": "2026-12-17T03:52:05Z"
+ },
+ "f2a434a108ea47d7": {
+  "resume": "Les entreprises françaises auront 24 heures pour signaler un incident grave.",
+  "tags": [
+   "NIS2",
+   "Réglementation"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 35,
+  "action": "Rien",
+  "pourquoi": "Même texte que la loi Résilience.",
+  "doublon_de": "1c3f1dcdc0efc694",
+  "analysed_at": "2026-12-17T03:52:05Z"
+ },
+ "ae9ee60708089336": {
+  "resume": "Guide pratique sur l'assujettissement à NIS2 en France, en 13 étapes.",
+  "tags": [
+   "NIS2",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 15,
+  "action": "Rien",
+  "pourquoi": "Contenu de vulgarisation française.",
+  "doublon_de": "1c3f1dcdc0efc694",
+  "analysed_at": "2026-12-17T03:52:05Z"
+ },
+ "a81118ad7540682c": {
+  "resume": "Paperjam montre comment, sous NIS2, une cyberattaque peut se transformer en contentieux juridique, entre responsabilité des dirigeants et obligations de notification.",
+  "tags": [
+   "NIS2",
+   "Gouvernance",
+   "Acteur LU"
+  ],
+  "exigences": [
+   "IS.I.OR.240"
+  ],
+  "perimetre": "Les deux",
+  "score": 45,
+  "action": "Lire",
+  "pourquoi": "Lecture luxembourgeoise des conséquences juridiques de NIS2, utile pour sensibiliser les dirigeants des entités supervisées.",
+  "analysed_at": "2026-12-17T03:52:05Z"
+ },
+ "b37e35cde2cc7022": {
+  "resume": "Même article de Paperjam sur NIS2 et les contentieux après une cyberattaque.",
+  "tags": [
+   "NIS2",
+   "Gouvernance"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Doublon.",
+  "doublon_de": "a81118ad7540682c",
+  "analysed_at": "2026-12-17T03:52:05Z"
+ },
+ "a5e757e864e405f9": {
+  "resume": "Luxair a transporté un nombre record de passagers en 2026 mais s'attend à une perte de plus de 20 millions d'euros.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 20,
+  "action": "Rien",
+  "pourquoi": "Situation financière d'une entité supervisée ; une pression budgétaire peut peser sur les investissements de sécurité, sans signal concret.",
+  "analysed_at": "2026-12-17T03:52:05Z"
+ },
+ "407b7927e53afb99": {
+  "resume": "Année 2026 difficile pour Luxair malgré un record de passagers.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 20,
+  "action": "Rien",
+  "pourquoi": "Même sujet.",
+  "doublon_de": "a5e757e864e405f9",
+  "analysed_at": "2026-12-17T03:52:05Z"
+ },
+ "6ab4da07dca55fc3": {
+  "resume": "Selon Reporter.lu, Luxaviation fait patienter ses créanciers.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 30,
+  "action": "Suivre",
+  "pourquoi": "Difficultés financières d'un exploitant luxembourgeois ; à garder en tête pour la supervision, sans lien cyber établi.",
+  "analysed_at": "2026-12-17T03:52:05Z"
+ },
+ "b9e771da11d693cb": {
+  "resume": "Le prestataire allemand de navigation aérienne accueille une mission de validation du « iPack » de l'OACI pour atténuer les interférences radio sur le GNSS.",
+  "tags": [
+   "GNSS",
+   "Réglementation"
+  ],
+  "exigences": [],
+  "perimetre": "Les deux",
+  "score": 40,
+  "action": "Lire",
+  "pourquoi": "Outil OACI de réponse au brouillage GNSS, susceptible d'intéresser l'ANA et la DAC.",
+  "analysed_at": "2026-12-17T03:52:05Z"
+ },
+ "328febe91cb9f349": {
+  "resume": "Le brouillage GPS a frappé l'Europe du Nord en deux vagues en novembre ; un analyste soupçonne un navire « fantôme » au sud d'Åland pour les perturbations à Stockholm.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Épisode suédois déjà suivi.",
+  "doublon_de": "4ef89d3b2d9549e7",
+  "analysed_at": "2026-12-17T03:52:05Z"
+ },
+ "8f78f90f2fd818ba": {
+  "resume": "Sélection de destinations à petit prix au départ du Luxembourg.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "analysed_at": "2026-12-17T03:52:05Z"
+ },
+ "1b624b79ac0e1a3d": {
+  "resume": "Luxaviation UK ajoute un Challenger 350 à sa flotte.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "analysed_at": "2026-12-17T03:52:05Z"
+ },
+ "b58aa22c41b6c351": {
+  "resume": "Brouillage de 140 vols au large du Royaume-Uni, navire russe soupçonné.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 35,
+  "action": "Rien",
+  "pourquoi": "Épisode déjà suivi.",
+  "doublon_de": "ded066a30cf62d47",
+  "analysed_at": "2026-12-17T03:52:05Z"
+ },
+ "6360a8249776b631": {
+  "resume": "Nice-Matin relaie le brouillage attribué à un navire de guerre russe en mer du Nord.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 35,
+  "action": "Rien",
+  "pourquoi": "Épisode déjà suivi.",
+  "doublon_de": "ded066a30cf62d47",
+  "analysed_at": "2026-12-17T03:52:05Z"
+ },
+ "119974af3f71cded": {
+  "resume": "Le navire russe aurait brouillé le signal de vols BA et easyJet.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 35,
+  "action": "Rien",
+  "pourquoi": "Épisode déjà suivi.",
+  "doublon_de": "ded066a30cf62d47",
+  "analysed_at": "2026-12-17T03:52:05Z"
+ },
+ "0b14f43f5f2f60e1": {
+  "resume": "Norton Rose Fulbright commente une amende record de 18 millions d'euros infligée à un prestataire informatique du secteur aérien pour réutilisation de données clients. Le prestataire et l'autorité ne sont pas nommés dans le titre.",
+  "tags": [
+   "Fournisseur",
+   "Gouvernance",
+   "Supply chain"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Contexte",
+  "score": 40,
+  "action": "Lire",
+  "pourquoi": "Sanction RGPD visant un fournisseur clé de l'aviation ; illustre le risque réglementaire porté par les tiers.",
+  "analysed_at": "2026-12-17T03:52:05Z"
+ },
+ "35c3e1f47d189cbd": {
+  "resume": "Brouillage GPS présumé au-dessus des Pays-Bas.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 35,
+  "action": "Rien",
+  "pourquoi": "Épisode de Schiphol déjà suivi.",
+  "doublon_de": "c4cd91df0e38d630",
+  "analysed_at": "2026-12-17T03:52:05Z"
+ },
+ "a3a8d11b03278ccb": {
+  "resume": "Des dizaines d'avions perdent le GPS près de Schiphol.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 35,
+  "action": "Rien",
+  "pourquoi": "Épisode de Schiphol déjà suivi.",
+  "doublon_de": "c4cd91df0e38d630",
+  "analysed_at": "2026-12-17T03:52:05Z"
+ },
+ "5559ec688395189d": {
+  "resume": "Revue d'actualité CISO Series mentionnant notamment la fuite Amadeus en Asie.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 25,
+  "action": "Rien",
+  "pourquoi": "Suite de la fuite Amadeus.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-12-17T03:52:05Z"
+ },
+ "6a2091f710d69c43": {
+  "resume": "Cathay Pacific indique que 53 000 réservations ont été compromises dans l'incident Amadeus.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Suite de la fuite Amadeus.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-12-17T03:52:05Z"
  }
 }

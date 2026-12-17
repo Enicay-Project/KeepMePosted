@@ -670,5 +670,35 @@
     "note": "Brouillage mer du Nord : zone proche du Luxembourg."
    }
   ]
+ },
+ "2026-12-17": {
+  "date": "2026-12-17",
+  "synthese": "La France a définitivement adopté sa loi Résilience, qui transpose NIS2 avec une notification des incidents graves sous 24 heures ; c'est un point de comparaison direct pour le projet de loi 8364, toujours sans nouvelle. Paperjam analyse les contentieux que NIS2 peut entraîner après une cyberattaque, bon support pour sensibiliser les dirigeants des entités. L'EASA consulte sur les opérations en très haute altitude, volet cybersécurité compris, et l'OACI valide un outil contre le brouillage GNSS. Côté entités luxembourgeoises, Luxair annonce une perte de plus de 20 millions d'euros et Luxaviation fait patienter ses créanciers.",
+  "une": [
+   {
+    "id": "1c3f1dcdc0efc694",
+    "note": "Loi Résilience adoptée : comparer avec le projet de loi 8364."
+   },
+   {
+    "id": "a81118ad7540682c",
+    "note": "NIS2 et contentieux : support de sensibilisation des dirigeants."
+   },
+   {
+    "id": "bd2589ec1f3a06dd",
+    "note": "Fuites via fournisseurs : message aux entités à proposer au CISO."
+   },
+   {
+    "id": "411485994810649d",
+    "note": "Consultation EASA HAO : regarder le volet cyber."
+   },
+   {
+    "id": "b9e771da11d693cb",
+    "note": "iPack OACI contre le brouillage GNSS : à signaler à l'ANA."
+   },
+   {
+    "id": "6ab4da07dca55fc3",
+    "note": "Luxaviation en difficulté financière : pour la supervision."
+   }
+  ]
  }
 }
