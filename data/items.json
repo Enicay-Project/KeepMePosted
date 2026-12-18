@@ -1,5 +1,161 @@
 [
  {
+  "id": "e9152c22341d0995",
+  "source": "easa-news",
+  "source_name": "EASA – Actualités",
+  "category": "Réglementation",
+  "zone": "EU",
+  "title": "New vacancy published: Production Organisation Expert",
+  "link": "https://www.easa.europa.eu/en/newsroom-and-events/news/new-vacancy-published-production-organisation-expert",
+  "summary": "",
+  "published": "2026-12-18T03:49:25Z",
+  "collected": "2026-12-18T03:49:25Z"
+ },
+ {
+  "id": "4e1f0d93580321c0",
+  "source": "easa-news",
+  "source_name": "EASA – Actualités",
+  "category": "Réglementation",
+  "zone": "EU",
+  "title": "New vacancy published: IT Officer - Artificial Intelligence",
+  "link": "https://www.easa.europa.eu/en/newsroom-and-events/news/new-vacancy-published-it-officer-artificial-intelligence",
+  "summary": "",
+  "published": "2026-12-18T03:49:25Z",
+  "collected": "2026-12-18T03:49:25Z"
+ },
+ {
+  "id": "a283f4a403719ed3",
+  "source": "easa-news",
+  "source_name": "EASA – Actualités",
+  "category": "Réglementation",
+  "zone": "EU",
+  "title": "New vacancy published: API & Integration Expert",
+  "link": "https://www.easa.europa.eu/en/newsroom-and-events/news/new-vacancy-published-api-integration-expert",
+  "summary": "",
+  "published": "2026-12-18T03:49:25Z",
+  "collected": "2026-12-18T03:49:25Z"
+ },
+ {
+  "id": "0bffddcf6af73ea1",
+  "source": "easa-news",
+  "source_name": "EASA – Actualités",
+  "category": "Réglementation",
+  "zone": "EU",
+  "title": "New vacancy published: Data Governance Officer",
+  "link": "https://www.easa.europa.eu/en/newsroom-and-events/news/new-vacancy-published-data-governance-officer",
+  "summary": "",
+  "published": "2026-12-18T03:49:25Z",
+  "collected": "2026-12-18T03:49:25Z"
+ },
+ {
+  "id": "84af5212a824d861",
+  "source": "certeu-advisories",
+  "source_name": "CERT-EU – Avis de sécurité",
+  "category": "Vulnérabilité",
+  "zone": "EU",
+  "title": "2026-029: Critical Vulnerability in Keycloak Thursday, December 17, 2026 11:31:50 AM CET On 15 December 2026, RedHat published an advisory addressing a critical authentication bypass affecting Keycloak deployments configured with external identity brokering. An attacker could exploit this vulnerabil",
+  "link": "https://cert.europa.eu/publications/security-advisories/2026-029/",
+  "summary": "",
+  "published": "2026-12-18T03:49:25Z",
+  "collected": "2026-12-18T03:49:25Z"
+ },
+ {
+  "id": "2d7781fd88e64a9f",
+  "source": "certeu-advisories",
+  "source_name": "CERT-EU – Avis de sécurité",
+  "category": "Vulnérabilité",
+  "zone": "EU",
+  "title": "2026-028: Critical Vulnerability in Cisco ASA and FTD Thursday, December 17, 2026 11:31:02 AM CET On 16 December 2026, Cisco published a security advisory addressing a critical vulnerability affecting Cisco Secure Firewall Adaptive Security Appliance (ASA) and Firewall Threat Defense (FTD) software.",
+  "link": "https://cert.europa.eu/publications/security-advisories/2026-028/",
+  "summary": "",
+  "published": "2026-12-18T03:49:25Z",
+  "collected": "2026-12-18T03:49:25Z"
+ },
+ {
+  "id": "7d3d45881b995a83",
+  "source": "chd-8364",
+  "source_name": "Chambre des Députés – Projet de loi 8364 (transposition NIS2)",
+  "category": "Réglementation",
+  "zone": "LU",
+  "title": "Page modifiée : Chambre des Députés – Projet de loi 8364 (transposition NIS2)",
+  "link": "https://www.chd.lu/fr/dossier/8364#maj-2026-12-18",
+  "summary": "Ajouté : Document de dépôt | Dernière mise à jour · 11.05.2026 | Auteur | Luc Frieden | Date de dépôt | 13.03.2024 | Commission | Commission des Institutions | Rapport | 8364/10 - Rapport de commission(s) : Commission des Institutions Rapporteur(s) : M. Laurent Zeimet | Avis | Amendements | 8364/01 - Avis du Conseil d'État (8.10.2024) | 8364/02 - Avis de la Chambre de Commerce (31.7.2024) | 8364/03 - Avis de la Chambre des Métiers (10.12.2024) | 8364/05 - — Retiré : Dernière mise à jour · 13.04.2026",
+  "published": "2026-12-18T03:49:25Z",
+  "collected": "2026-12-18T03:49:25Z"
+ },
+ {
+  "id": "dfaf4d7b8675c7ce",
+  "source": "cnpd",
+  "source_name": "CNPD – Actualités",
+  "category": "Réglementation",
+  "zone": "LU",
+  "title": "Cadeaux connectés sous le sapin : les bons réflexes pour protéger sa vie privée",
+  "link": "https://cnpd.public.lu/fr/actualites/national/2026/12/protection-donnees-noel-3.html",
+  "summary": "",
+  "published": "2026-12-18T03:49:25Z",
+  "collected": "2026-12-18T03:49:25Z"
+ },
+ {
+  "id": "e86d47bacd27cae9",
+  "source": "cnpd",
+  "source_name": "CNPD – Actualités",
+  "category": "Réglementation",
+  "zone": "LU",
+  "title": "La CNPD participe au DPO Forum Luxembourg 2026",
+  "link": "https://cnpd.public.lu/fr/actualites/national/2026/12/dpo-forum-2026.html",
+  "summary": "",
+  "published": "2026-12-18T03:49:25Z",
+  "collected": "2026-12-18T03:49:25Z"
+ },
+ {
+  "id": "f530e993e4eeb419",
+  "source": "cnpd",
+  "source_name": "CNPD – Actualités",
+  "category": "Réglementation",
+  "zone": "LU",
+  "title": "Valises bouclées, données verrouillées !",
+  "link": "https://cnpd.public.lu/fr/actualites/national/2026/12/protection-donnees-noel-2.html",
+  "summary": "",
+  "published": "2026-12-18T03:49:25Z",
+  "collected": "2026-12-18T03:49:25Z"
+ },
+ {
+  "id": "7389fd5efed3a7d5",
+  "source": "cnpd",
+  "source_name": "CNPD – Actualités",
+  "category": "Réglementation",
+  "zone": "LU",
+  "title": "Achats de Noël en ligne : ne faites pas cadeau de vos données",
+  "link": "https://cnpd.public.lu/fr/actualites/national/2026/12/protection-donnees-noel-1.html",
+  "summary": "",
+  "published": "2026-12-18T03:49:25Z",
+  "collected": "2026-12-18T03:49:25Z"
+ },
+ {
+  "id": "619e1f24c4b65ded",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Le Skypark: «l’Empire State Building» de l’aéroport de Luxembourg - Virgule.lu",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUnhWYWhfTmxIRGt3S1l6cWhwWmVBOTVVRFZ5SlhSTENJejBPZFd0S0ZvS0pMbWVpM3lybHZzaXFBb3V4QTk3Ny14TGJ1RUZ0ZV9GMXZCUnhOYnRJZDBqcGlGM2xnSkhOSnhVWHBmQkJyUmdOdXptOXBjUGw3UlBGSnd4b1FFQVBmUHVWNEdpd2pINVNscktSNjJPVWRKRnFmVzBfcHJhNUJIY2I0SVZZQldlbWdkUXZRM1lLbWFPaXM?oc=5",
+  "summary": "Le Skypark: «l’Empire State Building» de l’aéroport de Luxembourg Virgule.lu",
+  "published": "2026-12-18T01:55:00Z",
+  "collected": "2026-12-18T03:49:25Z"
+ },
+ {
+  "id": "0eb707ab24f8ead0",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Space technology as a buffer against jamming and spoofing? - Eindhoven University of Technology",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ3ByT0xuZEVacVdTUmh1ZzFyeF8tTzdFVnQwSXZaT0hjbEtIWnZKN3J5NmZUd1RMeGdhRFpuZk5jc1JodEFYdDA0ZzlhWVRlM3pTbTRUWFRneE9lVFRtYkszc1V3UWlyOW5qYVVHN3A1Z0FSUHhOdU4xc1pWQU5OY19IdTFaYzQ4NWd3OHF0dHQ4WnNHOXVtS0N1S25OOFdOYVRETkxZTmFYYjJvMFZENGxLYkI0QXBSMkE?oc=5",
+  "summary": "Space technology as a buffer against jamming and spoofing? Eindhoven University of Technology",
+  "published": "2026-12-17T19:06:15Z",
+  "collected": "2026-12-18T03:49:25Z"
+ },
+ {
   "id": "3995338f8bca7f57",
   "source": "chd-8364",
   "source_name": "Chambre des Députés – Projet de loi 8364 (transposition NIS2)",
@@ -22,6 +178,18 @@
   "summary": "Faut-il craindre de longues files d’attente au Findel pendant les fêtes ? Virgule.lu",
   "published": "2026-12-17T06:25:08Z",
   "collected": "2026-12-17T08:45:44Z"
+ },
+ {
+  "id": "8d618cf89346b033",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Malaysia Airlines says IT systems unaffected by Amadeus data breach - NST Online",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUUUxVW01Q0lYU0FQYmpnSTBGTm56RWkwRXlfeGk5TWFPSGhMQl9Fdm1FQzhNWlVXSFJnc1BuS1UtdEtic1VKbHI1SXVyTVVNdWdHN0F2azhWdDU3X1VNcE9JTnU1SVZDM2RjT3FrbTlTOUtKX3lOVmVLZEFsaGJldWJHN211Z2ZNbVYtdzVxN2pNeGxQekpYd2tqZnhVb3d2MTZTelNTMUU5cW00ZWFvNk9SOHBrSjhFcW5SRlhLdXhPOUQzVmM1aTdmSnFHT2daNmNPLdIBxAFBVV95cUxNNlNSQWZvaUUyOGc3MEZuTWc1VlRfQlVWMnZMc1d3SURTZ1pDZ2hWN040aTdrVkFVTFg4ajFCVjN2OTYxUFZwdHlHSERkN0J3QmJyTE0zbzA4bFVBVDVtWHVmZVZWUm1WbUdxOUxabUduVHhzalQzQ1NpM2NZQzFOQ19qV3FMajI2dXhQanFkM2NEbzZoalFFTFE0aGdVM2ZpMnFLRlVvX3dUY1R5M3NWbkRXei0wd1NobUdiNDk0NGh1aEdY?oc=5",
+  "summary": "Malaysia Airlines says IT systems unaffected by Amadeus data breach NST Online",
+  "published": "2026-12-17T06:12:20Z",
+  "collected": "2026-12-18T03:49:25Z"
  },
  {
   "id": "411485994810649d",
@@ -286,6 +454,18 @@
   "summary": "Multiple budget airlines hit with cyberattacks, exposing more than 500,000 passengers’ data Philenews",
   "published": "2026-12-12T08:34:10Z",
   "collected": "2026-12-12T17:13:35Z"
+ },
+ {
+  "id": "ac618098358623f1",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Data breach hits European airlines including Ryanair and Wizz Air - TVP World",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYkJ3ZFJiWlRHMXAyOGJwRUdySGwzc3lucjFPUGFCcjl1bEloRURaOW82NkxKQ0RHTC1lc1lUbHJPTWNKUE43alRzYUdiR0wzZGtJNmFwTHlLX2xiT2FBb2NYX2lDZFVoVGhHdW5vTm1EOEVpeGRfb0Yzc01fWDVyLWMwaXhZOTdSaWVRUHotNUlBblQwQTdoTkxpbw?oc=5",
+  "summary": "Data breach hits European airlines including Ryanair and Wizz Air TVP World",
+  "published": "2026-12-12T07:05:00Z",
+  "collected": "2026-12-18T03:49:25Z"
  },
  {
   "id": "1f24af1b20eaeede",
@@ -5842,6 +6022,18 @@
   "summary": "The EU’s Cyber Resilience Act: What the Aviation Industry Needs to Know Airport Industry-News",
   "published": "2026-10-21T07:00:00Z",
   "collected": "2026-11-24T12:50:28Z"
+ },
+ {
+  "id": "a35a27f6d98b3f08",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Etihad a réussi son atterrissage au Luxembourg - L'essentiel",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQUh0YndQMHdnelhTZ1pIbmxsR05UZU41N3JwNE5jdGdRVHhld2NJZGQyYW1TVnhwUldqRERQNHR2TTFhaDRwM2Rfb2ZVZVFScFpRbFBhM3k3aWZpbHJsbEIya3NFbndXT2Rqb2MtMGpHcWVaLVNneFB3b1lURm5rMUJpYW50cEo4a04yTFcyVTVCb0N6MHdFZFc0NnAyRXJoUlBGTno4Vnc?oc=5",
+  "summary": "Etihad a réussi son atterrissage au Luxembourg L'essentiel",
+  "published": "2026-10-21T07:00:00Z",
+  "collected": "2026-12-18T03:49:25Z"
  },
  {
   "id": "8f1c7d75442afd0b",

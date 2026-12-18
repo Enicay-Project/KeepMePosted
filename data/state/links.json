@@ -16,11 +16,15 @@
 "https://www.easa.europa.eu/en/newsroom-and-events/news/easa-publishes-updated-easy-access-rules-cs-mmel-issue-4",
 "https://www.easa.europa.eu/en/newsroom-and-events/news/new-easa-pro-homepage-discover-breadth-easas-work",
 "https://www.easa.europa.eu/en/newsroom-and-events/news/new-vacancies-published-air-operations-expert-air-operations-expert-rotorcraft-and-human-factors",
+"https://www.easa.europa.eu/en/newsroom-and-events/news/new-vacancy-published-api-integration-expert",
+"https://www.easa.europa.eu/en/newsroom-and-events/news/new-vacancy-published-data-governance-officer",
+"https://www.easa.europa.eu/en/newsroom-and-events/news/new-vacancy-published-it-officer-artificial-intelligence",
+"https://www.easa.europa.eu/en/newsroom-and-events/news/new-vacancy-published-production-organisation-expert",
 "https://www.easa.europa.eu/en/newsroom-and-events/news/stakeholder-survey-higher-airspace-operations-hao-safety-sustainability-and-cybersecurity",
 "https://www.easa.europa.eu/en/newsroom-and-events/news/sunny-swift-threat-and-error-management-part-1",
 "https://www.easa.europa.eu/en/newsroom-and-events/news/updated-guidance-organisations-using-easa-organisation-approval-tool"
 ],
-"raw_links": 1307,
+"raw_links": 1310,
 "matched": 10
 },
 "easa-press": {
@@ -104,7 +108,7 @@
 "https://www.easa.europa.eu/en/document-library/notices-of-proposed-amendment/npa-2026-02",
 "https://www.easa.europa.eu/en/document-library/notices-of-proposed-amendment/npa-2026-03"
 ],
-"raw_links": 1562,
+"raw_links": 1563,
 "matched": 50
 },
 "easa-decisions": {
@@ -215,10 +219,12 @@
 "https://cert.europa.eu/publications/security-advisories/2026-024/",
 "https://cert.europa.eu/publications/security-advisories/2026-025/",
 "https://cert.europa.eu/publications/security-advisories/2026-026/",
-"https://cert.europa.eu/publications/security-advisories/2026-027/"
+"https://cert.europa.eu/publications/security-advisories/2026-027/",
+"https://cert.europa.eu/publications/security-advisories/2026-028/",
+"https://cert.europa.eu/publications/security-advisories/2026-029/"
 ],
-"raw_links": 212,
-"matched": 27
+"raw_links": 224,
+"matched": 29
 },
 "circl": {
 "seen": [
@@ -448,6 +454,10 @@
 "https://cnpd.public.lu/fr/actualites/national/2026/12/data-summit-2026.html",
 "https://cnpd.public.lu/fr/actualites/national/2026/12/dpbasics-dec2026.html",
 "https://cnpd.public.lu/fr/actualites/national/2026/12/dpia-dec2026.html",
+"https://cnpd.public.lu/fr/actualites/national/2026/12/dpo-forum-2026.html",
+"https://cnpd.public.lu/fr/actualites/national/2026/12/protection-donnees-noel-1.html",
+"https://cnpd.public.lu/fr/actualites/national/2026/12/protection-donnees-noel-2.html",
+"https://cnpd.public.lu/fr/actualites/national/2026/12/protection-donnees-noel-3.html",
 "https://cnpd.public.lu/fr/actualites/national/2027/01/dpd2027.html"
 ],
 "raw_links": 106,
