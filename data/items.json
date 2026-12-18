@@ -1,5 +1,17 @@
 [
  {
+  "id": "17b0a86080f8840b",
+  "source": "gn-gouv-lu-aviation",
+  "source_name": "Google News – gouvernement.lu (DAC, aviation)",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "\"Nous ne pouvons pas dépendre entièrement de nos voisins\" - Le gouvernement luxembourgeois",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNE5DRVFIRjJIUzAtaC1qczlfQVRxbElFN1liclJZb2Y5RUw2WW1KZDhiQWV6cThyLThKOXR1cDFPOUxObjE3eVU2eWxPdTlkbjFDMHEtWTNTMDFmRk9adWw1QmhVWVRVNlo2UDYwUUJtM1JpU0QwZHZZbkhTeE91SGNOU3U4LXdINFRWWHNuUUJqY1A4Ti1Nd1BnUnlpS2c2bGY1NDRfWGc?oc=5",
+  "summary": "\"Nous ne pouvons pas dépendre entièrement de nos voisins\" Le gouvernement luxembourgeois",
+  "published": "2026-12-18T07:45:25Z",
+  "collected": "2026-12-18T08:39:43Z"
+ },
+ {
   "id": "e9152c22341d0995",
   "source": "easa-news",
   "source_name": "EASA – Actualités",
@@ -130,6 +142,18 @@
   "summary": "",
   "published": "2026-12-18T03:49:25Z",
   "collected": "2026-12-18T03:49:25Z"
+ },
+ {
+  "id": "15eafd7935c8bc1c",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "GNSS Jamming and Spoofing Rising in Aviation; Researchers Eye Pulsar Navigation as Future Backup - Avi-Go",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2cUpxd0hDQlh5TDI3LVpMenc0RmFteWdDSzNQRWJEUmJaOGNTb0ZtSlhUVndrbGdIY3Rxd0hBNDY0WE01QzJicmEyRmNEVFlNQ1JRZUVEQ040Um1Ma1dSdENhVUlib3BhajJiT2dadzVLQ2c?oc=5",
+  "summary": "GNSS Jamming and Spoofing Rising in Aviation; Researchers Eye Pulsar Navigation as Future Backup Avi-Go",
+  "published": "2026-12-18T03:05:43Z",
+  "collected": "2026-12-18T08:39:43Z"
  },
  {
   "id": "619e1f24c4b65ded",
@@ -7546,17 +7570,5 @@
   "summary": "Porto est la destination la plus desservie depuis le Findel, d’autres villes en forte progression Virgule.lu",
   "published": "2026-08-22T07:00:00Z",
   "collected": "2026-12-08T13:36:04Z"
- },
- {
-  "id": "57e81f8f2752bf7a",
-  "source": "gn-eurocontrol-icao",
-  "source_name": "Google News – EUROCONTROL et ICAO (cybersécurité, ATM)",
-  "category": "Acteurs",
-  "zone": "EU",
-  "title": "CAAB steps up cyber security ahead of ICAO audit | News - Bangladesh Sangbad Sangstha (BSS)",
-  "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5qaTBGZzNsV0RUVUJKLWs5SzZxRHdSMk41MjdxTUFZOWNPNkEzclBPeVZRU01iUTFNSkhrcWlNdFpiUTFnSUJkLXU2TQ?oc=5",
-  "summary": "CAAB steps up cyber security ahead of ICAO audit | News Bangladesh Sangbad Sangstha (BSS)",
-  "published": "2026-08-20T07:00:00Z",
-  "collected": "2026-11-24T03:47:48Z"
  }
 ]
