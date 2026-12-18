@@ -56,11 +56,11 @@
   domaine: CRA
   statut: certain
 
-- date: null
-  titre: Loi luxembourgeoise de transposition de NIS2 (projet de loi n° 8364)
-  texte: Suivre l'adoption, puis l'entrée en vigueur et le rôle de l'ILR et de la DAC. Statut à vérifier.
+- date: 2026-05-11
+  titre: Loi luxembourgeoise de transposition de NIS2 (dossier n° 8364) publiée au Mémorial A n° 225
+  texte: Premier vote le 28.04.2026, dispense du second vote le 05.05.2026, publication le 11.05.2026 (source chd.lu). Entrée en vigueur, règlements d'exécution et rôle de l'ILR et de la DAC à vérifier dans le texte publié.
   domaine: NIS2 LU
-  statut: a_verifier
+  statut: certain
 
 - date: null
   titre: Articulation entre Part-IS et NIS2 pour les entités aéronautiques luxembourgeoises

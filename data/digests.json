@@ -700,5 +700,31 @@
     "note": "Luxaviation en difficulté financière : pour la supervision."
    }
   ]
+ },
+ "2026-12-18": {
+  "date": "2026-12-18",
+  "synthese": "Correction importante : la page de la Chambre montre que la loi luxembourgeoise de transposition de NIS2 (dossier 8364) a été adoptée le 28 avril 2026 et publiée au Mémorial A n° 225 le 11 mai 2026 ; les synthèses précédentes la présentaient à tort comme un projet en attente, et le calendrier est corrigé. À faire : relire le texte publié pour le rôle de l'ILR et de la DAC et l'articulation avec Part-IS. Côté vulnérabilités, le CERT-EU signale une faille critique dans Cisco ASA et FTD, à ajouter au lot de correctifs à voir avec le CISO, et un contournement d'authentification dans Keycloak.",
+  "une": [
+   {
+    "id": "7d3d45881b995a83",
+    "note": "Loi NIS2 LU publiée le 11 mai 2026 : relire le texte (ILR, DAC, articulation Part-IS)."
+   },
+   {
+    "id": "2d7781fd88e64a9f",
+    "note": "Cisco ASA/FTD : informer le CISO."
+   },
+   {
+    "id": "84af5212a824d861",
+    "note": "Keycloak : vérifier l'usage."
+   },
+   {
+    "id": "bd2589ec1f3a06dd",
+    "note": "Fuites via fournisseurs : message aux entités à proposer."
+   },
+   {
+    "id": "1c3f1dcdc0efc694",
+    "note": "Loi Résilience française : comparaison avec la loi luxembourgeoise."
+   }
+  ]
  }
 }

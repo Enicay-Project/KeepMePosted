@@ -8932,5 +8932,300 @@
   "pourquoi": "Suite de la fuite Amadeus.",
   "doublon_de": "904dfc7e6eeb2285",
   "analysed_at": "2026-12-17T03:52:05Z"
+ },
+ "7d3d45881b995a83": {
+  "resume": "La page du dossier 8364 à la Chambre a seulement été réorganisée. Elle confirme en revanche que la loi de transposition de NIS2 a été adoptée : premier vote le 28 avril 2026, dispense du second vote par le Conseil d'État le 5 mai, publication au Mémorial A n° 225 le 11 mai 2026.",
+  "tags": [
+   "NIS2",
+   "Réglementation",
+   "Acteur LU"
+  ],
+  "exigences": [],
+  "perimetre": "Les deux",
+  "score": 70,
+  "action": "Lire",
+  "pourquoi": "Correction de la veille : la transposition luxembourgeoise n'est plus un projet mais une loi en vigueur ; vérifier dans le texte publié le rôle de l'ILR et de la DAC et l'articulation avec Part-IS.",
+  "analysed_at": "2026-12-18T03:53:31Z"
+ },
+ "3995338f8bca7f57": {
+  "resume": "Réorganisation de la page du dossier 8364, sans nouvel acte.",
+  "tags": [
+   "NIS2",
+   "Acteur LU"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Même changement d'affichage.",
+  "doublon_de": "7d3d45881b995a83",
+  "analysed_at": "2026-12-18T03:53:31Z"
+ },
+ "2d7781fd88e64a9f": {
+  "resume": "Le CERT-EU signale une vulnérabilité critique dans Cisco ASA et Firepower Threat Defense, publiée par Cisco le 16 décembre.",
+  "tags": [
+   "Vulnérabilité",
+   "Menace"
+  ],
+  "exigences": [
+   "IS.I.OR.205",
+   "IS.I.OR.220"
+  ],
+  "perimetre": "Les deux",
+  "score": 70,
+  "action": "Informer le CISO",
+  "pourquoi": "Pare-feu et VPN très répandus et souvent ciblés ; à vérifier à la DAC et à relayer aux entités si pertinent.",
+  "analysed_at": "2026-12-18T03:53:31Z"
+ },
+ "84af5212a824d861": {
+  "resume": "Le CERT-EU signale un contournement d'authentification critique dans Keycloak, publié par Red Hat le 15 décembre.",
+  "tags": [
+   "Vulnérabilité",
+   "Menace"
+  ],
+  "exigences": [
+   "IS.I.OR.205"
+  ],
+  "perimetre": "Les deux",
+  "score": 60,
+  "action": "Lire",
+  "pourquoi": "Keycloak sert souvent de fournisseur d'identité ; à vérifier si la DAC ou ses prestataires l'utilisent.",
+  "analysed_at": "2026-12-18T03:53:31Z"
+ },
+ "e9152c22341d0995": {
+  "resume": "Offre d'emploi de l'EASA : expert organismes de production.",
+  "tags": [
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "analysed_at": "2026-12-18T03:53:31Z"
+ },
+ "4e1f0d93580321c0": {
+  "resume": "Offre d'emploi de l'EASA : responsable informatique pour l'intelligence artificielle.",
+  "tags": [
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 5,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "analysed_at": "2026-12-18T03:53:31Z"
+ },
+ "a283f4a403719ed3": {
+  "resume": "Offre d'emploi de l'EASA : expert API et intégration.",
+  "tags": [
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "analysed_at": "2026-12-18T03:53:31Z"
+ },
+ "0bffddcf6af73ea1": {
+  "resume": "Offre d'emploi de l'EASA : responsable de la gouvernance des données.",
+  "tags": [
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "analysed_at": "2026-12-18T03:53:31Z"
+ },
+ "dfaf4d7b8675c7ce": {
+  "resume": "La CNPD donne des conseils pour protéger sa vie privée avec les cadeaux connectés.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "analysed_at": "2026-12-18T03:53:31Z"
+ },
+ "e86d47bacd27cae9": {
+  "resume": "La CNPD participe au DPO Forum Luxembourg 2026.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "analysed_at": "2026-12-18T03:53:31Z"
+ },
+ "f530e993e4eeb419": {
+  "resume": "La CNPD donne des conseils de protection des données pour les voyageurs.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Sensibilisation grand public, sans lien avec Part-IS.",
+  "analysed_at": "2026-12-18T03:53:31Z"
+ },
+ "7389fd5efed3a7d5": {
+  "resume": "La CNPD donne des conseils pour les achats de Noël en ligne.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "analysed_at": "2026-12-18T03:53:31Z"
+ },
+ "619e1f24c4b65ded": {
+  "resume": "Virgule.lu présente le Skypark, complexe de bureaux de l'aéroport de Luxembourg.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "doublon_de": "9fa46715cfc15382",
+  "analysed_at": "2026-12-18T03:53:31Z"
+ },
+ "0eb707ab24f8ead0": {
+  "resume": "L'Université technique d'Eindhoven étudie les technologies spatiales comme parade au brouillage et au leurrage GNSS.",
+  "tags": [
+   "GNSS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 20,
+  "action": "Rien",
+  "pourquoi": "Recherche, contexte.",
+  "analysed_at": "2026-12-18T03:53:31Z"
+ },
+ "07ef8864e3504201": {
+  "resume": "Faut-il craindre de longues files d'attente au Findel pendant les fêtes ?",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "analysed_at": "2026-12-18T03:53:31Z"
+ },
+ "8d618cf89346b033": {
+  "resume": "Malaysia Airlines affirme que ses systèmes informatiques n'ont pas été touchés par la fuite Amadeus.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Suite de la fuite Amadeus.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-12-18T03:53:31Z"
+ },
+ "ac618098358623f1": {
+  "resume": "Reprise de la dépêche sur les fuites touchant Ryanair et Wizz Air.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 45,
+  "action": "Rien",
+  "pourquoi": "Même vague de fuites.",
+  "doublon_de": "4de1312a6e4ea174",
+  "analysed_at": "2026-12-18T03:53:31Z"
+ },
+ "fb944e8cd80137c0": {
+  "resume": "Reprise de la dépêche sur les fuites touchant Ryanair et Wizz Air.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 45,
+  "action": "Rien",
+  "pourquoi": "Même vague de fuites.",
+  "doublon_de": "4de1312a6e4ea174",
+  "analysed_at": "2026-12-18T03:53:31Z"
+ },
+ "e0034f10800b5968": {
+  "resume": "OpsGroup fait le point sur la situation opérationnelle de l'espace aérien au Moyen-Orient, brouillage compris.",
+  "tags": [
+   "GNSS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 25,
+  "action": "Rien",
+  "pourquoi": "Contexte opérationnel pour les opérateurs desservant la région.",
+  "analysed_at": "2026-12-18T03:53:31Z"
+ },
+ "5a0b373019f37024": {
+  "resume": "Le SCMP s'interroge sur les suites de la fuite Amadeus en Asie, au-delà des compagnies aériennes.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 30,
+  "action": "Rien",
+  "pourquoi": "Suite de la fuite Amadeus.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-12-18T03:53:31Z"
+ },
+ "a35a27f6d98b3f08": {
+  "resume": "Etihad a réussi son lancement au Luxembourg.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "analysed_at": "2026-12-18T03:53:31Z"
+ },
+ "d78b19e33cf2b4b5": {
+  "resume": "Entretien avec Darrel Myers : la meilleure protection est d'empêcher les drones non autorisés d'approcher les aéroports.",
+  "tags": [
+   "Drones",
+   "Acteur LU"
+  ],
+  "exigences": [],
+  "perimetre": "Les deux",
+  "score": 35,
+  "action": "Rien",
+  "pourquoi": "Contexte du dispositif antidrone du Findel, déjà suivi.",
+  "doublon_de": "ab13319aa824f95b",
+  "analysed_at": "2026-12-18T03:53:31Z"
  }
 }
