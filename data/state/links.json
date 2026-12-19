@@ -12,8 +12,10 @@
 "https://www.easa.europa.eu/en/newsroom-and-events/news/easa-publishes-annual-safety-review-2026",
 "https://www.easa.europa.eu/en/newsroom-and-events/news/easa-publishes-easy-access-rules-cs-etso-amendment-17",
 "https://www.easa.europa.eu/en/newsroom-and-events/news/easa-publishes-new-revision-easy-access-rules-aircrew",
+"https://www.easa.europa.eu/en/newsroom-and-events/news/easa-publishes-report-analysing-book-and-claim-approaches-sustainable-aviation-fuel-eu",
 "https://www.easa.europa.eu/en/newsroom-and-events/news/easa-publishes-updated-easy-access-rules-cs-gen-mmel-issue-3",
 "https://www.easa.europa.eu/en/newsroom-and-events/news/easa-publishes-updated-easy-access-rules-cs-mmel-issue-4",
+"https://www.easa.europa.eu/en/newsroom-and-events/news/new-easa-ground-handling-web-pages-now-available",
 "https://www.easa.europa.eu/en/newsroom-and-events/news/new-easa-pro-homepage-discover-breadth-easas-work",
 "https://www.easa.europa.eu/en/newsroom-and-events/news/new-vacancies-published-air-operations-expert-air-operations-expert-rotorcraft-and-human-factors",
 "https://www.easa.europa.eu/en/newsroom-and-events/news/new-vacancy-published-api-integration-expert",
@@ -24,7 +26,7 @@
 "https://www.easa.europa.eu/en/newsroom-and-events/news/sunny-swift-threat-and-error-management-part-1",
 "https://www.easa.europa.eu/en/newsroom-and-events/news/updated-guidance-organisations-using-easa-organisation-approval-tool"
 ],
-"raw_links": 1310,
+"raw_links": 1323,
 "matched": 10
 },
 "easa-press": {
@@ -50,7 +52,7 @@
 "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/norways-civil-aviation-authority-and-european-union-aviation-safety-agency-easa-unite-zerac25-power",
 "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/thibauld-jongen-appointed-easa-certification-director"
 ],
-"raw_links": 1306,
+"raw_links": 1319,
 "matched": 12
 },
 "easa-npa": {
@@ -106,9 +108,10 @@
 "https://www.easa.europa.eu/en/document-library/notices-of-proposed-amendment/npa-2025-12",
 "https://www.easa.europa.eu/en/document-library/notices-of-proposed-amendment/npa-2026-01",
 "https://www.easa.europa.eu/en/document-library/notices-of-proposed-amendment/npa-2026-02",
-"https://www.easa.europa.eu/en/document-library/notices-of-proposed-amendment/npa-2026-03"
+"https://www.easa.europa.eu/en/document-library/notices-of-proposed-amendment/npa-2026-03",
+"https://www.easa.europa.eu/en/document-library/notices-of-proposed-amendment/npa-2026-04"
 ],
-"raw_links": 1563,
+"raw_links": 1577,
 "matched": 50
 },
 "easa-decisions": {
@@ -163,10 +166,14 @@
 "https://www.easa.europa.eu/en/document-library/agency-decisions/ed-decision-2026008r",
 "https://www.easa.europa.eu/en/document-library/agency-decisions/ed-decision-2026009r",
 "https://www.easa.europa.eu/en/document-library/agency-decisions/ed-decision-2026010r",
+"https://www.easa.europa.eu/en/document-library/agency-decisions/ed-decision-2026011r",
+"https://www.easa.europa.eu/en/document-library/agency-decisions/ed-decision-2026012r",
+"https://www.easa.europa.eu/en/document-library/agency-decisions/ed-decision-2026013r",
+"https://www.easa.europa.eu/en/document-library/agency-decisions/ed-decision-2026014r",
 "https://www.easa.europa.eu/en/document-library/agency-decisions/executive-activities",
 "https://www.easa.europa.eu/en/document-library/agency-decisions/finance-and-business-activities"
 ],
-"raw_links": 1483,
+"raw_links": 1496,
 "matched": 49
 },
 "enisa-news": {
@@ -184,11 +191,12 @@
 "https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography ",
 "https://www.enisa.europa.eu/news/joint-statement-on-critical-php-vulnerabilities ",
 "https://www.enisa.europa.eu/news/joint-statement-on-cyber-incidents-in-refrigeration-systems-across-the-eu ",
+"https://www.enisa.europa.eu/news/joint-statement-on-the-increased-level-of-cyber-threat-activities-across-the-union ",
 "https://www.enisa.europa.eu/news/sweden-sweeps-the-winning-title-of-the-european-cybersecurity-challenge ",
 "https://www.enisa.europa.eu/news/the-cra-single-reporting-platform-is-launched",
 "https://www.enisa.europa.eu/news/the-cra-single-reporting-platform-is-launched "
 ],
-"raw_links": 190,
+"raw_links": 192,
 "matched": 14
 },
 "certeu-advisories": {
