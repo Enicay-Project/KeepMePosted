@@ -726,5 +726,31 @@
     "note": "Loi Résilience française : comparaison avec la loi luxembourgeoise."
    }
   ]
+ },
+ "2026-12-19": {
+  "date": "2026-12-19",
+  "synthese": "À signaler au CISO : l'ENISA publie une déclaration commune sur la hausse du niveau de menace cyber dans l'Union, ce qui justifie un rappel de vigilance à la DAC et aux entités, en plus du lot de correctifs critiques des deux dernières semaines. L'EASA publie trois décisions ATM/ANS, dont l'alignement des exigences des prestataires sur SES 2+ pour les activités sous-traitées (2026/013/R), à transmettre côté ANA. Un classement EASA des régions les plus touchées par les interférences GNSS cite notamment Bucarest. L'avis CERT-EU n'a pas pu être collecté cette nuit (erreur du serveur), à revérifier demain.",
+  "une": [
+   {
+    "id": "bf716d4dccf3613a",
+    "note": "Menace cyber en hausse dans l'UE : informer le CISO, rappel de vigilance aux entités."
+   },
+   {
+    "id": "330997d259bfc049",
+    "note": "ED 2026/013/R : sous-traitance des prestataires ATM/ANS, à lire pour l'ANA."
+   },
+   {
+    "id": "2d7781fd88e64a9f",
+    "note": "Cisco ASA/FTD : correctifs à confirmer."
+   },
+   {
+    "id": "d65d3a739a746b0d",
+    "note": "Classement EASA des FIR brouillées : utile aux opérateurs LU."
+   },
+   {
+    "id": "7d3d45881b995a83",
+    "note": "Loi NIS2 LU : relire le texte publié."
+   }
+  ]
  }
 }

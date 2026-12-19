@@ -9227,5 +9227,298 @@
   "pourquoi": "Contexte du dispositif antidrone du Findel, déjà suivi.",
   "doublon_de": "ab13319aa824f95b",
   "analysed_at": "2026-12-18T03:53:31Z"
+ },
+ "bf716d4dccf3613a": {
+  "resume": "L'ENISA publie, avec d'autres instances européennes, une déclaration commune sur la hausse du niveau d'activité des menaces cyber dans l'Union. Le contenu exact (acteurs, secteurs visés, recommandations) est à lire dans la déclaration.",
+  "tags": [
+   "Menace",
+   "NIS2",
+   "Gouvernance"
+  ],
+  "exigences": [
+   "IS.I.OR.205"
+  ],
+  "perimetre": "Les deux",
+  "score": 75,
+  "action": "Informer le CISO",
+  "pourquoi": "Un relèvement du niveau de menace à l'échelle de l'UE justifie de rappeler la vigilance à la DAC et aux entités supervisées, en plus du lot de correctifs critiques en cours.",
+  "analysed_at": "2026-12-19T03:52:08Z"
+ },
+ "330997d259bfc049": {
+  "resume": "Décision EASA 2026/013/R alignant les exigences communes applicables aux prestataires ATM/ANS sur le paquet SES 2+, notamment pour les activités sous-traitées.",
+  "tags": [
+   "Réglementation",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Les deux",
+  "score": 55,
+  "action": "Lire",
+  "pourquoi": "Concerne directement l'ANA ; le volet activités sous-traitées touche à la maîtrise des prestataires, à rapprocher d'IS.I.OR.235.",
+  "analysed_at": "2026-12-19T03:52:08Z"
+ },
+ "afda40b5ceb89357": {
+  "resume": "Décision EASA 2026/014/R : mise à jour régulière des spécifications détaillées des équipements sol ATM/ANS.",
+  "tags": [
+   "Réglementation",
+   "Fournisseur"
+  ],
+  "exigences": [],
+  "perimetre": "Les deux",
+  "score": 40,
+  "action": "Lire",
+  "pourquoi": "Concerne les équipements de l'ANA ; à vérifier si des exigences de sécurité de l'information y figurent.",
+  "analysed_at": "2026-12-19T03:52:08Z"
+ },
+ "c4df470847e387ec": {
+  "resume": "Décision EASA 2026/012/R : mise à jour des AMC et GM du cadre d'évaluation de conformité des équipements ATM/ANS.",
+  "tags": [
+   "Réglementation",
+   "Fournisseur"
+  ],
+  "exigences": [],
+  "perimetre": "Les deux",
+  "score": 40,
+  "action": "Lire",
+  "pourquoi": "Même cadre que l'approbation du premier fabricant annoncée le 15 décembre.",
+  "analysed_at": "2026-12-19T03:52:08Z"
+ },
+ "4f33b0c9b2918493": {
+  "resume": "Volet de la même décision 2026/012/R visant les organismes de conception ou de production de systèmes ATM/ANS.",
+  "tags": [
+   "Réglementation",
+   "Fournisseur"
+  ],
+  "exigences": [],
+  "perimetre": "Les deux",
+  "score": 35,
+  "action": "Rien",
+  "pourquoi": "Même décision.",
+  "doublon_de": "c4df470847e387ec",
+  "analysed_at": "2026-12-19T03:52:08Z"
+ },
+ "084ac8b98f0ac4b1": {
+  "resume": "NPA 2026-04 de l'EASA : mise à jour régulière des spécifications de certification des giravions (CS-27 et CS-29).",
+  "tags": [
+   "Réglementation",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 15,
+  "action": "Rien",
+  "pourquoi": "Navigabilité, hors Part-IS.",
+  "analysed_at": "2026-12-19T03:52:08Z"
+ },
+ "4f2ede689370e953": {
+  "resume": "L'EASA publie un rapport sur les approches « book and claim » pour le carburant d'aviation durable.",
+  "tags": [
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "analysed_at": "2026-12-19T03:52:08Z"
+ },
+ "0039544cc9f0a59c": {
+  "resume": "L'EASA met en ligne de nouvelles pages sur l'assistance en escale.",
+  "tags": [
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Information de navigation sur le site EASA.",
+  "analysed_at": "2026-12-19T03:52:08Z"
+ },
+ "aa2b9c8b12c71759": {
+  "resume": "Changement d'affichage (casse des mois) sur la page du dossier 8364.",
+  "tags": [
+   "NIS2"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Aucun nouvel acte.",
+  "doublon_de": "7d3d45881b995a83",
+  "analysed_at": "2026-12-19T03:52:08Z"
+ },
+ "498656fde65e1384": {
+  "resume": "Delhaize ouvre un magasin au Findel.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "doublon_de": "d093614a9d2983e9",
+  "analysed_at": "2026-12-19T03:52:08Z"
+ },
+ "004293061aef4873": {
+  "resume": "Un espace de détente pour enfants ouvre à l'aéroport.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "analysed_at": "2026-12-19T03:52:08Z"
+ },
+ "9a70fa935d8ebe55": {
+  "resume": "Résultat de tennis de table ; faux positif sur le mot « Findel ».",
+  "tags": [
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "analysed_at": "2026-12-19T03:52:08Z"
+ },
+ "a920f6e314375735": {
+  "resume": "Le Skypark célèbre 80 ans d'évolution aérienne au Findel.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "analysed_at": "2026-12-19T03:52:08Z"
+ },
+ "3753de166350e7ba": {
+  "resume": "Luxair attend 20 millions d'euros de pertes en 2026 malgré un record de passagers.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 20,
+  "action": "Rien",
+  "pourquoi": "Même sujet.",
+  "doublon_de": "a5e757e864e405f9",
+  "analysed_at": "2026-12-19T03:52:08Z"
+ },
+ "17b0a86080f8840b": {
+  "resume": "Article du gouvernement luxembourgeois titré « Nous ne pouvons pas dépendre entièrement de nos voisins ». Le sujet exact n'est pas précisé dans le titre (défense, espace aérien ou résilience nationale possible).",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 25,
+  "action": "Lire",
+  "pourquoi": "À parcourir pour voir s'il touche à la souveraineté de l'espace aérien ou à la résilience, sans lien établi.",
+  "analysed_at": "2026-12-19T03:52:08Z"
+ },
+ "15eafd7935c8bc1c": {
+  "resume": "Le brouillage et le leurrage GNSS progressent dans l'aviation ; des chercheurs étudient la navigation par pulsars comme solution de secours.",
+  "tags": [
+   "GNSS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 25,
+  "action": "Rien",
+  "pourquoi": "Contexte.",
+  "analysed_at": "2026-12-19T03:52:08Z"
+ },
+ "87b2e1f5eb425600": {
+  "resume": "Page d'accueil de Flightradar24 remontée par la recherche ; pas un article.",
+  "tags": [
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Faux positif.",
+  "analysed_at": "2026-12-19T03:52:08Z"
+ },
+ "87c56a1cef7d8948": {
+  "resume": "IT Pro fait le point sur la panne d'Amadeus au Japon.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 45,
+  "action": "Rien",
+  "pourquoi": "Même panne.",
+  "doublon_de": "bdf163acf27b1ad2",
+  "analysed_at": "2026-12-19T03:52:08Z"
+ },
+ "d65d3a739a746b0d": {
+  "resume": "Un classement de l'EASA place les FIR d'Ankara, Yangon, Émirats, Lahore et Bucarest parmi les plus touchées par les interférences GNSS.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Lire",
+  "pourquoi": "Données EASA utiles aux opérateurs luxembourgeois desservant ces régions, notamment Bucarest dans l'UE.",
+  "analysed_at": "2026-12-19T03:52:08Z"
+ },
+ "ab5df45325336848": {
+  "resume": "Perturbation GPS au-dessus des Pays-Bas.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 30,
+  "action": "Rien",
+  "pourquoi": "Épisode de Schiphol déjà suivi.",
+  "doublon_de": "c4cd91df0e38d630",
+  "analysed_at": "2026-12-19T03:52:08Z"
+ },
+ "9e6dda70e186291d": {
+  "resume": "Brouillage GPS à grande échelle le long des frontières de l'OTAN, de la Baltique à la mer Noire.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 35,
+  "action": "Rien",
+  "pourquoi": "Sujet déjà suivi.",
+  "doublon_de": "aeadc89a7aa8d7eb",
+  "analysed_at": "2026-12-19T03:52:08Z"
+ },
+ "09dc4bf3e9457d0b": {
+  "resume": "Skyband propose d'abord à l'aviation d'affaires un système d'atténuation des interférences GPS.",
+  "tags": [
+   "GNSS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 20,
+  "action": "Rien",
+  "pourquoi": "Produit, contexte.",
+  "analysed_at": "2026-12-19T03:52:08Z"
  }
 }
