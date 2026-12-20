@@ -752,5 +752,31 @@
     "note": "Loi NIS2 LU : relire le texte publié."
    }
   ]
+ },
+ "2026-12-20": {
+  "date": "2026-12-20",
+  "synthese": "Journée calme : aucune nouvelle réglementaire, et seulement des articles de suivi sur les fuites Ryanair/Wizz Air (575 000 voyageurs au total) et Amadeus. Les priorités restent la déclaration de l'ENISA sur la hausse de la menace dans l'UE et le lot de correctifs critiques (Exchange, IIS, Citrix, F5, Cisco ASA). Le site du CERT-EU répond de nouveau ; la collecte ignore désormais les fausses modifications de la page du dossier 8364.",
+  "une": [
+   {
+    "id": "bf716d4dccf3613a",
+    "note": "Menace cyber en hausse dans l'UE : rappel de vigilance à proposer au CISO."
+   },
+   {
+    "id": "2d7781fd88e64a9f",
+    "note": "Cisco ASA/FTD : correctifs à confirmer."
+   },
+   {
+    "id": "4de1312a6e4ea174",
+    "note": "Ryanair/Wizz Air : 575 000 voyageurs, prestataire à identifier."
+   },
+   {
+    "id": "330997d259bfc049",
+    "note": "ED 2026/013/R : à lire pour l'ANA."
+   },
+   {
+    "id": "7d3d45881b995a83",
+    "note": "Loi NIS2 LU : relire le texte publié."
+   }
+  ]
  }
 }

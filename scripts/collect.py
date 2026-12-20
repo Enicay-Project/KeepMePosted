@@ -226,7 +226,15 @@ def collect_page(src: dict, state_dir: Path) -> list[dict]:
     snap = state_dir / f"{src['id']}.txt"
     previous = snap.read_text("utf-8") if snap.exists() else None
     snap.write_text(text, "utf-8")
-    if previous is None or previous == text:
+    # Certains sites alternent entre plusieurs versions d'une même page :
+    # une version déjà vue récemment n'est pas une modification.
+    hist_file = state_dir / f"{src['id']}.hashes.json"
+    history = json.loads(hist_file.read_text("utf-8")) if hist_file.exists() else []
+    digest = hashlib.sha1(text.encode("utf-8")).hexdigest()
+    seen_recently = digest in history
+    history = ([h for h in history if h != digest] + [digest])[-10:]
+    hist_file.write_text(json.dumps(history), "utf-8")
+    if previous is None or previous == text or seen_recently:
         return []
     added = [l[2:] for l in difflib.ndiff(previous.splitlines(), lines) if l.startswith("+ ")]
     removed = [l[2:] for l in difflib.ndiff(previous.splitlines(), lines) if l.startswith("- ")]

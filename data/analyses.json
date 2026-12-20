@@ -9520,5 +9520,125 @@
   "action": "Rien",
   "pourquoi": "Produit, contexte.",
   "analysed_at": "2026-12-19T03:52:08Z"
+ },
+ "78ce8b8cdd2d69ed": {
+  "resume": "Nouvelle alternance d'affichage de la page du dossier 8364, sans nouvel acte. La collecte ignore désormais les versions de page déjà vues récemment.",
+  "tags": [
+   "NIS2"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Faux changement.",
+  "doublon_de": "7d3d45881b995a83",
+  "analysed_at": "2026-12-20T03:52:19Z"
+ },
+ "2d737fff61417c1c": {
+  "resume": "Les fuites de données chez Ryanair et Wizz Air toucheraient au total 575 000 voyageurs ; l'article fait le point sur ce qui s'est passé.",
+  "tags": [
+   "Incident",
+   "Fournisseur",
+   "Supply chain"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 55,
+  "action": "Rien",
+  "pourquoi": "Même vague de fuites, chiffre actualisé.",
+  "doublon_de": "4de1312a6e4ea174",
+  "analysed_at": "2026-12-20T03:52:19Z"
+ },
+ "5ad422956aace197": {
+  "resume": "Reprise de la dépêche sur les fuites touchant Ryanair et Wizz Air.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 45,
+  "action": "Rien",
+  "pourquoi": "Même vague de fuites.",
+  "doublon_de": "4de1312a6e4ea174",
+  "analysed_at": "2026-12-20T03:52:19Z"
+ },
+ "f2a2a611e849a758": {
+  "resume": "Malaysia Airlines rejoint la liste des compagnies touchées par l'incident Amadeus.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Suite de la fuite Amadeus.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-12-20T03:52:19Z"
+ },
+ "cbee1e84b62e9a05": {
+  "resume": "LoyaltyLobby décrit le piratage massif d'Amadeus touchant des centaines de milliers de passagers de plusieurs compagnies.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Suite de la fuite Amadeus.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-12-20T03:52:19Z"
+ },
+ "540d79d0fd80b7d7": {
+  "resume": "Japan Airlines confirme l'exposition de données passagers dans la fuite Amadeus.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Suite de la fuite Amadeus.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-12-20T03:52:19Z"
+ },
+ "6b914eb8b1adc22c": {
+  "resume": "Le rapport 2026 de Thales sur les menaces pesant sur les données souligne les risques liés à l'IA et au cloud chez les industriels, avec des lacunes de visibilité et de chiffrement.",
+  "tags": [
+   "Contexte",
+   "Fournisseur"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 20,
+  "action": "Rien",
+  "pourquoi": "Étude générale, contexte.",
+  "analysed_at": "2026-12-20T03:52:19Z"
+ },
+ "d5c233fbef56644d": {
+  "resume": "Collins Aerospace a évacué son site de Rockford (États-Unis) en septembre à cause d'un incident qualifié de mineur.",
+  "tags": [
+   "Fournisseur",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Incident physique local, sans volet cyber apparent.",
+  "analysed_at": "2026-12-20T03:52:19Z"
  }
 }
