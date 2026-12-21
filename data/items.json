@@ -1,5 +1,29 @@
 [
  {
+  "id": "2908b9380f58f739",
+  "source": "cnpd",
+  "source_name": "CNPD – Actualités",
+  "category": "Réglementation",
+  "zone": "LU",
+  "title": "Photos de Noël et IA : la magie d'un instant, des données pour longtemps ?",
+  "link": "https://cnpd.public.lu/fr/actualites/national/2026/12/protection-donnees-noel-4.html",
+  "summary": "",
+  "published": "2026-12-21T09:28:31Z",
+  "collected": "2026-12-21T09:28:31Z"
+ },
+ {
+  "id": "4954ae337bdfb76d",
+  "source": "gn-gouv-lu-aviation",
+  "source_name": "Google News – gouvernement.lu (DAC, aviation)",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Yuriko Backes: \"Nous ne pouvons pas dépendre entièrement de nos voisins\" - Le gouvernement luxembourgeois",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUm9TdzZBVEpIb3dTclJxdE53Skl5YXZyVTkxMzh6RU1aeHc5OW5FdDdKU2N5LW9uLTlybk9VaFRsemZnWlFVZUM5RnBoSm1rTDRzQ0R4ZkxBeC11OWRHUF9VRVNqcXVCSTZuMS1QMDNETHNGWS0ySGItWDV3UEpVSElRMGI4QlpReGlYYTROUWRsN3lXaHZMbU8wbDFZeHREU2pqTmhwN1pROFE?oc=5",
+  "summary": "Yuriko Backes: \"Nous ne pouvons pas dépendre entièrement de nos voisins\" Le gouvernement luxembourgeois",
+  "published": "2026-12-21T08:08:12Z",
+  "collected": "2026-12-21T09:28:31Z"
+ },
+ {
   "id": "8d1c57d4e1817a17",
   "source": "gn-supply",
   "source_name": "Google News – Fournisseurs critiques de l'aviation",
@@ -658,6 +682,18 @@
   "summary": "LOT Polish Airlines, confirmed over the weekend that hackers stole customer data after compromising a third-party supplier — the latest in a string of cyber incidents affecting the European aviation industry.",
   "published": "2026-12-14T13:15:00Z",
   "collected": "2026-12-14T17:54:32Z"
+ },
+ {
+  "id": "c48113811b947381",
+  "source": "gn-nis2-lu",
+  "source_name": "Google News – NIS2 au Luxembourg",
+  "category": "Réglementation",
+  "zone": "LU",
+  "title": "Newsflash – Cyberincidents au Luxembourg : cinq enseignements juridiques issus des nouvelles recommandations opérationnelles - Legal 500",
+  "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOaGJGWVdWeFZYcVhyaWZvajNIM0k3R2EtWmZyRkM4TGtSaVZwTzdzRERNNU9kYWN5WTctMjVCSW1IWDE5eWl3MmZFX0NOTlN5eU1RQ0gybEdFZFFqeFNsSUZPR1dsYUt5SXhiMW1zRXZwYmtBRTRnN0VhZ3EtaEE2WXlBR2k5WmpBc2dzZV9sTllNN1dNNWFrQW1FNXhLekxKWmNmTFYtaUVjUlcyXzkzX2o0ZXNSNkZfc3Utem9DSWh0VU9BTjBCTERyenh5MmRQTFlTNEtRNTRDTzB1ZWYzQUo5WnFxYXhRNGkyTHNzZTR1TWdXTU9rSVlvaTJNcU1oU2lXTUswRndPMkZoajRjNUJ6WQ?oc=5",
+  "summary": "Newsflash – Cyberincidents au Luxembourg : cinq enseignements juridiques issus des nouvelles recommandations opérationnelles Legal 500",
+  "published": "2026-12-13T19:23:19Z",
+  "collected": "2026-12-21T09:28:31Z"
  },
  {
   "id": "829b7a62a9289ccd",
@@ -4690,6 +4726,18 @@
   "summary": "Amadeus reports Q3 revenue gains across air IT, hospitality and distribution PhocusWire",
   "published": "2026-11-06T08:00:00Z",
   "collected": "2026-12-20T08:39:12Z"
+ },
+ {
+  "id": "be6287a50eb16bb8",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Massive Data Breach Hits Six Major Asian Airlines - Yahoo",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVllOUks4bV8zS1RobnhMM0JacTU5VjVQZG1zTFZpR3MxZ2pPV2ZPUnYwX3lodnlhdGppTmM3VFJmRHFrX0gyTUFZR25fYnRDQnctcnZkWDBVbVRiMW5GNS1fT3ZvRE5mQ2ctUkpFX042aWc5bGpIY0lXVHFrWGFPY29jRUhKUmYyTGNGU0JB?oc=5",
+  "summary": "Massive Data Breach Hits Six Major Asian Airlines Yahoo",
+  "published": "2026-11-06T08:00:00Z",
+  "collected": "2026-12-21T09:28:31Z"
  },
  {
   "id": "faec82d428f4a0bd",
