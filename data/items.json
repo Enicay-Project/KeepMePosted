@@ -1,5 +1,29 @@
 [
  {
+  "id": "8d1c57d4e1817a17",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Amadeus hacked: hundreds of thousands of bookings exposed over more than three years - FrenchBreaches",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcHFJNHJhMVExc0JSXzRWUGRoY0hweHBxNFJhVXVWUmlTLVhCaEdYMlp4a3RGTzNFZDRCWGpNX19OcWxQX1BVeE1aU0dBUE5CUkFVSS13SlowX0FCYnJhZEZNRGpTdVI2aDFJM2JlRThUVWMzNDdRTFJkanVOeTdQNUVsaw?oc=5",
+  "summary": "Amadeus hacked: hundreds of thousands of bookings exposed over more than three years FrenchBreaches",
+  "published": "2026-12-20T15:06:00Z",
+  "collected": "2026-12-21T03:49:29Z"
+ },
+ {
+  "id": "e58eca77cc4bdcdd",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "De 1.500 passagers à plus de cinq millions: L'indispensable aéroport du Findel a fêté son 80e anniversaire - RTL Lëtzebuerg",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeUE1YnY2RlFjY1E0YV9OaU5PY0Q1UE56dkgtMGtHLVByaGNKYXRVSXBWblhlSkpTYzBYRkE2VVpoTU1CLXFOZmxYUkQ4V1NsR01JZHlzS1FtSUJQYl8xUDkzOUVfV0dtMUg4SjlpeFI2VzF0OTV3aUNXLVNtVXY3TTVXQmlRVUoxbU9mZnRSRFR4YTF1Q3haVTY0WHZmVVdfTjJKSkxDTTAyazNSWnc?oc=5",
+  "summary": "De 1.500 passagers à plus de cinq millions: L'indispensable aéroport du Findel a fêté son 80e anniversaire RTL Lëtzebuerg",
+  "published": "2026-12-20T10:57:00Z",
+  "collected": "2026-12-21T03:49:29Z"
+ },
+ {
   "id": "b38d7fba9fa86f38",
   "source": "gn-lu-acteurs",
   "source_name": "Google News – Acteurs aviation luxembourgeois",
@@ -190,6 +214,18 @@
   "summary": "Luxair : 20 millions d’euros de pertes attendues en 2026 malgré un record de passagers Actu Aero",
   "published": "2026-12-18T11:13:52Z",
   "collected": "2026-12-19T03:49:24Z"
+ },
+ {
+  "id": "7c4009e50fe6588d",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "80e anniversaire de l'aéroport du Findel (18.12.2026) - RTL Lëtzebuerg",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN05DdkNPdlE4aUFoTkMwQmp5MkwwSXVFcUx5QTJwZ0VfUzBHMFJFQ1F2MDFVR09hTnZyTEp1b0MwN3NvenVNUmxmdG0xTXZYOFVHLUx5NDFnNDMxWVhGY1V1SlZvRl9jb1R4TGdHdVZ4X0daT1MtekhuQ1VxSkhwdGNCeE5oTGRSTUo0aE9WVk11Y0JKWG1VbF9RWmRHUQ?oc=5",
+  "summary": "80e anniversaire de l'aéroport du Findel (18.12.2026) RTL Lëtzebuerg",
+  "published": "2026-12-18T08:00:00Z",
+  "collected": "2026-12-21T03:49:29Z"
  },
  {
   "id": "17b0a86080f8840b",
@@ -4080,6 +4116,18 @@
   "collected": "2026-12-05T11:03:54Z"
  },
  {
+  "id": "4da11872919f1cfa",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Caribbean Airlines among at least 8 airlines affected in data breach - FOX 5 New York",
+  "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPRmhjRFRXTTIwdUhZR01SbUh6UEIzT2dfRVNjRzdVN2Y3X2plR2JCbkg0cWF1U2tYUXEwb01SNnpvTEN3UGc1QjAzTC1PX1ZZRVh4MVpELXJaYS1fN25JLXdDLWR1R05YaGdzanZ1SjJhNUhrN2NkMzMxSlZydk1PckZha2NVamNVOXFOSDdkbmN1Vkp4NGpBZTk0X0V0Uk5venRvcjQ5MGUzMU1DQXVISkQyZVFzSkxmMG8wMUhsTGNSZTlrazVMeS10MEc2cF9vYzJHVmxweDBLMk5SYlFyLXo4WFhWVGwtSEZLbEZkNS1mcVkzLU9LcWc4Mm8xRTI3VmVsRmZxX1pvM0VoSFhLWkk4c0RtSS1f?oc=5",
+  "summary": "Caribbean Airlines among at least 8 airlines affected in data breach FOX 5 New York",
+  "published": "2026-11-15T08:00:00Z",
+  "collected": "2026-12-21T03:49:29Z"
+ },
+ {
   "id": "f1a1f83fe0d1d730",
   "source": "gn-supply",
   "source_name": "Google News – Fournisseurs critiques de l'aviation",
@@ -6250,6 +6298,18 @@
   "summary": "Tag: spoofing - International Ops 2026 OpsGroup",
   "published": "2026-10-26T07:00:00Z",
   "collected": "2026-12-03T00:56:54Z"
+ },
+ {
+  "id": "81d312b3fadfd772",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Tag: spoofing - International Ops 2026 - Ops Group",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kb1pPWVpOcVNDWWxQYktCeGszc0hZVm5feldmalN6SW5DNHJaTE1kZUdIQUxhU01RYnlMZ1Z2TnNSXzBDTWJRVmx6bFFzOTRvWHMxMmhDNFZuUV8tcTN4a0tnUlJnZw?oc=5",
+  "summary": "Tag: spoofing - International Ops 2026 Ops Group",
+  "published": "2026-10-26T07:00:00Z",
+  "collected": "2026-12-21T03:49:29Z"
  },
  {
   "id": "ebabc353aa93b308",
