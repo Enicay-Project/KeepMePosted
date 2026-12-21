@@ -9640,5 +9640,120 @@
   "action": "Rien",
   "pourquoi": "Incident physique local, sans volet cyber apparent.",
   "analysed_at": "2026-12-20T03:52:19Z"
+ },
+ "8d1c57d4e1817a17": {
+  "resume": "FrenchBreaches revient sur la fuite Amadeus : des centaines de milliers de réservations exposées sur plus de trois ans.",
+  "tags": [
+   "Incident",
+   "Fournisseur",
+   "Supply chain"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 45,
+  "action": "Rien",
+  "pourquoi": "Suite de la fuite Amadeus déjà suivie.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-12-21T03:51:59Z"
+ },
+ "4da11872919f1cfa": {
+  "resume": "Caribbean Airlines figure parmi au moins huit compagnies touchées par une fuite de données, vraisemblablement celle d'Amadeus.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Suite probable de la fuite Amadeus.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-12-21T03:51:59Z"
+ },
+ "8584e7f55db6cc55": {
+  "resume": "Amadeus annonce une hausse de son chiffre d'affaires au troisième trimestre dans l'informatique aérienne, l'hôtellerie et la distribution.",
+  "tags": [
+   "Fournisseur",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Résultats financiers, sans volet sécurité.",
+  "analysed_at": "2026-12-21T03:51:59Z"
+ },
+ "e58eca77cc4bdcdd": {
+  "resume": "L'aéroport du Findel fête ses 80 ans, passé de 1 500 à plus de cinq millions de passagers.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 5,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "analysed_at": "2026-12-21T03:51:59Z"
+ },
+ "7c4009e50fe6588d": {
+  "resume": "Reportage RTL sur le 80e anniversaire de l'aéroport du Findel.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "doublon_de": "e58eca77cc4bdcdd",
+  "analysed_at": "2026-12-21T03:51:59Z"
+ },
+ "b38d7fba9fa86f38": {
+  "resume": "Un supermarché ouvrira bientôt à l'aéroport du Findel.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "doublon_de": "d093614a9d2983e9",
+  "analysed_at": "2026-12-21T03:51:59Z"
+ },
+ "81d312b3fadfd772": {
+  "resume": "Page de catégorie OpsGroup sur le spoofing GNSS.",
+  "tags": [
+   "GNSS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Doublon d'une page déjà analysée.",
+  "doublon_de": "68275eff14fb248a",
+  "analysed_at": "2026-12-21T03:51:59Z"
+ },
+ "09ae7aa68f852633": {
+  "resume": "Des équipages de United et Alaska Airlines ont signalé un brouillage GPS au-dessus de Los Angeles en septembre.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 25,
+  "action": "Rien",
+  "pourquoi": "Épisode déjà suivi.",
+  "doublon_de": "6d85077c9e781bdc",
+  "analysed_at": "2026-12-21T03:51:59Z"
  }
 }

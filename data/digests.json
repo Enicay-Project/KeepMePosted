@@ -778,5 +778,31 @@
     "note": "Loi NIS2 LU : relire le texte publié."
    }
   ]
+ },
+ "2026-12-21": {
+  "date": "2026-12-21",
+  "synthese": "Journée sans nouveauté : rien sur Part-IS, NIS2 ou la réglementation luxembourgeoise, et seulement des articles de suivi sur la fuite Amadeus et le 80e anniversaire du Findel. Les sujets ouverts restent la déclaration de l'ENISA sur la hausse de la menace, les correctifs critiques de décembre (Exchange, IIS, Citrix, F5, Cisco ASA) et la relecture de la loi NIS2 luxembourgeoise publiée le 11 mai 2026.",
+  "une": [
+   {
+    "id": "bf716d4dccf3613a",
+    "note": "Menace cyber en hausse dans l'UE : rappel de vigilance à proposer au CISO."
+   },
+   {
+    "id": "2d7781fd88e64a9f",
+    "note": "Cisco ASA/FTD : correctifs à confirmer."
+   },
+   {
+    "id": "7d3d45881b995a83",
+    "note": "Loi NIS2 LU : relire le texte publié."
+   },
+   {
+    "id": "bd2589ec1f3a06dd",
+    "note": "Fuites via fournisseurs : message aux entités à proposer."
+   },
+   {
+    "id": "330997d259bfc049",
+    "note": "ED 2026/013/R : à lire pour l'ANA."
+   }
+  ]
  }
 }
