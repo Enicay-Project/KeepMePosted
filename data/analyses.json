@@ -9755,5 +9755,118 @@
   "pourquoi": "Épisode déjà suivi.",
   "doublon_de": "6d85077c9e781bdc",
   "analysed_at": "2026-12-21T03:51:59Z"
+ },
+ "c48113811b947381": {
+  "resume": "Legal 500 tire cinq enseignements juridiques de nouvelles recommandations opérationnelles sur les cyberincidents au Luxembourg. L'autorité émettrice et le champ exact (secteur, lien avec la loi NIS2) ne sont pas précisés dans le titre.",
+  "tags": [
+   "NIS2",
+   "Réglementation",
+   "Acteur LU"
+  ],
+  "exigences": [
+   "IS.I.OR.230"
+  ],
+  "perimetre": "Les deux",
+  "score": 60,
+  "action": "Lire",
+  "pourquoi": "Des recommandations luxembourgeoises sur la gestion et la notification des incidents peuvent s'articuler avec IS.I.OR.230 pour les entités aéronautiques ; identifier l'autorité et le texte source.",
+  "analysed_at": "2026-12-22T03:52:22Z"
+ },
+ "3368d22ccb0a3364": {
+  "resume": "Luxair envisage de proposer le Wi-Fi à bord de ses avions.",
+  "tags": [
+   "Acteur LU",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.205"
+  ],
+  "perimetre": "Entités",
+  "score": 45,
+  "action": "Suivre",
+  "pourquoi": "Une connectivité à bord ajoute des interfaces et un prestataire à intégrer dans l'analyse de risques Part-IS de l'exploitant, si le projet se confirme.",
+  "analysed_at": "2026-12-22T03:52:22Z"
+ },
+ "20607eee6cb5ebfd": {
+  "resume": "Le Quotidien évoque l'arrivée possible du Wi-Fi à bord des avions Luxair.",
+  "tags": [
+   "Acteur LU"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même sujet.",
+  "doublon_de": "3368d22ccb0a3364",
+  "analysed_at": "2026-12-22T03:52:22Z"
+ },
+ "4954ae337bdfb76d": {
+  "resume": "La ministre Yuriko Backes estime que le Luxembourg ne peut pas dépendre entièrement de ses voisins, dans un entretien publié par le gouvernement, vraisemblablement sur la défense.",
+  "tags": [
+   "Acteur LU",
+   "Gouvernance"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 20,
+  "action": "Rien",
+  "pourquoi": "Contexte de souveraineté et de défense, sans lien direct établi avec l'aviation civile.",
+  "doublon_de": "17b0a86080f8840b",
+  "analysed_at": "2026-12-22T03:52:22Z"
+ },
+ "658bbb2ff716d00b": {
+  "resume": "La NBAA présente une nouvelle technologie satellitaire destinée à atténuer le brouillage et le leurrage GPS.",
+  "tags": [
+   "GNSS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 20,
+  "action": "Rien",
+  "pourquoi": "Solution technique, contexte.",
+  "analysed_at": "2026-12-22T03:52:22Z"
+ },
+ "2908b9380f58f739": {
+  "resume": "La CNPD alerte sur les photos de Noël confiées à l'IA et la durée de vie des données.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "analysed_at": "2026-12-22T03:52:22Z"
+ },
+ "be6287a50eb16bb8": {
+  "resume": "Une fuite massive touche six grandes compagnies asiatiques, celle d'Amadeus.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Suite de la fuite Amadeus.",
+  "doublon_de": "904dfc7e6eeb2285",
+  "analysed_at": "2026-12-22T03:52:22Z"
+ },
+ "e2951893cfd8a19d": {
+  "resume": "Boeing obtient la certification du 737 MAX 10, dont Luxair a commandé plusieurs exemplaires.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 5,
+  "action": "Rien",
+  "pourquoi": "Navigabilité, hors sujet.",
+  "analysed_at": "2026-12-22T03:52:22Z"
  }
 }

@@ -804,5 +804,31 @@
     "note": "ED 2026/013/R : à lire pour l'ANA."
    }
   ]
+ },
+ "2026-12-22": {
+  "date": "2026-12-22",
+  "synthese": "À lire : Legal 500 commente de nouvelles recommandations opérationnelles luxembourgeoises sur les cyberincidents ; il faut identifier l'autorité émettrice et voir comment elles s'articulent avec la notification Part-IS (IS.I.OR.230). Luxair envisage le Wi-Fi à bord, nouvelle interface à intégrer à terme dans son analyse de risques Part-IS. Le reste est du suivi (Amadeus) ; la page de la Chambre n'a pas répondu à temps cette nuit.",
+  "une": [
+   {
+    "id": "c48113811b947381",
+    "note": "Recommandations LU sur les cyberincidents : identifier la source et l'articulation avec IS.I.OR.230."
+   },
+   {
+    "id": "3368d22ccb0a3364",
+    "note": "Wi-Fi à bord chez Luxair : à suivre pour le périmètre Part-IS."
+   },
+   {
+    "id": "bf716d4dccf3613a",
+    "note": "Menace cyber en hausse dans l'UE : rappel de vigilance."
+   },
+   {
+    "id": "2d7781fd88e64a9f",
+    "note": "Cisco ASA/FTD : correctifs à confirmer."
+   },
+   {
+    "id": "7d3d45881b995a83",
+    "note": "Loi NIS2 LU : relire le texte publié."
+   }
+  ]
  }
 }
