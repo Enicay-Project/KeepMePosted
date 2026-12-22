@@ -1,5 +1,29 @@
 [
  {
+  "id": "c3a29576cddb2bce",
+  "source": "easa-press",
+  "source_name": "EASA – Communiqués de presse",
+  "category": "Réglementation",
+  "zone": "EU",
+  "title": "EASA publishes new European Plan for Aviation Safety, strengthening the link between strategy, risks and actions",
+  "link": "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/easa-publishes-new-european-plan-aviation-safety-strengthening-link-between-strategy-risks-and",
+  "summary": "",
+  "published": "2026-12-22T09:25:25Z",
+  "collected": "2026-12-22T09:25:25Z"
+ },
+ {
+  "id": "1b19d98a769afca4",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Skyband Systems Unveils Iridium-Based M100 Avionics Box to Counter Aircraft GPS Jamming and Spoofing - Avi-Go",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vbmloLW83RFNVMU5wX1BlMDlfNG9vZF95M0JVb2pCcmlVYnFmaHM0a2ZWaFlvRzNKVVlQWm5PRDl1QjF0eHBlUjlRUE5ZejJTblVzWEp1Q3NEREdFalU4bGVTRVQydTZSLWxLeXBXZWx4VDQ?oc=5",
+  "summary": "Skyband Systems Unveils Iridium-Based M100 Avionics Box to Counter Aircraft GPS Jamming and Spoofing Avi-Go",
+  "published": "2026-12-21T22:37:23Z",
+  "collected": "2026-12-22T09:25:25Z"
+ },
+ {
   "id": "3368d22ccb0a3364",
   "source": "gn-lu-acteurs",
   "source_name": "Google News – Acteurs aviation luxembourgeois",
@@ -1198,6 +1222,18 @@
   "summary": "Amadeus outage: What we know so far as hundreds of flights cancelled across Japan IT Pro",
   "published": "2026-12-09T08:00:00Z",
   "collected": "2026-12-19T03:49:24Z"
+ },
+ {
+  "id": "14955b2246b6f895",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Skyband Systems Outlines Spoof-Proof Avionics Solution - Aviation Week",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSnhFendZU0k1cTEzYzhlbTBIYTM1WWRXZ1JUeFNwMUtNOUZ4LXNienM5UFVvOW1rWThMaldFaWZ5S3oyaC1rVS15Q1B4MTZGMGduRE1vZVBIQlU2WC1wc1pfNWpKY2M4WnVkUFZrY1NsZmVRY3ducnJ0UWtoX2pzd1p2cnV6TFpqYjB6RjdHRHJBQmVKR1lON3h5Si1jenFVdGJKdHd2LWU4N2hlZXdUag?oc=5",
+  "summary": "Skyband Systems Outlines Spoof-Proof Avionics Solution Aviation Week",
+  "published": "2026-12-09T08:00:00Z",
+  "collected": "2026-12-22T09:25:25Z"
  },
  {
   "id": "245913c4171962a2",
@@ -5328,6 +5364,18 @@
   "collected": "2026-12-05T11:03:54Z"
  },
  {
+  "id": "59ee2242d8312d6d",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Could Starlink be the answer to GPS interference? – International Ops 2026 - OpsGroup",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAwMjNJUklyakJxV1dXbm1aS1dlLUZ4UjFDWE1XUS1Fa0ItVFZKakFRRGxtSk9qR09HakJkZDg5aE1SRW5YM1A1eFM1UUNjdnJsd3VKcUJYWTJlYWpQNGtkMHFLWW9sMU9veTVodnBsa0tPTExIV1NQcUd3UVE?oc=5",
+  "summary": "Could Starlink be the answer to GPS interference? – International Ops 2026 OpsGroup",
+  "published": "2026-11-03T08:00:00Z",
+  "collected": "2026-12-22T09:25:25Z"
+ },
+ {
   "id": "f17ab9289758a5aa",
   "source": "gn-supply",
   "source_name": "Google News – Fournisseurs critiques de l'aviation",
@@ -6670,6 +6718,18 @@
   "summary": "La plateforme d’offres d’emploi de l’Adem fermée par mesure de sécurité Virgule.lu",
   "published": "2026-10-16T07:00:00Z",
   "collected": "2026-11-28T03:48:38Z"
+ },
+ {
+  "id": "f366753c088d40ad",
+  "source": "gn-nis2-lu",
+  "source_name": "Google News – NIS2 au Luxembourg",
+  "category": "Réglementation",
+  "zone": "LU",
+  "title": "Avec la réglementation NIS2, la cybersécurité devient l’affaire des dirigeants - Le nouvel Économiste",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc0dzTXY1cUVVYmVBOTY1Z3IzVC1xRkhOc0xoZnBsbjVnMlRaNzJYRzNLdlZ0blV6ZHJZUHFJZWI4c1lscVdYOWNlc3p4ckRyMEZZMDUydXpwTjhrak12UEtkV3daSDZxbFpHM3BEajdWRV9Da1FlejVzdTZ1NWMyUHpWN2Z5eU8wbjZEWHJyWGhxRFZ5aXBpX25rMlNWMTZ2RnlBVktXbHlVZHZnSFY0ZHZHdlBzTjltYzdxUQ?oc=5",
+  "summary": "Avec la réglementation NIS2, la cybersécurité devient l’affaire des dirigeants Le nouvel Économiste",
+  "published": "2026-10-16T01:26:30Z",
+  "collected": "2026-12-22T09:25:25Z"
  },
  {
   "id": "f5d4a7f6b23890a4",
@@ -8074,17 +8134,5 @@
   "summary": "Prêts pour New York? Billets, durée et trajet depuis le Findel Paperjam",
   "published": "2026-08-25T07:00:00Z",
   "collected": "2026-12-06T10:44:49Z"
- },
- {
-  "id": "70ec0aad4a494beb",
-  "source": "gn-gnss",
-  "source_name": "Google News – Brouillage et spoofing GNSS",
-  "category": "Menace",
-  "zone": "INT",
-  "title": "Bulgaria neutralizes GPS jammer that suppressed Sofia Airport signals - AeroTime",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSV9ia0FpZFRGQkVpU095aWdzRHA0RE94M1Y2dm9Nb3VYazJ5UXc2ellyMmhvbnNNYi1wMnVKd1U0NW42TV9NaXlJSGp6S0FrcDQxeHpSYzN2b3FpNVh6UkpTZ3FEY0J0ZE8xRW1rMi1JMXQtRmRyQ3JBTm94VXhvUXU0NjJJeXPSAYwBQVVfeXFMUHFXS3VvcE5TYzNCcTB0Yl9jZzRmWUQzUWtoYl8wM3RyX19qaGh2aGVBbW94Y2QwdFhOdlVLNm0yYmh6Z01SaFliVlVtZU82MS1VV0xlMm5oSW4tajFHeGhzcVN3VXRSYjhFSVowaW9fWDhfSUxERlZIdklISzYtLVdsMEZuaTJXWGRqSTA?oc=5",
-  "summary": "Bulgaria neutralizes GPS jammer that suppressed Sofia Airport signals AeroTime",
-  "published": "2026-08-24T07:00:00Z",
-  "collected": "2026-12-01T03:48:27Z"
  }
 ]
