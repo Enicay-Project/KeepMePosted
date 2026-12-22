@@ -1,5 +1,41 @@
 [
  {
+  "id": "3368d22ccb0a3364",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Wi-Fi en vol chez Luxair: une option bientôt disponible? - L'essentiel",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSUJyOGtJVWY2OU1hY0h2RS1BWURucHdCNDJkcGRFNXhoZGswVnhZNFpaSVVkUDVGZFlkdW5QR3FSdm5PMURwM3lqNVczY3c2SVZRcFdjeEpURDktVVBEMk9PeF82eEtHTXZkV0NLWnQ3bXhZc2VtSXR4RlI2QXNsdHdPZ0ZOZGU4NVU1ZTlpX1JMSXRiQm5JdFNwd0h6UQ?oc=5",
+  "summary": "Wi-Fi en vol chez Luxair: une option bientôt disponible? L'essentiel",
+  "published": "2026-12-21T17:51:29Z",
+  "collected": "2026-12-22T03:49:18Z"
+ },
+ {
+  "id": "20607eee6cb5ebfd",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Bientôt le Wi-Fi dans les avions Luxair? - Lequotidien",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaldmRTQ4WW8zTjhFM2U2bWtnSXBOb2c1ZkI1QjAzaFkyYkJxZUpUelJZRTJjM0xwX2UybFBPampTVS1CNldUU1VqdDBCTkd4Q1d3UEVVWWw2OU1Ra1JBSVJuUVpnRHpfVFpwMXBBZXJWZGhlVGRyeEFWNlZyVXNObVJENmhkWmFlN240?oc=5",
+  "summary": "Bientôt le Wi-Fi dans les avions Luxair? Lequotidien",
+  "published": "2026-12-21T16:52:43Z",
+  "collected": "2026-12-22T03:49:18Z"
+ },
+ {
+  "id": "658bbb2ff716d00b",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Safety Through Innovation: New Satellite-Based Tech Aims to Mitigate Aircraft GPS Jamming and Spoofing - NBAA - National Business Aviation Association",
+  "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSVR3Wno1WkxyenhzbmVYREttY2ZrQ2hQblpKZTlQS2lsWGZ5Mnp5aWVTSkdxNE9xbVQ2NmN1LURxY2V1VXhjSkRheDlYTjAwR3QwNmxhRkNDRlVncGtRb3lSUzBpa1ZRUEI5Tnl4cGdCR0JvMmxjdXlYcmFsaUxSZExBbWFUSGhCR19KUjhNZ1pwWUJ5cXBFejVLaFR2QVkzdG9zaGhrT2JCb3cxSDBuOTJjSGV0NTdaTFpYN0stdVlkM3c3OHRWeEtoNkNrbVduQVpuMlFCMjlLMWhiaVlTUVNwNXdYSTJ5c0F4MHlzTkNKTEJNZmJSMUI1M3V0Y2JHTlE?oc=5",
+  "summary": "Safety Through Innovation: New Satellite-Based Tech Aims to Mitigate Aircraft GPS Jamming and Spoofing NBAA - National Business Aviation Association",
+  "published": "2026-12-21T12:32:28Z",
+  "collected": "2026-12-22T03:49:18Z"
+ },
+ {
   "id": "2908b9380f58f739",
   "source": "cnpd",
   "source_name": "CNPD – Actualités",
@@ -6490,6 +6526,18 @@
   "summary": "Etihad a réussi son atterrissage au Luxembourg L'essentiel",
   "published": "2026-10-21T07:00:00Z",
   "collected": "2026-12-18T03:49:25Z"
+ },
+ {
+  "id": "e2951893cfd8a19d",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Luxair en a commandé plusieurs: Boeing obtient la certification du 737 MAX 10 - RTL Lëtzebuerg",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNmFYSG5kLVA3WktjRFZqamNjeVZSZkpud2tZa3I4dU1ISFZVQUF5NnJpaWdSazhJRFBvSDRoaG0zYUNrckM3Und2ZnZnU21tSUs1d09CWTRpMVloaEV5QVJod3E0Q3RRdEg2ZkUzc1hiamlsdUpQZWJiUHBfY0RRcHhkRDV5T2lDdklqbFNDQ3JtaHBjV3YteU9EQ2FKUzRCcVVSVnFRcmdCVXRIclE?oc=5",
+  "summary": "Luxair en a commandé plusieurs: Boeing obtient la certification du 737 MAX 10 RTL Lëtzebuerg",
+  "published": "2026-10-21T07:00:00Z",
+  "collected": "2026-12-22T03:49:18Z"
  },
  {
   "id": "8f1c7d75442afd0b",
