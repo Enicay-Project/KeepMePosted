@@ -1,5 +1,17 @@
 [
  {
+  "id": "e2eb035c6e55ce38",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Luxair: environ 20 millions d'euros de pertes attendues en 2026, malgré un nombre record de passagers - Air Journal",
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeWdWSmFobjlGTkplbjhUdjNEWURHc2YydGNtWklIWlBSUEdrMklIMV9lMkExd19sN3JRTGtPV0E4eHp2eG5HMkZjOG5FSXlaQWVLZXFzX1hDa0NFRG1nTFlkY0xzMHRGTV9Ga2xTMW1taW9zUUREZjlKMFYyWWxfR3d3Vlp6WmxxdzBOemszcGpISVJaWDJjM013dDJfTDdLMmJHRGM2ejRqQjRWeko1SDFUWGhoV0ZUc1ljaVd0R1lsRVJmZlVVMmdxXzA4MktVQzZtazBoU04wcE91bE84Y3FBNA?oc=5",
+  "summary": "Luxair: environ 20 millions d'euros de pertes attendues en 2026, malgré un nombre record de passagers Air Journal",
+  "published": "2026-12-23T07:00:20Z",
+  "collected": "2026-12-23T08:59:38Z"
+ },
+ {
   "id": "4dbd4c6669d19b86",
   "source": "gn-lu-acteurs",
   "source_name": "Google News – Acteurs aviation luxembourgeois",
@@ -1210,6 +1222,18 @@
   "summary": "Global software company apologises after outage affects Japan flights The Independent",
   "published": "2026-12-10T05:29:00Z",
   "collected": "2026-12-10T17:09:39Z"
+ },
+ {
+  "id": "6d33e530b0e5e055",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Airports overhaul runways and AI defenses as GPS spoofing surges across Asian flight paths - Travel Daily Media",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZlFiVHN2VlFjWElKMWxQOGVoRlBHN2pUSU9oRS1KUjNJaU9XOFpGZFdJMm1KczlUOXBTamJyWlFGa2pDZTc1MUdaTjI0UnRjZkR2bWUwN01IOXUyTEk2RDgxRVJ6M18zOVpMRTBHT09HUFlIZEJzMWlZWHV3MGRrWXVPRENhRjB1OGZDaWNRUDMtZlNDMjVpMkJCX05BVVVnY083UFZYRGkxT1NIT0ExUVJRb1A3S0MzVjJGOTQyWV9xQQ?oc=5",
+  "summary": "Airports overhaul runways and AI defenses as GPS spoofing surges across Asian flight paths Travel Daily Media",
+  "published": "2026-12-09T23:24:16Z",
+  "collected": "2026-12-23T08:59:38Z"
  },
  {
   "id": "e6e53130f01a1f54",
@@ -8182,41 +8206,5 @@
   "summary": "GPS signals under siege on Poland’s Baltic coast TVP World",
   "published": "2026-08-26T07:00:00Z",
   "collected": "2026-11-24T03:47:48Z"
- },
- {
-  "id": "f30f18cf68764626",
-  "source": "gn-gnss",
-  "source_name": "Google News – Brouillage et spoofing GNSS",
-  "category": "Menace",
-  "zone": "INT",
-  "title": "How Counter-Drone Jamming Can Ground Your Legal Flight, Even Miles Away - DroneXL",
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02cVBrbHR3T1FUUFM2U09Cb2RyZ1FRRWR4dVByV0V6X1JYc0l5ZU5wREVuXzc1TUwzdE1uMFg5MTJtcnIwSXcwSW9aaTRvVEZtekhVVmY4dm91dHpWSXNBU1VybWtscnJzU0o2LWxtTUR5dGpUcUdOXw?oc=5",
-  "summary": "How Counter-Drone Jamming Can Ground Your Legal Flight, Even Miles Away DroneXL",
-  "published": "2026-08-25T07:00:00Z",
-  "collected": "2026-11-24T03:47:48Z"
- },
- {
-  "id": "5194a8f00df672ff",
-  "source": "gn-lu-acteurs",
-  "source_name": "Google News – Acteurs aviation luxembourgeois",
-  "category": "Acteurs",
-  "zone": "LU",
-  "title": "Prêts pour New York? Billets, durée et trajet depuis le Findel - Paperjam News",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMVR6ZWh3T1dVVlpZQXdRUjNUZHFWNmpCRElxYTF0R3Izc09neXYxUS01YVhuMGE0UW5lWjgwSEd0TEI2MExCZDRpNy1rNUNhR3Bxa1ZxTjlsTE00aG9IaV80TmJjQkV0UTJHNTFGR3d1Mnp1SFRVX0FaMWk2WWFpbVBpMWl4cmU4RDVrWE8zZXg?oc=5",
-  "summary": "Prêts pour New York? Billets, durée et trajet depuis le Findel Paperjam News",
-  "published": "2026-08-25T07:00:00Z",
-  "collected": "2026-11-26T03:47:46Z"
- },
- {
-  "id": "f210078008b85677",
-  "source": "gn-lu-acteurs",
-  "source_name": "Google News – Acteurs aviation luxembourgeois",
-  "category": "Acteurs",
-  "zone": "LU",
-  "title": "Prêts pour New York? Billets, durée et trajet depuis le Findel - Paperjam",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMVR6ZWh3T1dVVlpZQXdRUjNUZHFWNmpCRElxYTF0R3Izc09neXYxUS01YVhuMGE0UW5lWjgwSEd0TEI2MExCZDRpNy1rNUNhR3Bxa1ZxTjlsTE00aG9IaV80TmJjQkV0UTJHNTFGR3d1Mnp1SFRVX0FaMWk2WWFpbVBpMWl4cmU4RDVrWE8zZXg?oc=5",
-  "summary": "Prêts pour New York? Billets, durée et trajet depuis le Findel Paperjam",
-  "published": "2026-08-25T07:00:00Z",
-  "collected": "2026-12-06T10:44:49Z"
  }
 ]
