@@ -9882,7 +9882,7 @@
   "score": 65,
   "action": "Lire",
   "pourquoi": "L'EPAS fixe les priorités européennes, dont la cybersécurité et Part-IS ; vérifier les actions attribuées aux États membres que l'autorité nationale doit reprendre dans son plan.",
-  "analysed_at": "2026-12-23T03:52:20Z"
+  "analysed_at": "2026-12-23T03:52:29Z"
  },
  "cb3b0ece26394336": {
   "resume": "Paperjam revient sur les drones aperçus au Findel et sur la piste, présentée comme vraie-fausse, des diplomates.",
@@ -9895,8 +9895,8 @@
   "score": 55,
   "action": "Suivre",
   "pourquoi": "Même sujet que les survols de drones au Findel.",
-  "doublon_de": "c31d3ff2d7bd94c3",
-  "analysed_at": "2026-12-23T03:52:20Z"
+  "doublon_de": "7e5abf6fe91b55b7",
+  "analysed_at": "2026-12-23T03:52:29Z"
  },
  "49393fbe4e0c449b": {
   "resume": "Un vol Luxair vers Nice a fait demi-tour peu après son décollage ; Actu.fr en donne la raison, non précisée dans le titre.",
@@ -9909,7 +9909,7 @@
   "score": 25,
   "action": "Rien",
   "pourquoi": "Événement opérationnel ; rien n'indique une origine cyber.",
-  "analysed_at": "2026-12-23T03:52:20Z"
+  "analysed_at": "2026-12-23T03:52:29Z"
  },
  "4dbd4c6669d19b86": {
   "resume": "Le Quotidien constate l'essor des compagnies low cost au Findel.",
@@ -9922,7 +9922,7 @@
   "score": 10,
   "action": "Rien",
   "pourquoi": "Contexte économique.",
-  "analysed_at": "2026-12-23T03:52:20Z"
+  "analysed_at": "2026-12-23T03:52:29Z"
  },
  "74295522189a38da": {
   "resume": "Le Quotidien évoque le Wi-Fi bientôt à bord des avions Luxair.",
@@ -9935,7 +9935,7 @@
   "action": "Rien",
   "pourquoi": "Même sujet.",
   "doublon_de": "3368d22ccb0a3364",
-  "analysed_at": "2026-12-23T03:52:20Z"
+  "analysed_at": "2026-12-23T03:52:29Z"
  },
  "566a81f6b4d66759": {
   "resume": "French Breaches revient sur la fuite Amadeus : des centaines de milliers de réservations exposées sur plus de trois ans.",
@@ -9951,7 +9951,7 @@
   "action": "Rien",
   "pourquoi": "Suite de la fuite Amadeus.",
   "doublon_de": "904dfc7e6eeb2285",
-  "analysed_at": "2026-12-23T03:52:20Z"
+  "analysed_at": "2026-12-23T03:52:29Z"
  },
  "bde41e30c1b4f3ea": {
   "resume": "Le Sénat annonce un accord en commission mixte paritaire sur le projet de loi Résilience, qui transpose REC, NIS2 et DORA en France.",
@@ -9965,7 +9965,7 @@
   "action": "Rien",
   "pourquoi": "Transposition française, contexte.",
   "doublon_de": "1c3f1dcdc0efc694",
-  "analysed_at": "2026-12-23T03:52:20Z"
+  "analysed_at": "2026-12-23T03:52:29Z"
  },
  "1b19d98a769afca4": {
   "resume": "Skyband Systems présente un boîtier avionique M100 basé sur Iridium contre le brouillage et le leurrage GPS.",
@@ -9979,7 +9979,7 @@
   "action": "Rien",
   "pourquoi": "Solution technique, contexte.",
   "doublon_de": "658bbb2ff716d00b",
-  "analysed_at": "2026-12-23T03:52:20Z"
+  "analysed_at": "2026-12-23T03:52:29Z"
  },
  "ec7e5f686aa0b70d": {
   "resume": "La NBAA présente une technologie satellitaire contre le brouillage et le leurrage GPS.",
@@ -9992,7 +9992,7 @@
   "action": "Rien",
   "pourquoi": "Même article.",
   "doublon_de": "658bbb2ff716d00b",
-  "analysed_at": "2026-12-23T03:52:20Z"
+  "analysed_at": "2026-12-23T03:52:29Z"
  },
  "14955b2246b6f895": {
   "resume": "Aviation Week décrit la solution avionique anti-leurrage de Skyband Systems.",
@@ -10005,7 +10005,7 @@
   "action": "Rien",
   "pourquoi": "Même sujet.",
   "doublon_de": "658bbb2ff716d00b",
-  "analysed_at": "2026-12-23T03:52:20Z"
+  "analysed_at": "2026-12-23T03:52:29Z"
  },
  "59ee2242d8312d6d": {
   "resume": "OpsGroup se demande si Starlink peut répondre aux interférences GPS.",
@@ -10018,7 +10018,7 @@
   "score": 20,
   "action": "Rien",
   "pourquoi": "Contexte.",
-  "analysed_at": "2026-12-23T03:52:20Z"
+  "analysed_at": "2026-12-23T03:52:29Z"
  },
  "f366753c088d40ad": {
   "resume": "Le nouvel Économiste souligne qu'avec NIS2 la cybersécurité devient l'affaire des dirigeants.",
@@ -10031,6 +10031,6 @@
   "score": 15,
   "action": "Rien",
   "pourquoi": "Article général.",
-  "analysed_at": "2026-12-23T03:52:20Z"
+  "analysed_at": "2026-12-23T03:52:29Z"
  }
 }
