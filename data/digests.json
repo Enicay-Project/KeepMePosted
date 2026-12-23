@@ -830,5 +830,31 @@
     "note": "Loi NIS2 LU : relire le texte publié."
    }
   ]
+ },
+ "2026-12-23": {
+  "date": "2026-12-23",
+  "synthese": "L'EASA publie le nouveau Plan européen pour la sécurité aérienne (EPAS) : à lire pour repérer les actions cybersécurité et Part-IS confiées aux États membres. Au Luxembourg, Paperjam revient sur les drones aperçus au Findel. Le reste est du suivi (Amadeus, Wi-Fi Luxair, loi Résilience en France) et des solutions anti-brouillage GNSS.",
+  "une": [
+   {
+    "id": "c3a29576cddb2bce",
+    "note": "EPAS : relever les actions cyber et Part-IS attribuées aux États membres."
+   },
+   {
+    "id": "c48113811b947381",
+    "note": "Recommandations LU sur les cyberincidents : identifier la source et l'articulation avec IS.I.OR.230."
+   },
+   {
+    "id": "c31d3ff2d7bd94c3",
+    "note": "Drones au Findel : suite du dossier."
+   },
+   {
+    "id": "bf716d4dccf3613a",
+    "note": "Menace cyber en hausse dans l'UE : rappel de vigilance."
+   },
+   {
+    "id": "7d3d45881b995a83",
+    "note": "Loi NIS2 LU : relire le texte publié."
+   }
+  ]
  }
 }
