@@ -856,5 +856,31 @@
     "note": "Loi NIS2 LU : relire le texte publié."
    }
   ]
+ },
+ "2026-12-24": {
+  "date": "2026-12-24",
+  "synthese": "Journée calme : aucun élément nouveau n'appelle d'action. Au Luxembourg, la presse revient sur les drones du Findel, les pertes attendues de Luxair et l'essor du low cost. Les dossiers ouverts restent l'EPAS de l'EASA, les recommandations luxembourgeoises sur les cyberincidents et la relecture de la loi NIS2.",
+  "une": [
+   {
+    "id": "c3a29576cddb2bce",
+    "note": "EPAS : relever les actions cyber et Part-IS attribuées aux États membres."
+   },
+   {
+    "id": "c48113811b947381",
+    "note": "Recommandations LU sur les cyberincidents : identifier la source et l'articulation avec IS.I.OR.230."
+   },
+   {
+    "id": "7e5abf6fe91b55b7",
+    "note": "Drones au Findel : suite du dossier."
+   },
+   {
+    "id": "bf716d4dccf3613a",
+    "note": "Menace cyber en hausse dans l'UE : rappel de vigilance."
+   },
+   {
+    "id": "7d3d45881b995a83",
+    "note": "Loi NIS2 LU : relire le texte publié."
+   }
+  ]
  }
 }
