@@ -1,5 +1,17 @@
 [
  {
+  "id": "c576ca989acf09a0",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Un passager sur quatre à l'aéroport du Findel voyage avec une compagnie aérienne low cost - Virgule.lu",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMEJWRkx6U013am84Wjc1WTk0YlVxQmw0WVBMZ2FjMTl3QjZ1RFQ2dzdsbDNVQUdJWDJSQXJWeWZwQmpoWWhFel9ldk9pS09WQzRHNFZzQlNkY2ZFZVB4WGJkcHlYNEIxbEhGSlJHQ3dqVFkxNm94Y1NWZzRYNFNjWVpCYmdwemFKMWd4Vk93aXBFUGY2cWlnQUstYXBKZ2VYUEdQRjhuV3NUQjJYRXo2QmpOWGpjbERONEFGSE5nb20tRnVjaU1LaVFOczZPZGN1Uzhv?oc=5",
+  "summary": "Un passager sur quatre à l'aéroport du Findel voyage avec une compagnie aérienne low cost Virgule.lu",
+  "published": "2026-12-24T09:02:26Z",
+  "collected": "2026-12-24T09:11:41Z"
+ },
+ {
   "id": "9da361d9c5bf65e4",
   "source": "gn-lu-acteurs",
   "source_name": "Google News – Acteurs aviation luxembourgeois",
@@ -10,6 +22,30 @@
   "summary": "Luxembourg : les compagnies à bas coût s'imposent au Findel avec 1,3 million de voyageurs DHnet",
   "published": "2026-12-23T14:24:00Z",
   "collected": "2026-12-24T03:49:20Z"
+ },
+ {
+  "id": "cfa527fe292f8f1e",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Luxembourg : les compagnies à bas coût s'imposent au Findel avec 1,3 million de voyageurs - L'Avenir",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQczU2T1hpQ2NNUVRGRWlZVnhrSngwMmlwZDlMU0diWkNaS3FJZUJ3dWNZekRPd0U4ZE0wN2xSZmpEdWFiR05JenVDWk1WWXdtd0U1T25Lc3ZzeE42WjlkeDhOZnRfN2dsbzlYUlN2RGhPMHdLRTNkMUJ0dDlKVXRxdVdSOGpKeFpZdnpoM29IbExYbnNhb0FTandLaFcxWkZSUkpkdk5WSDh2NlJLWWc5S0dETUhOQWhXSkxvVQ?oc=5",
+  "summary": "Luxembourg : les compagnies à bas coût s'imposent au Findel avec 1,3 million de voyageurs L'Avenir",
+  "published": "2026-12-23T14:16:00Z",
+  "collected": "2026-12-24T09:11:41Z"
+ },
+ {
+  "id": "3fdb7482d87a7312",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Le low cost a pris son envol au Findel, l'aéroport de Luxembourg : six fois plus de passagers qu'en 2015 - L'Avenir",
+  "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQRENBbHFLSktiaGdYRHRLa01SNTVwcVRYSlFvOWNqeGhJb1BUQWc3RFVGb3d1bVp3Y2I3RHExSTZwblZFb3pTQlpTTmJXTXZpbWRfNGQ0eXQ1SlBBYk93Rk15RFdPaDZnQTRMYVNpUXA2QlR0N2VobUZuMmxBR2JzYWQzWm1GSjV0OFFNdHNHRkMxU1RTMWJZNkdRUW5PR2Jvc1hvTjBzNGJHZXFLeGl2STU4ZGpmLXJmRFFFbUZrU0hhVzlBWGN3RGVsOUoyWGFtb0FndEk5ZVBqWDlrZDVTUllDMFp1b0N6RmNva1BqbnlodHNIZ2dwR25Kd3BOSUh6UnFJUXV0MFpqbkJjNGc?oc=5",
+  "summary": "Le low cost a pris son envol au Findel, l'aéroport de Luxembourg : six fois plus de passagers qu'en 2015 L'Avenir",
+  "published": "2026-12-23T09:10:00Z",
+  "collected": "2026-12-24T09:11:41Z"
  },
  {
   "id": "e2eb035c6e55ce38",
@@ -1126,6 +1162,18 @@
   "summary": "Live Flight Tracker - Real-Time Flight Tracker Map Flightradar24",
   "published": "2026-12-11T08:00:00Z",
   "collected": "2026-12-19T03:49:24Z"
+ },
+ {
+  "id": "359c01b3b3787b3b",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Data breaches hit European budget airlines including Ryanair and Wizz Air - WTVB",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTmtHRkR1dHBkLWRXVnZyb0p2TjB5cWRvMTZ4NUpDS01yeGxZN2xKZmk2X25IdHhVaEIzTU03Q2YzeGR3bjkzblZRVWNZS1JwaHZIR285UFh0MHZBX0NWWXF2bU9HcGZlaTI1THBzMExLTGg2Xy13ZmZFdk1HS2JtRWtFX0FYeDhuOWd1b3NWMWdQbnhmdFBCamhaTldtMHRiRTR6ZUZhTlB2ZmUtTm1aLUNBSQ?oc=5",
+  "summary": "Data breaches hit European budget airlines including Ryanair and Wizz Air WTVB",
+  "published": "2026-12-11T08:00:00Z",
+  "collected": "2026-12-24T09:11:41Z"
  },
  {
   "id": "fbeee1998498a1cb",
@@ -6612,6 +6660,18 @@
   "collected": "2026-11-24T03:47:48Z"
  },
  {
+  "id": "820596b38be59164",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "G-KGKG de Luxaviation UK : un Embraer Legacy 600 de 2007 pouvant accueillir jusqu'à 13 passagers - Avi-Go",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5icXJZV3dKWjlHUFhPSXA2angwc2kzdDc4UlpvRldMQlBOeXpvcEJnUldCbUM0cHJab3V0LVlKRWFRNEVhdVNBekRWTVJISzVPbE5QRlZ4bUZWcnRwa0Y3ZThWMElxOFA0aXV4QXltR210ZDQyaEhxcElyR2M3QQ?oc=5",
+  "summary": "G-KGKG de Luxaviation UK : un Embraer Legacy 600 de 2007 pouvant accueillir jusqu'à 13 passagers Avi-Go",
+  "published": "2026-10-24T07:00:00Z",
+  "collected": "2026-12-24T09:11:41Z"
+ },
+ {
   "id": "c1968d3e10abe480",
   "source": "gn-supply",
   "source_name": "Google News – Fournisseurs critiques de l'aviation",
@@ -8218,29 +8278,5 @@
   "summary": "Avion. Un vol direct pour New York depuis le Luxembourg ? C'est bientôt possible dès 650 € aller/retour Le Republicain Lorrain",
   "published": "2026-08-27T07:00:00Z",
   "collected": "2026-11-29T03:48:08Z"
- },
- {
-  "id": "623fe7c10e2bd963",
-  "source": "gn-lu-acteurs",
-  "source_name": "Google News – Acteurs aviation luxembourgeois",
-  "category": "Acteurs",
-  "zone": "LU",
-  "title": "Aéroport du Findel au Luxembourg : à quels prix seront les billets vers New York ? - La Semaine",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON3lscEdBb2hiajY1d1ZrR21MbXN2WXg2cUlSN0tlOTZrcWQxNUNDaWk5ZXFJWmE2ZHdTNHpPSUhWcG1TTUZFTi1MZ2VrTHA3WjVHVXd5em9tci1rUjg3ZV84NjJyd2FJcjNxVF9xRjB1MFJxZ1ZOUWVfWWFFandYTTRPUUFDcHpaRm1fSzRESVM1ODVSLTl5cUw5TURfcGhzY0Mzckg2ZTY2bDlBZW9KYWFQNnZTejR4Y3BIRnVOQ00?oc=5",
-  "summary": "Aéroport du Findel au Luxembourg : à quels prix seront les billets vers New York ? La Semaine",
-  "published": "2026-08-26T07:00:00Z",
-  "collected": "2026-11-21T03:13:53Z"
- },
- {
-  "id": "152b8790c3ebb1fc",
-  "source": "gn-gnss",
-  "source_name": "Google News – Brouillage et spoofing GNSS",
-  "category": "Menace",
-  "zone": "INT",
-  "title": "GPS signals under siege on Poland’s Baltic coast - TVP World",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQME81RmROR1hZYWFLdHlSYU15bVVPY3NxTUt4ZEJCTDdXd0ZqTEpjQmYtWFpLbkFUS1N2Z2VXNUNxQVdFUHY5Y01zVTI1WFBCcnp6RVlBR1BBcktyZjNYRElheEloTGFselc5a05FU0RtTDdtak9tS29kQm9tRDZQc25HbUhRYnZNYXkxWFl3Vl9uQ2M?oc=5",
-  "summary": "GPS signals under siege on Poland’s Baltic coast TVP World",
-  "published": "2026-08-26T07:00:00Z",
-  "collected": "2026-11-24T03:47:48Z"
  }
 ]
