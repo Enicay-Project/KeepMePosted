@@ -10099,5 +10099,76 @@
   "action": "Rien",
   "pourquoi": "Hors sujet, contenu de faible qualité.",
   "analysed_at": "2026-12-24T03:51:47Z"
+ },
+ "359c01b3b3787b3b": {
+  "resume": "Des fuites de données touchent des compagnies européennes à bas coût, dont Ryanair et Wizz Air.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [
+   "IS.I.OR.235"
+  ],
+  "perimetre": "Entités",
+  "score": 50,
+  "action": "Rien",
+  "pourquoi": "Même série d'incidents chez les compagnies low cost.",
+  "doublon_de": "4de1312a6e4ea174",
+  "analysed_at": "2026-12-25T03:53:10Z"
+ },
+ "c576ca989acf09a0": {
+  "resume": "Un passager sur quatre au Findel voyage avec une compagnie low cost.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Contexte économique.",
+  "doublon_de": "4dbd4c6669d19b86",
+  "analysed_at": "2026-12-25T03:53:10Z"
+ },
+ "cfa527fe292f8f1e": {
+  "resume": "Les compagnies à bas coût s'imposent au Findel avec 1,3 million de voyageurs.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Même sujet.",
+  "doublon_de": "4dbd4c6669d19b86",
+  "analysed_at": "2026-12-25T03:53:10Z"
+ },
+ "3fdb7482d87a7312": {
+  "resume": "Le low cost au Findel compte six fois plus de passagers qu'en 2015.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Même sujet.",
+  "doublon_de": "4dbd4c6669d19b86",
+  "analysed_at": "2026-12-25T03:53:10Z"
+ },
+ "820596b38be59164": {
+  "resume": "Fiche d'un Embraer Legacy 600 de Luxaviation UK.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "analysed_at": "2026-12-25T03:53:10Z"
  }
 }

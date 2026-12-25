@@ -882,5 +882,31 @@
     "note": "Loi NIS2 LU : relire le texte publié."
    }
   ]
+ },
+ "2026-12-25": {
+  "date": "2026-12-25",
+  "synthese": "Journée de Noël très calme : aucun élément nouveau n'appelle d'action. La presse revient sur l'essor du low cost au Findel et sur la série de fuites chez Ryanair et Wizz Air. Les dossiers ouverts restent l'EPAS de l'EASA, les recommandations luxembourgeoises sur les cyberincidents et la relecture de la loi NIS2.",
+  "une": [
+   {
+    "id": "c3a29576cddb2bce",
+    "note": "EPAS : relever les actions cyber et Part-IS attribuées aux États membres."
+   },
+   {
+    "id": "c48113811b947381",
+    "note": "Recommandations LU sur les cyberincidents : identifier la source et l'articulation avec IS.I.OR.230."
+   },
+   {
+    "id": "4de1312a6e4ea174",
+    "note": "Fuites chez les compagnies low cost : message de sensibilisation possible aux entités."
+   },
+   {
+    "id": "bf716d4dccf3613a",
+    "note": "Menace cyber en hausse dans l'UE : rappel de vigilance."
+   },
+   {
+    "id": "7d3d45881b995a83",
+    "note": "Loi NIS2 LU : relire le texte publié."
+   }
+  ]
  }
 }
