@@ -10170,5 +10170,312 @@
   "action": "Rien",
   "pourquoi": "Hors sujet.",
   "analysed_at": "2026-12-25T03:53:10Z"
+ },
+ "6fdc938b7267b1f1": {
+  "resume": "La page du dossier 8364 sur chd.lu renvoie cette nuit « page introuvable » ; il s'agit d'une erreur du site, pas d'une évolution du dossier.",
+  "tags": [
+   "NIS2",
+   "Acteur LU"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 5,
+  "action": "Rien",
+  "pourquoi": "Fausse alerte de surveillance ; la loi est publiée depuis le 11.05.2026. À revoir si la page reste introuvable.",
+  "doublon_de": "7d3d45881b995a83",
+  "analysed_at": "2026-12-26T03:53:16Z"
+ },
+ "5a38e124717bc235": {
+  "resume": "En décembre, jusqu'à 77 % des aéronefs ont subi des problèmes GPS au-dessus des États baltes.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même bilan du brouillage balte.",
+  "doublon_de": "aeadc89a7aa8d7eb",
+  "analysed_at": "2026-12-26T03:53:16Z"
+ },
+ "39a18e04e8ec743b": {
+  "resume": "Une carte d'interférences montre un GPS dégradé sur 100 % de l'espace aérien observé en Biélorussie, Lettonie et Estonie.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 35,
+  "action": "Rien",
+  "pourquoi": "Même sujet.",
+  "doublon_de": "aeadc89a7aa8d7eb",
+  "analysed_at": "2026-12-26T03:53:16Z"
+ },
+ "8691e7ce0c347965": {
+  "resume": "Le brouillage GPS a atteint les approches d'Amsterdam ; les acheteurs commencent à financer des solutions de secours.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Suite du brouillage à Schiphol.",
+  "doublon_de": "c4cd91df0e38d630",
+  "analysed_at": "2026-12-26T03:53:16Z"
+ },
+ "bfd8dd52b0de4ad5": {
+  "resume": "L'IATA alerte sur la pression que font peser conflits, interférences GPS, lancements spatiaux et fausses menaces sur la sécurité aérienne.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 35,
+  "action": "Rien",
+  "pourquoi": "Panorama des menaces ; contexte utile pour la vigilance des exploitants.",
+  "analysed_at": "2026-12-26T03:53:16Z"
+ },
+ "9aa3f9d4d1c2339c": {
+  "resume": "Les alliés de l'OTAN développent des technologies PNT alternatives contre le brouillage et le leurrage.",
+  "tags": [
+   "GNSS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 25,
+  "action": "Rien",
+  "pourquoi": "Contexte GNSS.",
+  "analysed_at": "2026-12-26T03:53:16Z"
+ },
+ "bf6e44c8daf64763": {
+  "resume": "Finnair adapte la formation de ses pilotes aux interférences GPS quotidiennes en Baltique.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 30,
+  "action": "Rien",
+  "pourquoi": "Même sujet balte.",
+  "doublon_de": "aeadc89a7aa8d7eb",
+  "analysed_at": "2026-12-26T03:53:16Z"
+ },
+ "42139e1d1425506e": {
+  "resume": "Le brouillage GPS au-dessus de l'Europe perturbe aussi des satellites en orbite.",
+  "tags": [
+   "GNSS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 20,
+  "action": "Rien",
+  "pourquoi": "Contexte GNSS.",
+  "analysed_at": "2026-12-26T03:53:16Z"
+ },
+ "9b78f14f65df32dd": {
+  "resume": "Introduction au leurrage GPS.",
+  "tags": [
+   "GNSS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Contexte GNSS.",
+  "analysed_at": "2026-12-26T03:53:16Z"
+ },
+ "5c307d439dd2c277": {
+  "resume": "Comment les armées brouillent la navigation ennemie.",
+  "tags": [
+   "GNSS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Contexte GNSS.",
+  "analysed_at": "2026-12-26T03:53:16Z"
+ },
+ "e08f6c8275911276": {
+  "resume": "Le MIT Lincoln Laboratory construit un magnétomètre quantique pour une navigation sans GPS.",
+  "tags": [
+   "GNSS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 15,
+  "action": "Rien",
+  "pourquoi": "Contexte GNSS.",
+  "analysed_at": "2026-12-26T03:53:16Z"
+ },
+ "098d678fdc76df5c": {
+  "resume": "Open Risk Index publie une carte horaire du brouillage GPS à partir de données d'aéronefs.",
+  "tags": [
+   "GNSS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 20,
+  "action": "Rien",
+  "pourquoi": "Contexte GNSS.",
+  "analysed_at": "2026-12-26T03:53:16Z"
+ },
+ "ab4836bcb077bf1a": {
+  "resume": "Selon le NTSB, un accident d'évacuation sanitaire mortel aux États-Unis s'est produit pendant un exercice militaire de brouillage GPS.",
+  "tags": [
+   "GNSS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 25,
+  "action": "Rien",
+  "pourquoi": "Contexte GNSS.",
+  "analysed_at": "2026-12-26T03:53:16Z"
+ },
+ "9748669d7efb18e4": {
+  "resume": "La Royal Aeronautical Society présente des essais en vol sur le brouillage et le leurrage GNSS.",
+  "tags": [
+   "GNSS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 15,
+  "action": "Rien",
+  "pourquoi": "Contexte GNSS.",
+  "analysed_at": "2026-12-26T03:53:16Z"
+ },
+ "926ebe89e0fc3f50": {
+  "resume": "Des satellites scientifiques révèlent les zones de brouillage GPS dans le monde.",
+  "tags": [
+   "GNSS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 15,
+  "action": "Rien",
+  "pourquoi": "Contexte GNSS.",
+  "analysed_at": "2026-12-26T03:53:16Z"
+ },
+ "15f71fa5149c6196": {
+  "resume": "Des essais militaires de brouillage près d'Eielson restreignent Fairbanks et Anchorage.",
+  "tags": [
+   "GNSS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Contexte GNSS.",
+  "analysed_at": "2026-12-26T03:53:16Z"
+ },
+ "fdda787d3aa955c2": {
+  "resume": "La FAA alerte les pilotes sur des essais GPS près d'Anchorage.",
+  "tags": [
+   "GNSS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Même sujet.",
+  "doublon_de": "15f71fa5149c6196",
+  "analysed_at": "2026-12-26T03:53:16Z"
+ },
+ "9bdc63e41d965687": {
+  "resume": "TrustPoint construit une constellation de navigation en bande C résistante au brouillage.",
+  "tags": [
+   "GNSS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 15,
+  "action": "Rien",
+  "pourquoi": "Contexte GNSS.",
+  "analysed_at": "2026-12-26T03:53:16Z"
+ },
+ "611a8dffda3bc127": {
+  "resume": "Garmin lance un DME pour l'aviation générale, vendu sur l'argument des interférences GPS.",
+  "tags": [
+   "GNSS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Contexte GNSS.",
+  "analysed_at": "2026-12-26T03:53:16Z"
+ },
+ "a3df765d8997aab1": {
+  "resume": "La GPS Innovation Alliance alerte sur les risques pour les civils des essais militaires de brouillage.",
+  "tags": [
+   "GNSS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 15,
+  "action": "Rien",
+  "pourquoi": "Contexte GNSS.",
+  "analysed_at": "2026-12-26T03:53:16Z"
+ },
+ "f2afebf19a56a1c4": {
+  "resume": "Skyband lance la production de son système M100 de détection des interférences GPS.",
+  "tags": [
+   "GNSS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Même sujet.",
+  "doublon_de": "658bbb2ff716d00b",
+  "analysed_at": "2026-12-26T03:53:16Z"
+ },
+ "33444552cf945a0a": {
+  "resume": "La BBC rencontre des spécialistes qui préparent, sur une île, la guerre invisible du GPS.",
+  "tags": [
+   "GNSS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Contexte GNSS.",
+  "analysed_at": "2026-12-26T03:53:16Z"
+ },
+ "b0b7657b57bdeeba": {
+  "resume": "Le certificat de transporteur aérien de Luxaviation au Portugal est définitivement révoqué et tous ses vols au départ du Portugal sont annulés.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 25,
+  "action": "Rien",
+  "pourquoi": "Filiale portugaise d'un groupe luxembourgeois ; aspect opérationnel et financier, sans lien cyber.",
+  "doublon_de": "6ab4da07dca55fc3",
+  "analysed_at": "2026-12-26T03:53:16Z"
  }
 }

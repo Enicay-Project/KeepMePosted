@@ -908,5 +908,35 @@
     "note": "Loi NIS2 LU : relire le texte publié."
    }
   ]
+ },
+ "2026-12-26": {
+  "date": "2026-12-26",
+  "synthese": "Rattrapage d'articles sur le brouillage GNSS : jusqu'à 77 % des aéronefs ont subi des problèmes GPS au-dessus des États baltes en décembre, et le brouillage atteint les approches d'Amsterdam. L'IATA alerte sur la pression conjointe des conflits, des interférences GPS et des fausses menaces. La page du dossier 8364 sur chd.lu renvoyait « page introuvable » cette nuit : fausse alerte, la loi NIS2 est publiée.",
+  "une": [
+   {
+    "id": "c3a29576cddb2bce",
+    "note": "EPAS : relever les actions cyber et Part-IS attribuées aux États membres."
+   },
+   {
+    "id": "c48113811b947381",
+    "note": "Recommandations LU sur les cyberincidents : identifier la source et l'articulation avec IS.I.OR.230."
+   },
+   {
+    "id": "aeadc89a7aa8d7eb",
+    "note": "Brouillage balte : jusqu'à 77 % des aéronefs touchés en décembre."
+   },
+   {
+    "id": "bfd8dd52b0de4ad5",
+    "note": "IATA : panorama des menaces pour la sécurité aérienne."
+   },
+   {
+    "id": "4de1312a6e4ea174",
+    "note": "Fuites chez les compagnies low cost : message de sensibilisation possible aux entités."
+   },
+   {
+    "id": "7d3d45881b995a83",
+    "note": "Loi NIS2 LU : relire le texte publié."
+   }
+  ]
  }
 }
