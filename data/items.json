@@ -1,5 +1,53 @@
 [
  {
+  "id": "6fdc938b7267b1f1",
+  "source": "chd-8364",
+  "source_name": "Chambre des Députés – Projet de loi 8364 (transposition NIS2)",
+  "category": "Réglementation",
+  "zone": "LU",
+  "title": "Page modifiée : Chambre des Députés – Projet de loi 8364 (transposition NIS2)",
+  "link": "https://www.chd.lu/fr/dossier/8364#maj-2026-12-26",
+  "summary": "Ajouté : Chambre des Députés du Grand-Duché de Luxembourg | Cette page n'existe pas. | Säit net fonnt. | Seite nicht gefunden. | Page not found. | Contact: info@chd.lu | Error-Code : 8675833628740043109 | Page d'accueil | Homepage — Retiré : Dossiers parlementaires | Chambre des Députés du Grand-Duché de Luxembourg | Aller au contenu principal | Fermer | Recherche | Clear results | Recherc",
+  "published": "2026-12-26T03:49:44Z",
+  "collected": "2026-12-26T03:49:44Z"
+ },
+ {
+  "id": "9b78f14f65df32dd",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "GPS Spoofing: A Primer on Fake Navigation Signals - NextGen Defense",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTTdsSVQ0RmFUQ1dHb1hoSE1qdDZhWnpfWnF4WkYxLXNBb3hVNEpJVXNFT1JRZXBzUDVIbzRraHpMa29lb2ZsdzNObkJlNVZFdWVWWDNLU29aUThuTVc0ejV3QW1hcUstMy1VX2hyU0hMUGZiak93bGlpQ3VYeW45TDd3?oc=5",
+  "summary": "GPS Spoofing: A Primer on Fake Navigation Signals NextGen Defense",
+  "published": "2026-12-26T02:42:02Z",
+  "collected": "2026-12-26T03:49:44Z"
+ },
+ {
+  "id": "5c307d439dd2c277",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "‘GPS jamming in war zones’: How armies disrupt enemy navigation - WION",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNME1uMlg2UUt6S3lLUGVJcGpLMVZZLTJwUHBZMldkVklnSUVSbkYzX05oeFpuQjlabTFZY000dzZCTGhPdHU4bTNQMTFjLTAwWkl4SDhUT3d6M21UWm5pN2k2YVJTaDJGUnRQX3BOYnhabzd0OU4wWUdGYzRPcXh6UlNCQnVIS2w0NTJ6SEc1TlRZempBMkdHZGtoTl9yTWhPanVSQzAzanU?oc=5",
+  "summary": "‘GPS jamming in war zones’: How armies disrupt enemy navigation WION",
+  "published": "2026-12-25T19:22:00Z",
+  "collected": "2026-12-26T03:49:44Z"
+ },
+ {
+  "id": "5a38e124717bc235",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "In December, Up to 77% of Aircraft Had GPS Problems Over the Baltic States — AeroWiki - Мілітарний",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOakt4ZjVmTkt6OE5BWjVCaDRYRnRGMGFGaVBRd204cENBSWpabWtQQTh4Vm53TlNpSzNSOEt1eFJ2YW54VDY0VU9ZWTNyUDNIMVNtMjgtMnY1LUltLWZoMHMyM0gwMkRkXzI3NGdQRW40dC1IUXJBVjUyUnoyYUU1Q0dQTnBrWVRfYXN2b0d6UHpzeWJMU3pXc3ZSNzk4b1UzUDNXTDdSZGZnUjdJcUV4Ti1Ucw?oc=5",
+  "summary": "In December, Up to 77% of Aircraft Had GPS Problems Over the Baltic States — AeroWiki Мілітарний",
+  "published": "2026-12-25T12:16:00Z",
+  "collected": "2026-12-26T03:49:44Z"
+ },
+ {
   "id": "c576ca989acf09a0",
   "source": "gn-lu-acteurs",
   "source_name": "Google News – Acteurs aviation luxembourgeois",
@@ -274,6 +322,18 @@
   "summary": "Ajouté : Dernière mise à jour · 13.04.2026 — Retiré : Document de dépôt | Dernière mise à jour · 11.05.2026 | Auteur | Luc Frieden | Date de dépôt | 13.03.2024 | Commission | Commission des Institutions |",
   "published": "2026-12-20T03:49:18Z",
   "collected": "2026-12-20T03:49:18Z"
+ },
+ {
+  "id": "e08f6c8275911276",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "MIT Lincoln Laboratory Builds Diamond Quantum Vector Magnetometer for GPS-Free Aircraft Navigation - Avi-Go",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SNEdpbFp1V0FHX2FlaGhtOWtJMVcyd0dXbjNCaDF5UVJmMkQ5TU5ZQlZ4WVVSRjdDem5sTmozUFI4ZmV5Rk1IUFZxTmZVYUkzZ2N4cDJpa0tSR0VWMzBVbGUtVGtoVWtLTDZJWG1VUFU5TWc?oc=5",
+  "summary": "MIT Lincoln Laboratory Builds Diamond Quantum Vector Magnetometer for GPS-Free Aircraft Navigation Avi-Go",
+  "published": "2026-12-19T16:40:15Z",
+  "collected": "2026-12-26T03:49:44Z"
  },
  {
   "id": "4f2ede689370e953",
@@ -636,6 +696,18 @@
   "collected": "2026-12-18T03:49:25Z"
  },
  {
+  "id": "098d678fdc76df5c",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Open Risk Index Publishes Hourly GPS Jamming Map Built From Aircraft Navigation-Accuracy Data - Avi-Go",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jbXliU1YzRVc5TDlDWmZFSTBQZG1ucEdFMXRMYkh5UUNkMUl2Q2ZJYWtIUjBYd2JJNEpWV3pNNVNId01IODNHUnRSaHM0RDR5dkFBck9naG1CcnZ4aXJ6SzMtZzRlN2pGbTYyT3N4cERZaVk?oc=5",
+  "summary": "Open Risk Index Publishes Hourly GPS Jamming Map Built From Aircraft Navigation-Accuracy Data Avi-Go",
+  "published": "2026-12-17T09:09:29Z",
+  "collected": "2026-12-26T03:49:44Z"
+ },
+ {
   "id": "3995338f8bca7f57",
   "source": "chd-8364",
   "source_name": "Chambre des Députés – Projet de loi 8364 (transposition NIS2)",
@@ -646,6 +718,18 @@
   "summary": "Ajouté : Dernière mise à jour · 13.04.2026 — Retiré : Document de dépôt | Dernière mise à jour · 11.05.2026 | Auteur | Luc Frieden | Date de dépôt | 13.03.2024 | Commission | Commission des Institutions |",
   "published": "2026-12-17T08:45:44Z",
   "collected": "2026-12-17T08:45:44Z"
+ },
+ {
+  "id": "9aa3f9d4d1c2339c",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "NATO allies develop resilient alternative PNT technologies to counter GPS jamming and spoofing threats - Avi-Go",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ROEJSUmJpdTJwZ0pJQUtLM0tSdm5NMjdvOG1YdnlvRnRqNF9qdjgwcFhXMVYyeEJuYVVldzVDeUdWa2hVMFBTV2hjMG5HSnJ0ejRCR3Q5UWNxVzFXZkkxRk9ONkxkdUFlQzMxNlJpVEJucWM?oc=5",
+  "summary": "NATO allies develop resilient alternative PNT technologies to counter GPS jamming and spoofing threats Avi-Go",
+  "published": "2026-12-17T08:00:00Z",
+  "collected": "2026-12-26T03:49:44Z"
  },
  {
   "id": "07ef8864e3504201",
@@ -886,6 +970,30 @@
   "summary": "LOT Polish Airlines, confirmed over the weekend that hackers stole customer data after compromising a third-party supplier — the latest in a string of cyber incidents affecting the European aviation industry.",
   "published": "2026-12-14T13:15:00Z",
   "collected": "2026-12-14T17:54:32Z"
+ },
+ {
+  "id": "ab4836bcb077bf1a",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Medevac Crash That Killed Four Occurred During U.S. Military GPS-Jamming Exercise, NTSB Report Finds - The SOFX Report",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeHc1M3lFNVI5VGNxb3BQbnYyQmZHUHdXMHFXeGpqVkR0Q2NVNWIyQjd5Y2tVR0N4eGEtQVJZZlBWNG1pTm8tMTJpQjk1WmxRSUpMUFFmbUhuSlppOVhqVm1URlQxOFJVTE5mX2FXRDM1LVpteUgtbjVtdFhJZGFjMjh3X2RCbFptazhKT1hCUXdDSVFYSGR3R3pFclh1S3h4czVQOTZJa2hzSzlhR1VsOTdhTmxKQkx3S0ZYTg?oc=5",
+  "summary": "Medevac Crash That Killed Four Occurred During U.S. Military GPS-Jamming Exercise, NTSB Report Finds The SOFX Report",
+  "published": "2026-12-14T08:00:00Z",
+  "collected": "2026-12-26T03:49:44Z"
+ },
+ {
+  "id": "bfd8dd52b0de4ad5",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "IATA Warns Conflict, GPS Interference, Space Launches and Hoax Threats Are Straining Aviation Safety - Avi-Go",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBteXpYTHVyOGFISkp3bHl0MVRlMVBIaFozMFp3c1lhNXhvZjZ4cmd6RXFZM1FmVzYzR3dFMVV4YmV3d05aOTdBZDNBNW43SVo4QWU1R21Rby1tYUxhcEpXeFZ2UWoxRmt4UnFLWXprNEFxelk?oc=5",
+  "summary": "IATA Warns Conflict, GPS Interference, Space Launches and Hoax Threats Are Straining Aviation Safety Avi-Go",
+  "published": "2026-12-14T02:35:21Z",
+  "collected": "2026-12-26T03:49:44Z"
  },
  {
   "id": "c48113811b947381",
@@ -1284,6 +1392,18 @@
   "collected": "2026-12-23T03:49:29Z"
  },
  {
+  "id": "8691e7ce0c347965",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "GPS Jamming Reached Amsterdam’s Approaches. Buyers Are Starting to Pay for Backup. - SatNews Publishers",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQmZ5U1ZVZ0FyUGE1a0VkVUVLTzJSNTNKbzhtUjBqcjV0ZDVLRERzYlFpWDE4anZqRVo0SDVJVXF2MHBmYjNUeHYyR05MZFNCQTJaRnNTRXdNR3VjYWhHWWg4LVlPMHRkRURoVE9LZmkwOHV5aC12ZVlycEtCOWVtbE5UeUhJV3JnMXZUai1vUVZxMHJSdWdjYnd2TkpfcW9JNGtTR2RmRERYaUpONTdWVg?oc=5",
+  "summary": "GPS Jamming Reached Amsterdam’s Approaches. Buyers Are Starting to Pay for Backup. SatNews Publishers",
+  "published": "2026-12-10T08:00:00Z",
+  "collected": "2026-12-26T03:49:44Z"
+ },
+ {
   "id": "a5204f37d8c1f497",
   "source": "gn-supply",
   "source_name": "Google News – Fournisseurs critiques de l'aviation",
@@ -1416,6 +1536,18 @@
   "collected": "2026-12-22T09:25:25Z"
  },
  {
+  "id": "9748669d7efb18e4",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Solent Branch: How to get lost safely: flight tests for GNSS jamming and spoofing - Royal Aeronautical Society",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZnNTOTROZkVETk0wLW8xYjNuLUdJeGM3bWFhU1p4U2JCODU4VmdjaWYtd05hRkVYbS04T0ZqaWJFeTM1bl9zVUM0U0kycXdOMC1ZclE2ZzVnWWRsc1NfbWhWdzdVcGI3dlFwcjVuVFhzd1dMSkFLQTJpM21WeXctTElkNDNwSmI5YnVRblhvZjBlVmtweEtyU3hWalR1SEtrNVk3X3NfblpyTTBXY21kZDhZM2x5d2U3YWh0eFhrNk5kdw?oc=5",
+  "summary": "Solent Branch: How to get lost safely: flight tests for GNSS jamming and spoofing Royal Aeronautical Society",
+  "published": "2026-12-09T08:00:00Z",
+  "collected": "2026-12-26T03:49:44Z"
+ },
+ {
   "id": "245913c4171962a2",
   "source": "gn-supply",
   "source_name": "Google News – Fournisseurs critiques de l'aviation",
@@ -1462,6 +1594,18 @@
   "summary": "How GPS Works: Atomic Clocks, Einstein and the Jamming Threat MiGFlug",
   "published": "2026-12-08T10:19:10Z",
   "collected": "2026-12-08T13:36:04Z"
+ },
+ {
+  "id": "926ebe89e0fc3f50",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Science Satellite Surveillance: Exposing GPS Jamming in the World’s Hotspots - Inside GNSS",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb25peXExSTJ6bjlVNkh6SHBlbkhGSDFEa0NPbW5OaGk1U1RlaENjNWpqUmN6b1JRY2RBci0yYldtZDBTN0h5a1FFRDQxYlJBLXZ0WFVpSi1ZQTZuMW1vTHBweHdrMGlNalRlcE80dFM0LWpnOWlwNWRCYXNWc0lSRGc0ZUlidkRzZWZKVzdRcG1jaFpLM2Zya0E4VlB3WjQ?oc=5",
+  "summary": "Science Satellite Surveillance: Exposing GPS Jamming in the World’s Hotspots Inside GNSS",
+  "published": "2026-12-08T08:00:00Z",
+  "collected": "2026-12-26T03:49:44Z"
  },
  {
   "id": "5bfb35be3f0bdd99",
@@ -1536,6 +1680,18 @@
   "collected": "2026-12-07T11:57:45Z"
  },
  {
+  "id": "15f71fa5149c6196",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Military GPS Jamming Tests Near Eielson Add to Restrictions at Fairbanks, Anchorage's Backup Airport - Avi-Go",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZT3NYQXRISXhHSlBWaHVMRl8ySXVYTXJBQXFWdEtkVGNqMHRrU01XSWE2ZFlmU18tMlljaWNlRUhBOUJOZmRtTjk5enZEeklOZUZFNHppTXBuV18wVGxSbkNPTGw5X0dvZzBpbjRybEF1OGc?oc=5",
+  "summary": "Military GPS Jamming Tests Near Eielson Add to Restrictions at Fairbanks, Anchorage's Backup Airport Avi-Go",
+  "published": "2026-12-07T04:46:36Z",
+  "collected": "2026-12-26T03:49:44Z"
+ },
+ {
   "id": "9a0114b0688db091",
   "source": "gn-lu-acteurs",
   "source_name": "Google News – Acteurs aviation luxembourgeois",
@@ -1594,6 +1750,18 @@
   "summary": "EASA Ranking Names Ankara, Yangon, Emirates, Lahore and Bucuresti FIRs Among Most Affected by GNSS Interference Avi-Go",
   "published": "2026-12-05T08:00:00Z",
   "collected": "2026-12-19T03:49:24Z"
+ },
+ {
+  "id": "9bdc63e41d965687",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "TrustPoint Builds C-Band Navigation Satellite Constellation to Resist GPS Jamming and Spoofing - Avi-Go",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfOXVNbkpBb1l0UGQ4bkY3Y0hKU3A5dnE5STZxMXpyLWYxSmZCMDU2OUdYRXhzZW5pUXdFUkk3NG84a0ViVEhwQ2dFNlR0LVNBT2hqT0F0OHItQV9rY05UVmdaRVVuMmdCMEh0b1NDck95MXM?oc=5",
+  "summary": "TrustPoint Builds C-Band Navigation Satellite Constellation to Resist GPS Jamming and Spoofing Avi-Go",
+  "published": "2026-12-05T08:00:00Z",
+  "collected": "2026-12-26T03:49:44Z"
  },
  {
   "id": "677c3b0147026ac2",
@@ -1810,6 +1978,30 @@
   "summary": "506 kilogrammes de cocaïne remplacés par du sable au Findel: dans les coulisses de l’opération «Umbria Virgule.lu",
   "published": "2026-12-01T11:56:00Z",
   "collected": "2026-12-01T19:47:47Z"
+ },
+ {
+  "id": "611a8dffda3bc127",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Garmin's new GA panel DME costs $9,000. GPS interference is the pitch - GlobalAir.com",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRDRucWJFdWowMzNsUUx4OTZsMGxvTmpYTk0wdlc1T1l0VjRPbk5HQkFDU0YzbmNBcnFFU2QtTDJQZmRTam5fdXMzQ25xUUY3MWNRYktTbS1kOWtEamtlb1JGMjhHTFNDSGQ2VmVXTHhMNjhaTy1xQ042SnlJZXI5c2lIVUZ1bmZvdTBtQWRPckFWYWNGdS12RHpsOEE0Qm91N3FvajhWOXhDZw?oc=5",
+  "summary": "Garmin's new GA panel DME costs $9,000. GPS interference is the pitch GlobalAir.com",
+  "published": "2026-12-01T08:00:00Z",
+  "collected": "2026-12-26T03:49:44Z"
+ },
+ {
+  "id": "39a18e04e8ec743b",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "GPS Interference Map Shows Belarus, Latvia and Estonia With Degraded GPS Across 100% of Observed Airspace - Avi-Go",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZNl9seWtWUkJzV1ZYanZvWHFHVE0tNGg2c0E0Zkt1dkNLdmhId3VXUTlkVDBXdlBhYUNYTnhiVzFJcVVoVG41WU85ZkhzV0x0UUh6eTNSQzdoT0hsbzl2LW8yWkh5WkwyVmxGaTRmdHRYVGc?oc=5",
+  "summary": "GPS Interference Map Shows Belarus, Latvia and Estonia With Degraded GPS Across 100% of Observed Airspace Avi-Go",
+  "published": "2026-12-01T08:00:00Z",
+  "collected": "2026-12-26T03:49:44Z"
  },
  {
   "id": "0e07dc3066477d80",
@@ -5004,6 +5196,18 @@
   "collected": "2026-12-21T09:28:31Z"
  },
  {
+  "id": "a3df765d8997aab1",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Director of GPS Innovation Alliance warns of risks to civilians from military testing of jamming and spoofing technologies - DefenseScoop",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMndwYmNYZGhmdk1iSzJWXzAxRFprZWZSdVR1cGZMcFdQM0pBeW9HRkpnLXpIbUdEazZscnpkQy1SV0M3czJSNVJDQVUwRllmTzIyQzM2NnduaTQ2ZHdULTNaTDFKR2dQblpVZmZ3UTVXeGgzMklqYTNpREo4SHRMc2pWRFpmVDRwT01ZOHQ1SkpDMFk?oc=5",
+  "summary": "Director of GPS Innovation Alliance warns of risks to civilians from military testing of jamming and spoofing technologies DefenseScoop",
+  "published": "2026-11-06T08:00:00Z",
+  "collected": "2026-12-26T03:49:44Z"
+ },
+ {
   "id": "faec82d428f4a0bd",
   "source": "gn-gnss",
   "source_name": "Google News – Brouillage et spoofing GNSS",
@@ -5110,6 +5314,18 @@
   "summary": "IT service provider Amadeus confirms data leak in booking information from several international airlines Aviation.Direct",
   "published": "2026-11-05T08:00:00Z",
   "collected": "2026-12-05T11:03:54Z"
+ },
+ {
+  "id": "fdda787d3aa955c2",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "FAA Alerts Pilots To Anchorage GPS Testing - General Aviation News",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRm1LS3BjMHdzNVl0SDRuOWRuTDhRcmI3c1gxeDBESGNLZEVNQWs4R2dhZzU3amxTYkZ4THp6NWFmclFNREhKN0NSeVJQM0V3VUlmLTk4aS1Cc3JPclktSEx6UkJWZkZteE9tblQwemI2Z191TzZ5NVFTOFk1RHAwSkEwdVpnUXB5U19zMkdxQQ?oc=5",
+  "summary": "FAA Alerts Pilots To Anchorage GPS Testing General Aviation News",
+  "published": "2026-11-05T08:00:00Z",
+  "collected": "2026-12-26T03:49:44Z"
  },
  {
   "id": "c109dd77d176f5eb",
@@ -6960,6 +7176,18 @@
   "collected": "2026-11-24T03:47:48Z"
  },
  {
+  "id": "f2afebf19a56a1c4",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Skyband begins production of M100 avionics system for GPS interference detection - Military Aerospace",
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQd3pWR2w3eE9jbk1FdE9kcjBQT3E1LXlrRE90cWlERUZOX1VXbnlZVlRsaVhGZ3d5aWlJTmE5eElLQmZmaVEzZjA1QkpvMVROejVxQ2UzRW9yRi1IMFNJR0lsNlI3MlZGTWN1LWdYQTdadHlsSE4yU3hfSV9RbFRJWi05NUxaWUVacWs5M2xVYTRXemxuRUlVZjZpdTN0LTA4aGd0VllNQURObWJ2UjZkWGhrLVN4NXFEOGdVdWRFZ0dWbjlYR0s2dHBYR2NwbkltQ1oteWNjUElNMHFnbUh0SWY4OA?oc=5",
+  "summary": "Skyband begins production of M100 avionics system for GPS interference detection Military Aerospace",
+  "published": "2026-10-14T07:00:00Z",
+  "collected": "2026-12-26T03:49:44Z"
+ },
+ {
   "id": "fc77d9cf865a2492",
   "source": "gn-lu-acteurs",
   "source_name": "Google News – Acteurs aviation luxembourgeois",
@@ -6994,6 +7222,18 @@
   "summary": "Security vulnerability in flight booking system heise online",
   "published": "2026-10-13T07:00:00Z",
   "collected": "2026-11-29T03:48:08Z"
+ },
+ {
+  "id": "42139e1d1425506e",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "GPS jamming over Europe is disrupting satellites in space - Tech Xplore",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNXliUUVOUVdNYkhBazREeXdUTXRXbjNLRGhETUZPUXp5N0hGd1NfbTFnUlZiQUYxM0I2SmZHaWo3bUJ0c1lfX2dOSU5KeEtsVHVHX29uY1pZQmItWm9HaHBGRHBPcTcwbnRUcF9sdkJOQWU4Y3hnRThhdVU2Zi1hTFpEd1pKdw?oc=5",
+  "summary": "GPS jamming over Europe is disrupting satellites in space Tech Xplore",
+  "published": "2026-10-13T07:00:00Z",
+  "collected": "2026-12-26T03:49:44Z"
  },
  {
   "id": "09dc4bf3e9457d0b",
@@ -7320,6 +7560,18 @@
   "collected": "2026-12-20T03:49:18Z"
  },
  {
+  "id": "bf6e44c8daf64763",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Finnair adapts pilot training for daily GPS interference in Baltic - Reuters",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSmw2RkpnbVBGYUlaVnQ2OU1OSmZqczc3U0kzd0dfNnZEbVktYUwzZHBwTGJIZ2xUazFreXZscHMyQXItQXVqczQyS1ZCTGJmSmhBU2FvUENJMTB3ZmNOalQ4RnJ6bUNxQ2JDX3RSM05NZHY1OGMyMW9XSkNnbld3dV94NmQ2Zy1pTVdPWDMxLWhDUjl5ajhwSHVrRUR0c3RLWHhZaUlaVjM3TXF6ME9mZzMwZVlVZXpBMWF2alJQRQ?oc=5",
+  "summary": "Finnair adapts pilot training for daily GPS interference in Baltic Reuters",
+  "published": "2026-09-24T07:00:00Z",
+  "collected": "2026-12-26T03:49:44Z"
+ },
+ {
   "id": "c2106e1ea55dbd53",
   "source": "gn-gnss",
   "source_name": "Google News – Brouillage et spoofing GNSS",
@@ -7354,6 +7606,18 @@
   "summary": "Darrel Myers: «La meilleure protection consiste à ne pas laisser les drones non autorisés s’approcher des aéroports» Virgule.lu",
   "published": "2026-09-23T07:00:00Z",
   "collected": "2026-12-17T08:45:44Z"
+ },
+ {
+  "id": "b0b7657b57bdeeba",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Certificat de transporteur aérien (AOC) de Luxaviation au Portugal définitivement révoqué, tous les vols au départ du Portugal annulés - Avi-Go",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SSGY2M2Jsc09FbzhPa09MbWI5R3BPU0trYlJtNXRjNTBEeHUtNFBZWktDeWQ3TWN2NHF2cW9sUzBDcHEtUC01Sno3MGRrVDNnZ2JyMVN4UnJoSjQ5TGlxaS1pdlB2RTZQSXl0VnVTc0h6Zmg5YWdkdkRYQ2pMUQ?oc=5",
+  "summary": "Certificat de transporteur aérien (AOC) de Luxaviation au Portugal définitivement révoqué, tous les vols au départ du Portugal annulés Avi-Go",
+  "published": "2026-09-23T07:00:00Z",
+  "collected": "2026-12-26T03:49:44Z"
  },
  {
   "id": "ab52fe1f058b724c",
@@ -7930,6 +8194,18 @@
   "summary": "EASA And Aviation Are Late To The AI Game, Guillermet Says Aviation Week",
   "published": "2026-09-09T07:00:00Z",
   "collected": "2026-11-30T03:48:14Z"
+ },
+ {
+  "id": "33444552cf945a0a",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "On a remote island, these GPS hackers are preparing for an invisible war - BBC",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYi1DRFNjQ2pIek1zS0prSTlzcHcydS11aEpjdGFjSVkxMm14ZDdKd3FuY2M3blNNdm5vZEdkSUx5SDhDVFcxQ1R2T29ZeExNUFI1d3RxdVlGeTZuUDQ4Z2ZsMklLc1dUZDZoOHl5RGFQOHJOTWxkTVhiaTNDcnByZFRnc3hvWTZVZFYyWFh2UkltbWlUUXM3N0xzRlFQbXhaRUE?oc=5",
+  "summary": "On a remote island, these GPS hackers are preparing for an invisible war BBC",
+  "published": "2026-09-09T07:00:00Z",
+  "collected": "2026-12-26T03:49:44Z"
  },
  {
   "id": "1f746362e836433f",
