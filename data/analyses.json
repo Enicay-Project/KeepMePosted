@@ -10491,8 +10491,7 @@
   "score": 55,
   "action": "Lire",
   "pourquoi": "Leurrage massif sur des vols européens ; les exploitants luxembourgeois desservant le Royaume-Uni sont exposés aux mêmes zones. Vérifier que le risque GNSS figure dans leur analyse Part-IS. L'attribution reste celle de la presse.",
-  "doublon_de": "68275eff14fb248a",
-  "analysed_at": "2026-12-27T03:51:50Z"
+  "analysed_at": "2026-12-27T03:51:57Z"
  },
  "aea5d15dd58e4fa2": {
   "resume": "Le Hindustan Times reprend l'information : plus de 2 000 vols britanniques leurrés.",
@@ -10506,7 +10505,7 @@
   "action": "Rien",
   "pourquoi": "Même information.",
   "doublon_de": "cc9e552291346cb8",
-  "analysed_at": "2026-12-27T03:51:50Z"
+  "analysed_at": "2026-12-27T03:51:57Z"
  },
  "f8c62d2de975e373": {
   "resume": "Nacionale détaille les 2 355 cas de leurrage sur des vols britanniques et leurs conséquences pour les passagers.",
@@ -10520,7 +10519,7 @@
   "action": "Rien",
   "pourquoi": "Même information.",
   "doublon_de": "cc9e552291346cb8",
-  "analysed_at": "2026-12-27T03:51:50Z"
+  "analysed_at": "2026-12-27T03:51:57Z"
  },
  "a509b5fbade85cdf": {
   "resume": "The Economic Times explique le leurrage à partir des quelque 2 000 vols britanniques touchés.",
@@ -10534,7 +10533,7 @@
   "action": "Rien",
   "pourquoi": "Même information.",
   "doublon_de": "cc9e552291346cb8",
-  "analysed_at": "2026-12-27T03:51:50Z"
+  "analysed_at": "2026-12-27T03:51:57Z"
  },
  "83d04621a7cb5324": {
   "resume": "À Dubaï, les nouveaux pilotes apprennent à naviguer malgré le brouillage GPS lié au conflit régional.",
@@ -10547,7 +10546,7 @@
   "score": 20,
   "action": "Rien",
   "pourquoi": "Contexte hors Europe.",
-  "analysed_at": "2026-12-27T03:51:50Z"
+  "analysed_at": "2026-12-27T03:51:57Z"
  },
  "95d4124d18ee9d3a": {
   "resume": "Le GAO relève que la FAA ne dispose pas d'une détection en temps réel du leurrage et du brouillage visant les communications des aéronefs.",
@@ -10560,6 +10559,6 @@
   "score": 30,
   "action": "Rien",
   "pourquoi": "Constat américain, utile comme point de comparaison pour la supervision.",
-  "analysed_at": "2026-12-27T03:51:50Z"
+  "analysed_at": "2026-12-27T03:51:57Z"
  }
 }
