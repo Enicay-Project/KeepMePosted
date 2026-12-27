@@ -938,5 +938,31 @@
     "note": "Loi NIS2 LU : relire le texte publié."
    }
   ]
+ },
+ "2026-12-27": {
+  "date": "2026-12-27",
+  "synthese": "Selon le Telegraph, plus de 2 000 vols de compagnies britanniques ont reçu de faux signaux GPS lors d'une campagne attribuée à la Russie par la presse. Les exploitants luxembourgeois desservant les mêmes zones sont exposés : il faut vérifier que le risque GNSS figure dans leur analyse Part-IS. La page de la Chambre sur le dossier 8364 est de nouveau accessible.",
+  "une": [
+   {
+    "id": "cc9e552291346cb8",
+    "note": "Leurrage de plus de 2 000 vols britanniques : vérifier la prise en compte du risque GNSS chez les exploitants."
+   },
+   {
+    "id": "c3a29576cddb2bce",
+    "note": "EPAS : relever les actions cyber et Part-IS attribuées aux États membres."
+   },
+   {
+    "id": "c48113811b947381",
+    "note": "Recommandations LU sur les cyberincidents : identifier la source et l'articulation avec IS.I.OR.230."
+   },
+   {
+    "id": "aeadc89a7aa8d7eb",
+    "note": "Brouillage balte : jusqu'à 77 % des aéronefs touchés en décembre."
+   },
+   {
+    "id": "7d3d45881b995a83",
+    "note": "Loi NIS2 LU : relire le texte publié."
+   }
+  ]
  }
 }
