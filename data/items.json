@@ -1,5 +1,29 @@
 [
  {
+  "id": "fafb7c8863c0d272",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Luxembourg. Le wifi bientôt disponible dans les avions Luxair ? - Le Republicain Lorrain",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX001bXFESTh6Ti1ic1ZaRzZwTE13X2pBUU1Jc2NtcU85S0pYek9abnhSQ2xSTS16ZUFpOHJsR2gtNV9KNVdwZzZEekV0dXhad3NNV05iMWtUTG5RUFVDOHVXd2Q1T21CRFJxYlZGaWRzakJNc0FHTWRMbDA2cnh1ZWtJaERjRDFpOU1teG9rQlNjdmptc05sXzNPeGFRUXhRSEZFdml3?oc=5",
+  "summary": "Luxembourg. Le wifi bientôt disponible dans les avions Luxair ? Le Republicain Lorrain",
+  "published": "2026-12-28T06:17:26Z",
+  "collected": "2026-12-28T10:11:48Z"
+ },
+ {
+  "id": "7e56be16e13700a4",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Britain's six largest airlines logged 2,355 GPS spoofing incidents in 12 months, with Russia suspected - Avi-Go",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DX05HdHFxS25Vd25YMUk2Z2E0bkIzU1l6VjdPS3R6bVBibmJpSUc0RjB0d2QwNmVseTNRNExwRmJDZ214bWozSHJyZThOc2w0aXZPVmw2QzlidC0zYXIwQUJuemVtUk1nelpOMVNtSkU5Rmc?oc=5",
+  "summary": "Britain's six largest airlines logged 2,355 GPS spoofing incidents in 12 months, with Russia suspected Avi-Go",
+  "published": "2026-12-28T04:50:45Z",
+  "collected": "2026-12-28T10:11:48Z"
+ },
+ {
   "id": "9507b2d2c64a6e4e",
   "source": "gn-gnss",
   "source_name": "Google News – Brouillage et spoofing GNSS",
@@ -58,6 +82,18 @@
   "summary": "More than 2,300 GPS spoofing incidents affect British airlines amid suspected Russian interference Aviation24.be",
   "published": "2026-12-27T21:12:15Z",
   "collected": "2026-12-28T03:49:18Z"
+ },
+ {
+  "id": "7935f4f66f1f9e9b",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "U.K. Airliners Hit by Over 2,000 GPS Spoofing Cases, Russia Suspected - Seoul Economic Daily",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQamJQTTNTS3ItczNCbkxpUERBS0RyeGdnUG41R3FjMmFFelh0ekZtMEZZSk0td0RiOWt6UDJtVkIzaHFPN0U4cUFsOFlZay0tdHlfRG9ZT1oybW9KV0FiZnBscHQ2Q1FCek5Mc3J1dFZ0dUNHUjU1UDY5ZEVhaUlsVFdTaGxLcEM2WEJOVE41MWx5eUladlhodmY0WQ?oc=5",
+  "summary": "U.K. Airliners Hit by Over 2,000 GPS Spoofing Cases, Russia Suspected Seoul Economic Daily",
+  "published": "2026-12-27T20:45:19Z",
+  "collected": "2026-12-28T10:11:48Z"
  },
  {
   "id": "79771465462ea8b0",
@@ -228,6 +264,30 @@
   "collected": "2026-12-28T03:49:18Z"
  },
  {
+  "id": "acd30f213428cfd9",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Thousands of British flights hit by GPS hacks in 'Russian attacks' as pilots get wrong location or altitude - The Mirror",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZGk4eTg1OTlDWFJPSFBIaFloLU1WSElsTWExcVdxZFlhbEVqaHZULUVjZ0M0M25KWm1YTmtMbGZNdHBPVTgzY3I0d0dTLS1oS0phU2hRSVhiaV9URWNOU2xzMXVYaThvUzJ0bURhUmRkSnZWT2U3S3pveDFsYXdxQk02blF3SENKRlNn0gGQAUFVX3lxTE9LZ0J3ZV9oaHppUmxzTjlLaW5ySGx0ZGlBS2RacVJTcDRFTmVkc21USDhWZ1NUc3piSEx3djFRY2R2d3dSejNJenI4M010b1drREFKcDNaajJCbzdZYWE5Z2RfZkJIZHgwMU94WVQydmt1VDBQNzNPV3BveXFUclc0STg4Ui1FTjZZNnhxSHhFRg?oc=5",
+  "summary": "Thousands of British flights hit by GPS hacks in 'Russian attacks' as pilots get wrong location or altitude The Mirror",
+  "published": "2026-12-27T10:03:09Z",
+  "collected": "2026-12-28T10:11:48Z"
+ },
+ {
+  "id": "fb67fb2944adb46d",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Thousands of British flights 'hit by GPS hacks' in suspected Russian spoof attacks - AOL.com",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNTlVZTg0WHNNRnV1SFlpNThra25fZVR2SnBubnVoQm02NFRjYWczYVFZVERyYTZaV1M5a2VXOUpUZktOeGQ3S2hpY3c0VkFyUnVGZHhLMC1YUXhFNlJOX2tMRm1jOWtSTEFIRkNPc25lTkxXRXhCS1JlR3NoMkxhNm41cw?oc=5",
+  "summary": "Thousands of British flights 'hit by GPS hacks' in suspected Russian spoof attacks AOL.com",
+  "published": "2026-12-27T10:01:15Z",
+  "collected": "2026-12-28T10:11:48Z"
+ },
+ {
   "id": "b5a454f3bddea52e",
   "source": "gn-gnss",
   "source_name": "Google News – Brouillage et spoofing GNSS",
@@ -286,6 +346,18 @@
   "summary": "Russia hacked 2,000 Brit flights with fake GPS locations in 'reckless' attacks The Sun",
   "published": "2026-12-27T08:41:00Z",
   "collected": "2026-12-28T03:49:18Z"
+ },
+ {
+  "id": "faca88809cbf3fe6",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Russia suspected of chilling GPS hack on 2,355 UK flights - 6 major airlines 'affected' - AOL.ca",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPX01la1dKSVUwalJ1bEI5NUE0a2NiRUdoSUR5OHFHWEJaMzZpcVg3bHd0bmp6UDZDU3FDeDdZNEZFNlFVYl9KQjI1c1IyTm0yVGRremxnMmV0dDVfYXFheFNGdDd4UmJDdkwydzJoT1J3Nkl4dm9hNGdXMkpheHJpLXB5UQ?oc=5",
+  "summary": "Russia suspected of chilling GPS hack on 2,355 UK flights - 6 major airlines 'affected' AOL.ca",
+  "published": "2026-12-27T08:05:24Z",
+  "collected": "2026-12-28T10:11:48Z"
  },
  {
   "id": "8cec7db4c55f9874",
@@ -8914,17 +8986,5 @@
   "summary": "En raison de la guerre en Iran: Luxair suspend ses vols prévus vers Abou Dabi et Dubaï RTL Lëtzebuerg",
   "published": "2026-08-31T07:00:00Z",
   "collected": "2026-12-08T13:36:04Z"
- },
- {
-  "id": "2af8f0e654789afe",
-  "source": "gn-lu-acteurs",
-  "source_name": "Google News – Acteurs aviation luxembourgeois",
-  "category": "Acteurs",
-  "zone": "LU",
-  "title": "Luxair modernise sa flotte : après les Embraer E2, deux premiers Boeing 737 MAX-8 livrés au Findel - Air Journal",
-  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNktVbDBQVC1tQ1I4VVIzQ0hXckJyX0FOTGJMMHZZVld6YndJTVo3QjhLVDFMMkpPMng5VGZKOXg1VkpQR29Neld2ZE1DSktLZERlQjM2X0VMSk11aVZiM1h0Nm56OWtuampGNGY3NFlFeHdvcnkxcDlzZzVSU0xhRlRBYjd0TGlFUVVoRXpLRFFhRk82TlRJSDNOWkNDR3E3T2FNR25PNWxCblBzVG00TGNHRkM5R1Y4V1k5VzBVZDFRZ1NjTXg5YmwzdzhPRmt5cjNZcFhMUFk4Ukx4ZGNV?oc=5",
-  "summary": "Luxair modernise sa flotte : après les Embraer E2, deux premiers Boeing 737 MAX-8 livrés au Findel Air Journal",
-  "published": "2026-08-30T07:00:00Z",
-  "collected": "2026-11-27T03:47:50Z"
  }
 ]
