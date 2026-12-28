@@ -964,5 +964,31 @@
     "note": "Loi NIS2 LU : relire le texte publié."
    }
   ]
+ },
+ "2026-12-28": {
+  "date": "2026-12-28",
+  "synthese": "Le leurrage GPS de 2 355 vols de six compagnies britanniques, soupçonné d'origine russe, est repris par toute la presse internationale ; aucune confirmation officielle à ce stade. EUalive signale aussi une hausse du leurrage dans les Balkans. Pour les exploitants luxembourgeois, c'est l'occasion de vérifier que le risque GNSS figure dans leur analyse de risques Part-IS.",
+  "une": [
+   {
+    "id": "cc9e552291346cb8",
+    "note": "Leurrage de 2 355 vols britanniques : vérifier la prise en compte du risque GNSS chez les exploitants."
+   },
+   {
+    "id": "9507b2d2c64a6e4e",
+    "note": "Leurrage en hausse dans les Balkans."
+   },
+   {
+    "id": "c3a29576cddb2bce",
+    "note": "EPAS : relever les actions cyber et Part-IS attribuées aux États membres."
+   },
+   {
+    "id": "c48113811b947381",
+    "note": "Recommandations LU sur les cyberincidents : identifier la source et l'articulation avec IS.I.OR.230."
+   },
+   {
+    "id": "7d3d45881b995a83",
+    "note": "Loi NIS2 LU : relire le texte publié."
+   }
+  ]
  }
 }

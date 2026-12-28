@@ -10560,5 +10560,450 @@
   "action": "Rien",
   "pourquoi": "Constat américain, utile comme point de comparaison pour la supervision.",
   "analysed_at": "2026-12-27T03:51:57Z"
+ },
+ "9507b2d2c64a6e4e": {
+  "resume": "EUalive signale une forte hausse du leurrage GPS visant les vols commerciaux dans les Balkans.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 45,
+  "action": "Suivre",
+  "pourquoi": "Le leurrage s'étend à de nouvelles régions européennes survolées par les exploitants luxembourgeois.",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "118ad118eeb97910": {
+  "resume": "Reprise : Thousands of British flights hit by GPS hacks in suspected Russian cyber attacks.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information que le Telegraph (2 355 cas de leurrage sur des vols britanniques).",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "50eeeff301b2f7b9": {
+  "resume": "Reprise : Russian electronic warfare systems are suspected of spoofing the GPS signals of thousands of passenger flights operated by British companies.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information que le Telegraph (2 355 cas de leurrage sur des vols britanniques).",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "ef626abc77c1b318": {
+  "resume": "Reprise : Russian GPS spoofing impacts thousands of British airline flights.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information que le Telegraph (2 355 cas de leurrage sur des vols britanniques).",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "5b51729cac844760": {
+  "resume": "Reprise : More than 2,300 GPS spoofing incidents affect British airlines amid suspected Russian interference.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information que le Telegraph (2 355 cas de leurrage sur des vols britanniques).",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "79771465462ea8b0": {
+  "resume": "Security Affairs relaie les 2 355 incidents de leurrage GPS sur des vols britanniques soupçonnés d'origine russe.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 45,
+  "action": "Rien",
+  "pourquoi": "Même information, vue sécurité.",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "305f7a7768f04ec9": {
+  "resume": "Reprise : UK airlines log 2,355 GPS spoofing incidents in a year.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information que le Telegraph (2 355 cas de leurrage sur des vols britanniques).",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "9eb4731ae9cf6574": {
+  "resume": "Reprise : GPS Spoofing: British Airlines Log 2,355 Incidents in Past Year.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information que le Telegraph (2 355 cas de leurrage sur des vols britanniques).",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "ed6e42fd8eb9e17d": {
+  "resume": "Reprise : Thousands of British flights hit by GPS hacks in suspected Russian cyber attacks.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information que le Telegraph (2 355 cas de leurrage sur des vols britanniques).",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "13c8034bc22ca838": {
+  "resume": "Reprise : Flight GPS: Russia Suspected After 2,355 Spoofing Incidents Hit British Airlines, Raising Safety Fears.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information que le Telegraph (2 355 cas de leurrage sur des vols britanniques).",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "b2839c99fcaede90": {
+  "resume": "Reprise : Russia suspected of GPS spoofing attacks affecting 2,355 flights operated by six British airlines.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information que le Telegraph (2 355 cas de leurrage sur des vols britanniques).",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "2b582ef6e7aefe57": {
+  "resume": "Reprise : More than 2,000 British flights faced GPS spoofing this year.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information que le Telegraph (2 355 cas de leurrage sur des vols britanniques).",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "b9108e92a081b660": {
+  "resume": "Reprise : \"Over 2,000 UK Flights Affected by GPS Signal Spoofing Suspected to Originate From Russia\".",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information que le Telegraph (2 355 cas de leurrage sur des vols britanniques).",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "dd430fd341835ee0": {
+  "resume": "Un avion volant près de la Bulgarie affichait une position en Crimée ; Spotmedia évoque des milliers de vols touchés par des interférences attribuées à la Russie.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même sujet que le leurrage dans les Balkans.",
+  "doublon_de": "9507b2d2c64a6e4e",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "40fad25ad5603d2a": {
+  "resume": "Reprise : Russia suspected of hacking 2,355 British flights with fake GPS signals.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information que le Telegraph (2 355 cas de leurrage sur des vols britanniques).",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "403aa9cd879f0875": {
+  "resume": "Reprise : Russia accused of disrupting thousands of flights with fake GPS locations: report.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information que le Telegraph (2 355 cas de leurrage sur des vols britanniques).",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "a9d19b692d290cb5": {
+  "resume": "Reprise : Putin accused of ‘reckless’ interference into thousands of flights.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information que le Telegraph (2 355 cas de leurrage sur des vols britanniques).",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "db78ef8692009241": {
+  "resume": "Reprise : British flights hit by suspected Russian GPS spoofing attacks.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information que le Telegraph (2 355 cas de leurrage sur des vols britanniques).",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "92e356adf9cbd02a": {
+  "resume": "Reprise : Russia ‘hacked thousands of flights with false GPS locations’.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information que le Telegraph (2 355 cas de leurrage sur des vols britanniques).",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "b5a454f3bddea52e": {
+  "resume": "Reprise : Russia Suspected of GPS Spoofing on 2355 British Flights.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information que le Telegraph (2 355 cas de leurrage sur des vols britanniques).",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "e486146553c5c01c": {
+  "resume": "Luxair prévoit 20 millions d'euros de pertes en 2026 malgré un record de passagers.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Situation financière.",
+  "doublon_de": "a5e757e864e405f9",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "e21ef5a002580db5": {
+  "resume": "Reprise : More than 2,300 British flights hit by fake GPS signals amid suspected Russian interference.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information que le Telegraph (2 355 cas de leurrage sur des vols britanniques).",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "c028f7f878981521": {
+  "resume": "Reprise : Russia hacked 2,000 British flights and sent fake GPS locations in ‘reckless’ spoofing attacks.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information que le Telegraph (2 355 cas de leurrage sur des vols britanniques).",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "fc2636bb9c6ae1a9": {
+  "resume": "Reprise : Russia hacked 2,000 Brit flights with fake GPS locations in 'reckless' attacks.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information que le Telegraph (2 355 cas de leurrage sur des vols britanniques).",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "8cec7db4c55f9874": {
+  "resume": "Reprise : Russia suspected of chilling GPS hack on 2,355 UK flights - 6 major airlines 'affected'.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information que le Telegraph (2 355 cas de leurrage sur des vols britanniques).",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "27b15236f4978ec5": {
+  "resume": "Reprise : British airlines log 2,355 GPS spoofing incidents as Russia suspicions grow.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information que le Telegraph (2 355 cas de leurrage sur des vols britanniques).",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "7aff4493756bfb56": {
+  "resume": "Reprise : Russia suspected of GPS spoofing on planes.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information que le Telegraph (2 355 cas de leurrage sur des vols britanniques).",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "45af9a52f1cc04b8": {
+  "resume": "Reprise : Why thousands of British flights are receiving false GPS signals.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information que le Telegraph (2 355 cas de leurrage sur des vols britanniques).",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "129d0a451e6942d7": {
+  "resume": "Reprise : What we know about false GPS signals hitting British airline flights.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information que le Telegraph (2 355 cas de leurrage sur des vols britanniques).",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "26a4d4bbed0a7a95": {
+  "resume": "Reprise : Russia suspected of GPS spoofing on over 2,300 British Airline flights, raising aviation safety concerns.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information que le Telegraph (2 355 cas de leurrage sur des vols britanniques).",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "7cbee6ab5b49e1bb": {
+  "resume": "Vidéo évoquant un problème sur les Airbus A300 et A310, sans précision.",
+  "tags": [
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 5,
+  "action": "Rien",
+  "pourquoi": "Navigabilité, source peu fiable.",
+  "analysed_at": "2026-12-28T03:51:56Z"
+ },
+ "126369e1380931a8": {
+  "resume": "Reprise : Suspected Russian GPS hacking hits thousands of UK commercial flights: Report.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information que le Telegraph (2 355 cas de leurrage sur des vols britanniques).",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-28T03:51:56Z"
  }
 }
