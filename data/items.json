@@ -1,5 +1,17 @@
 [
  {
+  "id": "e2faf64273feff68",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Russia Suspected of GPS Spoofing on More Than 2,300 British Flights in a Year - The Telegraph - Мілітарний",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY0JsQzlac1drNFk0ZWduelVFV2tzNHRpUGk1TkVOdjhSaThkeXJLYXRDR2xEbi10VG1nQi1tOGxnR3lMRUhXb1JtTHhvaHQyeFV6dmRQRXl1bVRiSHpIanU3dmM5dmJKUVVicjVVNTlTS2tkbG45RDA1cHZnVWRJX3VEM2toR0VyTDZtYWszSE5kYjROTHhaRUNHYl9UZ01uVTVYaVdoWXV3MXJTVW5XQ3NOSVZwUHZLZFRGc2lKVQ?oc=5",
+  "summary": "Russia Suspected of GPS Spoofing on More Than 2,300 British Flights in a Year - The Telegraph Мілітарний",
+  "published": "2026-12-29T07:33:32Z",
+  "collected": "2026-12-29T09:54:18Z"
+ },
+ {
   "id": "1c751ae9c3da7ed5",
   "source": "gn-gnss",
   "source_name": "Google News – Brouillage et spoofing GNSS",
@@ -382,6 +394,18 @@
   "summary": "British flights hit by suspected Russian GPS spoofing attacks LBC",
   "published": "2026-12-27T11:21:19Z",
   "collected": "2026-12-28T03:49:18Z"
+ },
+ {
+  "id": "242362a0332144b6",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Russia ‘hacked thousands of flights with false GPS locations’ - AOL.com",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY2hsaHZITlBZQnB4dHB5c09WWUE2M1VkZVRuLXVSZS04NzY1djM5SExFTlZGaTFxQ1hDVlc3YlhDTFBQTWZpSXBpQ2xmYlB5LXdqbEhIbVN1ZnpSTFMyUWJKNUU5RlZPY2FTeWxjemFSZzNIYkhnbWF2SVBjMTRycDZsTGIxY21Q?oc=5",
+  "summary": "Russia ‘hacked thousands of flights with false GPS locations’ AOL.com",
+  "published": "2026-12-27T10:38:33Z",
+  "collected": "2026-12-29T09:54:18Z"
  },
  {
   "id": "92e356adf9cbd02a",
@@ -9105,30 +9129,6 @@
   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQlJnbTJkb2tjOWJMU1RtdlNwM0swRG94WGNucldKWklDcE9BX0U0Y2lmZy1LbFp4SS1aa1hPbEUzekNiNktiNW1xU1VFSnBxNUwxbWxmWnRISHVzNTlIWEZXNXFqOTE3TDNlVmVJa1ViSDhEeWVpN3Q3cThxVUI1bjZBamxCbmxpQzFyRy13X3ZZcmM?oc=5",
   "summary": "Inside EUROCONTROL’s Cloud Transformation with Red Hat Technology Magazine",
   "published": "2026-09-01T07:00:00Z",
-  "collected": "2026-12-08T13:36:04Z"
- },
- {
-  "id": "f56a77bb3b98e71f",
-  "source": "gn-lu-acteurs",
-  "source_name": "Google News – Acteurs aviation luxembourgeois",
-  "category": "Acteurs",
-  "zone": "LU",
-  "title": "Vu du ciel : Delta Air Lines, Aeromexico, Luxair, Alaska Airlines, United, American Airlines, Ryanair, Lufthansa, etc. - LaQuotidienne.fr",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQblJnN0dYMjlzMDBrQ3hwVVVZV3oyNGRDMUFfY3NaQWh1alZta0t6OGxhaG9Vci14VUM4cThWT0Q3WU91TExncVZfcHVVYkdPMmdQS1AzVXVtd2tKRnJmWmlMaVFSQk5ZMXotRHhOWUIzbG9ra2EtVFBEeUFXNUZ4MUpFdDI0QTJ1aVNiY1dJanZGVGNjR1FQT3ktTkNIdUd5ODB3NU9pQk9rZFd5bi1PNXktbGRPbjJSa216R3JOTl9pNnJIZ2ppdkRUa0k1NW45cjAw?oc=5",
-  "summary": "Vu du ciel : Delta Air Lines, Aeromexico, Luxair, Alaska Airlines, United, American Airlines, Ryanair, Lufthansa, etc. LaQuotidienne.fr",
-  "published": "2026-08-31T07:00:00Z",
-  "collected": "2026-11-21T03:48:10Z"
- },
- {
-  "id": "228c9e0de061313d",
-  "source": "gn-lu-acteurs",
-  "source_name": "Google News – Acteurs aviation luxembourgeois",
-  "category": "Acteurs",
-  "zone": "LU",
-  "title": "En raison de la guerre en Iran: Luxair suspend ses vols prévus vers Abou Dabi et Dubaï - RTL Lëtzebuerg",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV0J6QWwzRGVUOE1TTFNJVzRpc3lEeU83TlNBd1Mxdjhwa2htYVBhQVFzVEtYRUpmbDhPRzk5Zlp6SFVnNEFJLUxfV3FfXzhkSHY4amZWa2RkQ1huNkVxdnVSRXhtaXU4MUZNZnFSTTRHX09LNzVmTmxtTnYwQ3ZjTXU5YzRjdndfMVlfMldpRWROYWRaNEVxcXVRdUF5OGloM1Mw?oc=5",
-  "summary": "En raison de la guerre en Iran: Luxair suspend ses vols prévus vers Abou Dabi et Dubaï RTL Lëtzebuerg",
-  "published": "2026-08-31T07:00:00Z",
   "collected": "2026-12-08T13:36:04Z"
  }
 ]
