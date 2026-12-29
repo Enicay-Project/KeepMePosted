@@ -990,5 +990,31 @@
     "note": "Loi NIS2 LU : relire le texte publié."
    }
   ]
+ },
+ "2026-12-29": {
+  "date": "2026-12-29",
+  "synthese": "Journée sans nouveauté : la presse continue de reprendre les 2 355 incidents de leurrage GPS sur des vols britanniques, toujours sans confirmation officielle de l'origine. Le reste est du suivi (Wi-Fi Luxair, panne Amadeus). Les dossiers ouverts restent le risque GNSS chez les exploitants, l'EPAS, les recommandations luxembourgeoises sur les cyberincidents et la relecture de la loi NIS2.",
+  "une": [
+   {
+    "id": "cc9e552291346cb8",
+    "note": "Leurrage de 2 355 vols britanniques : vérifier la prise en compte du risque GNSS chez les exploitants."
+   },
+   {
+    "id": "9507b2d2c64a6e4e",
+    "note": "Leurrage en hausse dans les Balkans."
+   },
+   {
+    "id": "c3a29576cddb2bce",
+    "note": "EPAS : relever les actions cyber et Part-IS attribuées aux États membres."
+   },
+   {
+    "id": "c48113811b947381",
+    "note": "Recommandations LU sur les cyberincidents : identifier la source et l'articulation avec IS.I.OR.230."
+   },
+   {
+    "id": "7d3d45881b995a83",
+    "note": "Loi NIS2 LU : relire le texte publié."
+   }
+  ]
  }
 }
