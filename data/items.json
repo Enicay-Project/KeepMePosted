@@ -7848,6 +7848,18 @@
   "collected": "2026-12-08T03:47:39Z"
  },
  {
+  "id": "f5e4618a61eef397",
+  "source": "gn-eurocontrol-icao",
+  "source_name": "Google News – EUROCONTROL et ICAO (cybersécurité, ATM)",
+  "category": "Acteurs",
+  "zone": "EU",
+  "title": "Kazakhstan to host ICAO Aviation Security Week for first time - trend.az",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUSzVldi1ucWh2NXpTRWlMam1PcnZQRlZBVEZqQVJqc2VJM0JlMFg0RjJNcy0zV3NZc0NvTlpCN3ZYOXBVLVdyWnYtay1FcGUzM1gzWUpqZTFoSkdrSF9z?oc=5",
+  "summary": "Kazakhstan to host ICAO Aviation Security Week for first time trend.az",
+  "published": "2026-10-19T07:00:00Z",
+  "collected": "2026-12-30T09:44:38Z"
+ },
+ {
   "id": "b8143a55a507aec7",
   "source": "gn-gnss",
   "source_name": "Google News – Brouillage et spoofing GNSS",
@@ -9166,41 +9178,5 @@
   "summary": "Kazakhstan to host ICAO Security Week 2026 Qazinform",
   "published": "2026-09-02T07:00:00Z",
   "collected": "2026-11-24T03:47:48Z"
- },
- {
-  "id": "3f17bab980f9b3e9",
-  "source": "gn-gnss",
-  "source_name": "Google News – Brouillage et spoofing GNSS",
-  "category": "Menace",
-  "zone": "INT",
-  "title": "AIN Roundtable: Readying for Potential Navigation Spoofing, Jamming - Aviation International News",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVlh0NjdHa05iR2VmaXlRaVZBTWJHcXRFSVk0OFE4Njd4MDRjYXUtbzFqZzZiWHhkX0VBVGpyUmp4ZHhvVGNyalozMVpWM1RxbTFCU1o3Sm9ud19zVmNfaVN1dkduQm1lb2I3Q3JhbE4xTzF5UkFlSVlOVlduZ0J3MzNwOEswZFhEYW5lcTFSd0VwdHBaMFIybVVyX0lOVlpaNUM5TFhJYmEzNGZLeTN2cmdvOWxOdEdTYnRqVXl6MA?oc=5",
-  "summary": "AIN Roundtable: Readying for Potential Navigation Spoofing, Jamming Aviation International News",
-  "published": "2026-09-01T07:00:00Z",
-  "collected": "2026-11-24T03:47:48Z"
- },
- {
-  "id": "726c792d0fe89589",
-  "source": "gn-lu-acteurs",
-  "source_name": "Google News – Acteurs aviation luxembourgeois",
-  "category": "Acteurs",
-  "zone": "LU",
-  "title": "Problèmes sur le Boeing 737-800: Luxair rassure sur la sécurité de sa flotte - RTL Lëtzebuerg",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUt4Q1YtVHUtZW5wbjB4NU1vcTI0TGRwOWtjQV9pXzBCNTVYbzI3bDZHeUx3Ti1OQkpKTlpZcjV6eG9pRFAzUFZPamhqbXJFMk5BVXhaVXBVNmdSdzltbmFGc1UySml2NWJuLW14dzRMNDdPYWtlam4tNklseUlabHdxZmFsUGNXbko1NFVFWUE2eUM4amhzQTNIMk4yOVJveXNZMzd5Yi1WWURv?oc=5",
-  "summary": "Problèmes sur le Boeing 737-800: Luxair rassure sur la sécurité de sa flotte RTL Lëtzebuerg",
-  "published": "2026-09-01T07:00:00Z",
-  "collected": "2026-12-05T03:47:55Z"
- },
- {
-  "id": "3c32add0bd02ed2b",
-  "source": "gn-eurocontrol-icao",
-  "source_name": "Google News – EUROCONTROL et ICAO (cybersécurité, ATM)",
-  "category": "Acteurs",
-  "zone": "EU",
-  "title": "Inside EUROCONTROL’s Cloud Transformation with Red Hat - Technology Magazine",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQlJnbTJkb2tjOWJMU1RtdlNwM0swRG94WGNucldKWklDcE9BX0U0Y2lmZy1LbFp4SS1aa1hPbEUzekNiNktiNW1xU1VFSnBxNUwxbWxmWnRISHVzNTlIWEZXNXFqOTE3TDNlVmVJa1ViSDhEeWVpN3Q3cThxVUI1bjZBamxCbmxpQzFyRy13X3ZZcmM?oc=5",
-  "summary": "Inside EUROCONTROL’s Cloud Transformation with Red Hat Technology Magazine",
-  "published": "2026-09-01T07:00:00Z",
-  "collected": "2026-12-08T13:36:04Z"
  }
 ]
