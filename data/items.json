@@ -2616,6 +2616,18 @@
   "collected": "2026-12-05T03:47:55Z"
  },
  {
+  "id": "3c3ab36713bf62ff",
+  "source": "gn-gouv-lu-aviation",
+  "source_name": "Google News – gouvernement.lu (DAC, aviation)",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "FAQ - Administration de la navigation aérienne",
+  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OX1E3bXlEc29scktqYkRjSEpVTTdMcGI1ejJTM1dYM01WblVDR2JWSGlQRXpMQzB5S213Q0paT1RMTy16VDJDaW5KLWJybjBh?oc=5",
+  "summary": "FAQ Administration de la navigation aérienne",
+  "published": "2026-12-04T08:00:00Z",
+  "collected": "2026-12-31T09:46:10Z"
+ },
+ {
   "id": "7a8d4175d2ea4349",
   "source": "gn-lu-acteurs",
   "source_name": "Google News – Acteurs aviation luxembourgeois",
@@ -9225,18 +9237,6 @@
   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNT3VNYmwwN0J3VEpkLWpheFhVdlBCdFVkU3ZpRVB0QVRBVjBVNDlnOG1uV0FsWEV5bXBBS3pFQjlWYjJwQUxSaEx1WGVfNktwSTNCcURTVUtsZTJWb1BWRkRhcXFWYThOR0VQUl8tcl95aGVmVTRRZGNNajFodVF0YjZ3bHNReDRncU5vbVhqaG53aDdwY1BVajBUVktnVnhjZm41a3RtMmFuV2x1UmdIVnBXTGFJbEJFLVVNRndYcjlMaDRaQzYzNGRQb29hYTZKbnRGYnN2VTNWLW9GWmtLUXZn?oc=5",
   "summary": "GPS Jamming Over Russia Makes Airliners Invisible to Radar: Zelensky Warns Drones Will Fill Skies Tech Times",
   "published": "2026-09-03T07:00:00Z",
-  "collected": "2026-11-24T03:47:48Z"
- },
- {
-  "id": "01dbfff7a173e43a",
-  "source": "gn-eurocontrol-icao",
-  "source_name": "Google News – EUROCONTROL et ICAO (cybersécurité, ATM)",
-  "category": "Acteurs",
-  "zone": "EU",
-  "title": "Kazakhstan to host ICAO Security Week 2026 - Qazinform",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVzNOZmpUT0I1NUxOZGtNdUgzNUJDSDFrd2pMcWtXUzhqZkZqUld0ekNhRF95RjAwZVVoQkJReUZ1cG5Na1U2UkZLQVllcGZ1RVlxVS1mS2l6Nm9GeDBpejFCbWlqNVZlWjl0WjMxUW5hYlc0VXJaR3dmOV81ZjJkbWZR0gGCAUFVX3lxTE5Kb0VBNUlBbGotcmtoWW4zSi1rLU1zdzVJS3AtMWR6STgyem1mWElia2tqOC1GeDg3a3laTnNIREo4OHNuNk9hYmgyWG9ubHV6dG56djVtMWNaZjRQLTI3VjE2c1h5T1BNcEU5Mk1lMFJMSUt6RG92Mkw4aHJKaXJPdXc?oc=5",
-  "summary": "Kazakhstan to host ICAO Security Week 2026 Qazinform",
-  "published": "2026-09-02T07:00:00Z",
   "collected": "2026-11-24T03:47:48Z"
  }
 ]
