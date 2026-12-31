@@ -348,6 +348,18 @@
   "collected": "2026-12-28T03:49:18Z"
  },
  {
+  "id": "4b9cd6ab057386e5",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "More than 2,000 British flights encountered GPS spoofing this year - Наша Ніва",
+  "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9vc0tfUU1qb3VQRTRUNHlZQkMycjdrNVc1UGVHWW15M193b1hfSXp2amJGR3lOY2J2V2hYcmNIOU1GN2Fja3fSAUtBVV95cUxNckRNa013RkQ2OGZuUkpTUVphTER0NGowRnI2dFJzZFdwTkQtVHk5TXJXdzljT0RxSDlEVVhNYktEck81VVYyUGNTVXM?oc=5",
+  "summary": "More than 2,000 British flights encountered GPS spoofing this year Наша Ніва",
+  "published": "2026-12-27T13:19:10Z",
+  "collected": "2026-12-31T03:49:26Z"
+ },
+ {
   "id": "b9108e92a081b660",
   "source": "gn-gnss",
   "source_name": "Google News – Brouillage et spoofing GNSS",
@@ -442,6 +454,18 @@
   "summary": "Russia ‘hacked thousands of flights with false GPS locations’ AOL.com",
   "published": "2026-12-27T10:38:33Z",
   "collected": "2026-12-29T09:54:18Z"
+ },
+ {
+  "id": "40cc5f9b52e70b06",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Russia ‘hacked thousands of flights with false GPS locations’ - AOL.co.uk",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTmJtN1BLM3dHYzdEWTM1VjdXMHpyLVN6U3owRE9yTmpMT192U0NWTGxFeEc4S08wa3ZVU283cGE3WVVGRy10a2VKU2puNVdHWVdWM01MaER5WlNzZFlub3JjNE8xOFhLbzlWdm0yRHJNcTYzbGxkUHp3QVgzeGJyT2pYQ1htZzAyNUVz?oc=5",
+  "summary": "Russia ‘hacked thousands of flights with false GPS locations’ AOL.co.uk",
+  "published": "2026-12-27T10:38:33Z",
+  "collected": "2026-12-31T03:49:26Z"
  },
  {
   "id": "92e356adf9cbd02a",
@@ -2148,6 +2172,18 @@
   "collected": "2026-12-29T03:49:17Z"
  },
  {
+  "id": "4c2f980b636fe77a",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Global software company apologises after outage affects more than 100 flights in Japan - The Independent",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQejRTMzg4SkFGdUN0WDFXengwN3FoUHp5RnhqYUZFcVRiZUZzdXl3czNsZ2xFdjJtbWNTMmhRdnBjczRLNWRJTUpMWGxXeFlFekY4ZVZ0X1pYRUZZTlJ6WmE2R0xJTy0ydE9UckJuZ05tYTFwMktDcXUxSUZoUnc3U0tfbWFpSjlxQlBDU0NOQ19KUkZmOTVnZmFEZE5ONURSVEFGM1o5ZUY4dEliOHFr?oc=5",
+  "summary": "Global software company apologises after outage affects more than 100 flights in Japan The Independent",
+  "published": "2026-12-10T08:00:00Z",
+  "collected": "2026-12-31T03:49:26Z"
+ },
+ {
   "id": "a5204f37d8c1f497",
   "source": "gn-supply",
   "source_name": "Google News – Fournisseurs critiques de l'aviation",
@@ -3310,6 +3346,18 @@
   "summary": "Russian Warship Suspected in GPS Disruptions Affecting 140 Flights Over the North Sea Nice-Matin",
   "published": "2026-11-25T08:00:00Z",
   "collected": "2026-12-16T13:41:02Z"
+ },
+ {
+  "id": "590f1a79568151ae",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "GPS jamming hits 140 flights as Dutch controllers divert 7 to Schiphol - Air Traveler Club",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYnEwMGlPTUR0OXdRdWNwc3pUZkQ3SnlfdWRwTjJ6SEVLRmROQ2x5S0JOQnItLVcyTTJaNElwX045SkVFRU92Zm9XaURaMTlfczI4d1l6UGdDT1B2cHI5Q0xTbnphX25YemJCQ2RNcHVwSWI2aDAtZ0hRMmZPLTkwcXh0TQ?oc=5",
+  "summary": "GPS jamming hits 140 flights as Dutch controllers divert 7 to Schiphol Air Traveler Club",
+  "published": "2026-11-25T08:00:00Z",
+  "collected": "2026-12-31T03:49:26Z"
  },
  {
   "id": "4475f784c4d3a8d2",
@@ -8878,6 +8926,18 @@
   "summary": "Une nouvelle destination vers les Balkans au départ du Luxembourg Moselle TV",
   "published": "2026-09-11T07:00:00Z",
   "collected": "2026-11-21T03:48:10Z"
+ },
+ {
+  "id": "2e9103a3c4f1aab2",
+  "source": "gn-partis",
+  "source_name": "Google News – Part-IS et cybersécurité aviation",
+  "category": "Réglementation",
+  "zone": "INT",
+  "title": "Malpensa Power Bank Fire: easyJet A320 Evacuated by Slides - MiGFlug",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNk9FSkc0M0ZBeS1aYnN0XzZ2SE92RXRPa29abFI2ZzJ2ckdtemtsZTByUHFLYlpDNDJ5X3hKa0F4a3ZLM1prNktNa2MxN3UxMHFkeHpZTUdJMXJYQXlBSTdDOTF4cmlYX05nekZSQjFzbTlZRTRRdk9NeENQcnJ6S0NheVl4VHpxOU93cE5jUQ?oc=5",
+  "summary": "Malpensa Power Bank Fire: easyJet A320 Evacuated by Slides MiGFlug",
+  "published": "2026-09-11T07:00:00Z",
+  "collected": "2026-12-31T03:49:26Z"
  },
  {
   "id": "09425a52d04ac98e",
