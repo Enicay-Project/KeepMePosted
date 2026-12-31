@@ -11366,5 +11366,86 @@
   "pourquoi": "Même information que le Telegraph (2 355 cas de leurrage sur des vols britanniques).",
   "doublon_de": "cc9e552291346cb8",
   "analysed_at": "2026-12-30T03:51:42Z"
+ },
+ "4b9cd6ab057386e5": {
+  "resume": "Reprise : plus de 2 000 vols britanniques leurrés cette année.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information.",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-31T03:52:05Z"
+ },
+ "40cc5f9b52e70b06": {
+  "resume": "Reprise : la Russie aurait leurré des milliers de vols avec de fausses positions GPS.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information.",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2026-12-31T03:52:05Z"
+ },
+ "4c2f980b636fe77a": {
+  "resume": "The Independent : l'éditeur (Amadeus) s'excuse après une panne ayant touché plus de 100 vols au Japon.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même panne Amadeus.",
+  "doublon_de": "bdf163acf27b1ad2",
+  "analysed_at": "2026-12-31T03:52:05Z"
+ },
+ "590f1a79568151ae": {
+  "resume": "Le brouillage GPS a touché 140 vols ; les contrôleurs néerlandais en ont dérouté 7 vers Schiphol.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Suite du brouillage aux Pays-Bas.",
+  "doublon_de": "c4cd91df0e38d630",
+  "analysed_at": "2026-12-31T03:52:05Z"
+ },
+ "f5e4618a61eef397": {
+  "resume": "Le Kazakhstan accueillera pour la première fois la Semaine de la sûreté de l'aviation de l'OACI.",
+  "tags": [
+   "OACI",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 15,
+  "action": "Rien",
+  "pourquoi": "Événement international, contexte.",
+  "analysed_at": "2026-12-31T03:52:05Z"
+ },
+ "2e9103a3c4f1aab2": {
+  "resume": "Un A320 d'easyJet a été évacué à Malpensa après un feu de batterie externe.",
+  "tags": [
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Sécurité cabine, hors sujet.",
+  "analysed_at": "2026-12-31T03:52:05Z"
  }
 }
