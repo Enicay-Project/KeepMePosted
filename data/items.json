@@ -576,6 +576,18 @@
   "collected": "2026-12-27T09:17:38Z"
  },
  {
+  "id": "42e45403650b3de0",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "British flights hit by 2,300 GPS spoofing incidents - UkrMedia News",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nWDl1dUQzNVZXdk5QZ1ZHZ2ZOWWNoZUlnbEU4Q2dHWklfZ1kzdUszdFVQRW9Zd2xBMk5FX05LSl9TQVU5c0Nxa09xUG1CQnU2aFZYVFB1TWlyeUFIeEVETmVCdmNDbjhkR0xCUnVUSUM3TXoyaWc?oc=5",
+  "summary": "British flights hit by 2,300 GPS spoofing incidents UkrMedia News",
+  "published": "2026-12-27T08:59:27Z",
+  "collected": "2027-01-01T10:04:46Z"
+ },
+ {
   "id": "c028f7f878981521",
   "source": "gn-gnss",
   "source_name": "Google News – Brouillage et spoofing GNSS",
@@ -9250,29 +9262,5 @@
   "summary": "Foire Aux Questions Le gouvernement luxembourgeois",
   "published": "2026-09-04T07:00:00Z",
   "collected": "2026-12-03T00:56:54Z"
- },
- {
-  "id": "85a7e7754fb67178",
-  "source": "gn-lu-acteurs",
-  "source_name": "Google News – Acteurs aviation luxembourgeois",
-  "category": "Acteurs",
-  "zone": "LU",
-  "title": "Luxembourg. Luxair annonce reporter le lancement de ses vols vers Abou Dhabi prévus pour octobre : voici pourquoi - Actu.fr",
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWEZOTHExZjRUWXlncjJ2TFdZQ0ZkM2dRQXJmZ3FFWXRhNzlQY3FfRGRyZEhVM3hMLUxkSjlhc2cxUW5KOUV1ZzY2RHYxYkJLX3VOdWZLbVpxdFlGb3lWTTR6RWVhSmFncUlZNG5wVmg5UDRhb0UtYnBZSFNUYWJfazVjaXAxVlNQRlkzZGp0V21jUmkwMHA3LVd3REpESnZqYVNFQ0RXWXdRWmhzc3RwTG95X1FsSTdHa2NvVDlITXVLaUR1OWpDeXV5d0FfX0FKY2ptMmJzS1ZiZUQxNmFqdE1n?oc=5",
-  "summary": "Luxembourg. Luxair annonce reporter le lancement de ses vols vers Abou Dhabi prévus pour octobre : voici pourquoi Actu.fr",
-  "published": "2026-09-03T07:00:00Z",
-  "collected": "2026-11-21T03:48:10Z"
- },
- {
-  "id": "6dcbb41a8821ee53",
-  "source": "gn-gnss",
-  "source_name": "Google News – Brouillage et spoofing GNSS",
-  "category": "Menace",
-  "zone": "INT",
-  "title": "GPS Jamming Over Russia Makes Airliners Invisible to Radar: Zelensky Warns Drones Will Fill Skies - Tech Times",
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNT3VNYmwwN0J3VEpkLWpheFhVdlBCdFVkU3ZpRVB0QVRBVjBVNDlnOG1uV0FsWEV5bXBBS3pFQjlWYjJwQUxSaEx1WGVfNktwSTNCcURTVUtsZTJWb1BWRkRhcXFWYThOR0VQUl8tcl95aGVmVTRRZGNNajFodVF0YjZ3bHNReDRncU5vbVhqaG53aDdwY1BVajBUVktnVnhjZm41a3RtMmFuV2x1UmdIVnBXTGFJbEJFLVVNRndYcjlMaDRaQzYzNGRQb29hYTZKbnRGYnN2VTNWLW9GWmtLUXZn?oc=5",
-  "summary": "GPS Jamming Over Russia Makes Airliners Invisible to Radar: Zelensky Warns Drones Will Fill Skies Tech Times",
-  "published": "2026-09-03T07:00:00Z",
-  "collected": "2026-11-24T03:47:48Z"
  }
 ]
