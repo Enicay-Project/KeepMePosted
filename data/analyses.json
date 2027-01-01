@@ -11447,5 +11447,57 @@
   "action": "Rien",
   "pourquoi": "Sécurité cabine, hors sujet.",
   "analysed_at": "2026-12-31T03:52:05Z"
+ },
+ "042d7e3f1d83fb99": {
+  "resume": "The Aviation Hub explique pourquoi les pilotes perdent le signal GPS (brouillage et leurrage).",
+  "tags": [
+   "GNSS",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 15,
+  "action": "Rien",
+  "pourquoi": "Article pédagogique.",
+  "analysed_at": "2027-01-01T03:51:34Z"
+ },
+ "c666f85ace48906c": {
+  "resume": "Reprise : la Russie aurait leurré des milliers de vols avec de fausses positions GPS.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information.",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2027-01-01T03:51:34Z"
+ },
+ "44d92017330b9fe3": {
+  "resume": "Luxaviation UK observe une clientèle plus jeune et une demande pour des itinéraires familiaux plus longs.",
+  "tags": [
+   "Acteur LU",
+   "Contexte"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 0,
+  "action": "Rien",
+  "pourquoi": "Hors sujet.",
+  "analysed_at": "2027-01-01T03:51:34Z"
+ },
+ "3c3ab36713bf62ff": {
+  "resume": "Page FAQ de l'Administration de la navigation aérienne (ANA).",
+  "tags": [
+   "Acteur LU"
+  ],
+  "exigences": [],
+  "perimetre": "Contexte",
+  "score": 10,
+  "action": "Rien",
+  "pourquoi": "Page d'information générale, sans nouveauté identifiée.",
+  "analysed_at": "2027-01-01T03:51:34Z"
  }
 }

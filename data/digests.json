@@ -1068,5 +1068,31 @@
     "note": "Loi NIS2 LU : relire le texte publié."
    }
   ]
+ },
+ "2027-01-01": {
+  "date": "2027-01-01",
+  "synthese": "Premier jour de l'année, très calme : un article pédagogique sur le brouillage GPS, une reprise du leurrage des vols britanniques et deux éléments luxembourgeois sans enjeu cyber. Aucun élément nouveau n'appelle d'action. Les dossiers ouverts restent le risque GNSS chez les exploitants, l'EPAS, les recommandations luxembourgeoises sur les cyberincidents et la relecture de la loi NIS2.",
+  "une": [
+   {
+    "id": "cc9e552291346cb8",
+    "note": "Leurrage de 2 355 vols britanniques : vérifier la prise en compte du risque GNSS chez les exploitants."
+   },
+   {
+    "id": "9507b2d2c64a6e4e",
+    "note": "Leurrage en hausse dans les Balkans."
+   },
+   {
+    "id": "c3a29576cddb2bce",
+    "note": "EPAS : relever les actions cyber et Part-IS attribuées aux États membres."
+   },
+   {
+    "id": "c48113811b947381",
+    "note": "Recommandations LU sur les cyberincidents : identifier la source et l'articulation avec IS.I.OR.230."
+   },
+   {
+    "id": "7d3d45881b995a83",
+    "note": "Loi NIS2 LU : relire le texte publié."
+   }
+  ]
  }
 }
