@@ -1,5 +1,17 @@
 [
  {
+  "id": "042d7e3f1d83fb99",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "GPS Jamming and Spoofing: Why Pilots Are Losing Their Signal - The Aviation Hub",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVOW9VLTlPSDlFMXhMZmczbDV2VENobkRlUm1Vc0RnQUlwZExocnZLRHdQekFabmo4M0NpMkV5ajE4eE84YW5hQ2xTWUVZYVdJZkFyQWU4aDlsWHY0NTk5bG1sUjhsNURsSVNGQmkyLW8xZw?oc=5",
+  "summary": "GPS Jamming and Spoofing: Why Pilots Are Losing Their Signal The Aviation Hub",
+  "published": "2027-01-01T01:00:00Z",
+  "collected": "2027-01-01T03:49:06Z"
+ },
+ {
   "id": "249f28fe5cd370c1",
   "source": "gn-gouv-lu-aviation",
   "source_name": "Google News – gouvernement.lu (DAC, aviation)",
@@ -466,6 +478,18 @@
   "summary": "Russia ‘hacked thousands of flights with false GPS locations’ AOL.co.uk",
   "published": "2026-12-27T10:38:33Z",
   "collected": "2026-12-31T03:49:26Z"
+ },
+ {
+  "id": "c666f85ace48906c",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "Russia ‘hacked thousands of flights with false GPS locations’ - Yahoo News UK",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORUVSZW53MzVjcW5MY2FjdDREMGRUdGdoOGNwRTN2ZDRwMEMxRENJTkE4R0s4bk55SUd3d0MwV3NFQ3c4ZURBaUNtVS1CTnBEekNJV3NRQ1RuS2lFTl9wY21HVlVOLWdEVmNDbndxVzNiVml2cWpVUzhZMVdwbkktZG9tajU?oc=5",
+  "summary": "Russia ‘hacked thousands of flights with false GPS locations’ Yahoo News UK",
+  "published": "2026-12-27T10:38:33Z",
+  "collected": "2027-01-01T03:49:06Z"
  },
  {
   "id": "92e356adf9cbd02a",
@@ -2326,6 +2350,18 @@
   "summary": "Solent Branch: How to get lost safely: flight tests for GNSS jamming and spoofing Royal Aeronautical Society",
   "published": "2026-12-09T08:00:00Z",
   "collected": "2026-12-26T03:49:44Z"
+ },
+ {
+  "id": "44d92017330b9fe3",
+  "source": "gn-lu-acteurs",
+  "source_name": "Google News – Acteurs aviation luxembourgeois",
+  "category": "Acteurs",
+  "zone": "LU",
+  "title": "Luxaviation UK constate une clientèle plus jeune et une demande croissante pour des itinéraires familiaux plus longs et hors des sentiers battus - Avi-Go",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03VGc4cHI0TXZER1ZhTmhvMk5ZV1hCMDJBZTJHY056T2lEQ0V3MDAxWVRENklCdFEybDlMOWNJclNmVWxVZlNWQjBRQ2hjTUFtVVYtQlU1eGNSOXdPaEFBWWRXRU9ITkNDWFM0UjlTSUNhb1Q4eFdCMk5WOXUwUQ?oc=5",
+  "summary": "Luxaviation UK constate une clientèle plus jeune et une demande croissante pour des itinéraires familiaux plus longs et hors des sentiers battus Avi-Go",
+  "published": "2026-12-09T08:00:00Z",
+  "collected": "2027-01-01T03:49:06Z"
  },
  {
   "id": "245913c4171962a2",
