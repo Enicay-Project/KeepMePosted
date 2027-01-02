@@ -972,6 +972,18 @@
   "collected": "2026-12-22T09:25:25Z"
  },
  {
+  "id": "437a176adaefdb3d",
+  "source": "gn-partis",
+  "source_name": "Google News – Part-IS et cybersécurité aviation",
+  "category": "Réglementation",
+  "zone": "INT",
+  "title": "2026 Flight Ops Changes: The Big Ones – International Ops 2026 - OpsGroup",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52T3Y1UzhVS19EZ19jWWE0ZlpYeldkQUo3ajdHamxzT24xdTJJZDR4SVUyY284U2lfbk5NWjdMb0IyMXlZeHFhTThIeWl0YUFtTjd4U1VWbzBYUENrLXVjcUphbHpYUXByWWluLQ?oc=5",
+  "summary": "2026 Flight Ops Changes: The Big Ones – International Ops 2026 OpsGroup",
+  "published": "2026-12-22T08:00:00Z",
+  "collected": "2027-01-02T09:29:39Z"
+ },
+ {
   "id": "1b19d98a769afca4",
   "source": "gn-gnss",
   "source_name": "Google News – Brouillage et spoofing GNSS",
@@ -9166,125 +9178,5 @@
   "summary": "Luxair investit plus d’un milliard d’euros dans sa flotte mais laisse sa stratégie dans le flou Virgule.lu",
   "published": "2026-09-05T07:00:00Z",
   "collected": "2026-11-21T03:48:10Z"
- },
- {
-  "id": "98654fdc49b5a145",
-  "source": "gn-gouv-lu-aviation",
-  "source_name": "Google News – gouvernement.lu (DAC, aviation)",
-  "category": "Acteurs",
-  "zone": "LU",
-  "title": "Foire Aux Questions - Direction de l'aviation civile (DAC)",
-  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UMG9TX2hwdXJpanNpV1B1TEZHd3lvYkJmbzBMcXFrb3ZSazZnWmdnRVI3SGdfd2d0S1FvSnV3cWJIcm9BaW5UUkhlT1ExNEZSVXhrX0Ryd3pMcHgwT1diaFlHWQ?oc=5",
-  "summary": "Foire Aux Questions Direction de l'aviation civile (DAC)",
-  "published": "2026-09-04T07:00:00Z",
-  "collected": "2026-11-22T03:48:05Z"
- },
- {
-  "id": "372e0df6ae3fc7f1",
-  "source": "gn-gouv-lu-aviation",
-  "source_name": "Google News – gouvernement.lu (DAC, aviation)",
-  "category": "Acteurs",
-  "zone": "LU",
-  "title": "Catégorie Spécifique - Direction de l'aviation civile (DAC)",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQXhfNHVnMmstS2VCZGdrajJwY1VXc1FXc093WWJCSUd5Z3VzLUUya2pQQTZpM3NUXzlreVQtVjVhWXc2Mmw3THJ3cXpJNXE2WjZGYkFaTW5obWtIREdzX0FuaENTbEgxbUM2bE91WDRFZ2JXVURpOUc5a2V0LWI2MHlYdG9fRlE3?oc=5",
-  "summary": "Catégorie Spécifique Direction de l'aviation civile (DAC)",
-  "published": "2026-09-04T07:00:00Z",
-  "collected": "2026-11-22T03:48:05Z"
- },
- {
-  "id": "1e78157c83e9eeb7",
-  "source": "gn-gouv-lu-aviation",
-  "source_name": "Google News – gouvernement.lu (DAC, aviation)",
-  "category": "Acteurs",
-  "zone": "LU",
-  "title": "Drones - Direction de l'aviation civile (DAC)",
-  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4VVlZNXNWTXItNHQxQVkwNFo4ejRMTXdESFVPaEJoaFBad3RrVXk0WFN1ZmpxbU1pSFBJcHpRV3hjMjNmVlEybVlpMVZSbmp2U2ROOVk3T2pCWmtkcWc?oc=5",
-  "summary": "Drones Direction de l'aviation civile (DAC)",
-  "published": "2026-09-04T07:00:00Z",
-  "collected": "2026-11-22T03:48:05Z"
- },
- {
-  "id": "810f10c65aa0dc37",
-  "source": "gn-gouv-lu-aviation",
-  "source_name": "Google News – gouvernement.lu (DAC, aviation)",
-  "category": "Acteurs",
-  "zone": "LU",
-  "title": "Où et comment dois-je me former? - Direction de l'aviation civile (DAC)",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1d3MybVp3azVPLVhXN3E4YVZMWW1IWWhMUjJ0QmhwQmlHVXkzZDFkZVBxRWtyclJ4WEYySDFNYUUwZXgxZ3FzeXZ4YjJwR1lCQ2tFcjhXV0ZEa3luWHZqc29WdENvNXE4LWc?oc=5",
-  "summary": "Où et comment dois-je me former? Direction de l'aviation civile (DAC)",
-  "published": "2026-09-04T07:00:00Z",
-  "collected": "2026-11-22T03:48:05Z"
- },
- {
-  "id": "c670ef24ff58a32d",
-  "source": "gn-gouv-lu-aviation",
-  "source_name": "Google News – gouvernement.lu (DAC, aviation)",
-  "category": "Acteurs",
-  "zone": "LU",
-  "title": "Où et quand dois-je m'enregistrer? - Direction de l'aviation civile (DAC)",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81ZFRjQnBFUVlUWnJzMUxqaXZHb0JKS3pJaEsyYkpkejF6SGh3S2FwMWNXUFQyeDFXVEdHd3NfSFg2dmZLWDlaN1RZdC1EcVQ1TGtqY0Jwd0VuSlFWNm5oNFd0Zm1ZVXZ1ajJCNmFIVQ?oc=5",
-  "summary": "Où et quand dois-je m'enregistrer? Direction de l'aviation civile (DAC)",
-  "published": "2026-09-04T07:00:00Z",
-  "collected": "2026-11-22T03:48:05Z"
- },
- {
-  "id": "84972de8bf4f1e4f",
-  "source": "gn-gouv-lu-aviation",
-  "source_name": "Google News – gouvernement.lu (DAC, aviation)",
-  "category": "Acteurs",
-  "zone": "LU",
-  "title": "Drones - Le gouvernement luxembourgeois",
-  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15c2hVM1JOakx0cDJ0aUw1dHZYSU14anhaTUg5LUJybDNsR01rWjlnXzh0Q1Q4Z2w0S2U4RVJ1cGR5V3VRUVZMdUZDNlZLVGNhcHdTXzhNOTc1Qy1TbFE?oc=5",
-  "summary": "Drones Le gouvernement luxembourgeois",
-  "published": "2026-09-04T07:00:00Z",
-  "collected": "2026-11-24T12:50:28Z"
- },
- {
-  "id": "9f100ac776419daa",
-  "source": "gn-gouv-lu-aviation",
-  "source_name": "Google News – gouvernement.lu (DAC, aviation)",
-  "category": "Acteurs",
-  "zone": "LU",
-  "title": "Où et comment dois-je me former? - Le gouvernement luxembourgeois",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1d3MybVp3azVPLVhXN3E4YVZMWW1IWWhMUjJ0QmhwQmlHVXkzZDFkZVBxRWtyclJ4WEYySDFNYUUwZXgxZ3FzeXZ4YjJwR1lCQ2tFcjhXV0ZEa3luWHZqc29WdENvNXE4LWc?oc=5",
-  "summary": "Où et comment dois-je me former? Le gouvernement luxembourgeois",
-  "published": "2026-09-04T07:00:00Z",
-  "collected": "2026-11-27T11:15:59Z"
- },
- {
-  "id": "b7b9ce071842c1e0",
-  "source": "gn-gouv-lu-aviation",
-  "source_name": "Google News – gouvernement.lu (DAC, aviation)",
-  "category": "Acteurs",
-  "zone": "LU",
-  "title": "Où et quand dois-je m'enregistrer? - Le gouvernement luxembourgeois",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81ZFRjQnBFUVlUWnJzMUxqaXZHb0JKS3pJaEsyYkpkejF6SGh3S2FwMWNXUFQyeDFXVEdHd3NfSFg2dmZLWDlaN1RZdC1EcVQ1TGtqY0Jwd0VuSlFWNm5oNFd0Zm1ZVXZ1ajJCNmFIVQ?oc=5",
-  "summary": "Où et quand dois-je m'enregistrer? Le gouvernement luxembourgeois",
-  "published": "2026-09-04T07:00:00Z",
-  "collected": "2026-11-27T11:15:59Z"
- },
- {
-  "id": "c2c30097af0fe38f",
-  "source": "gn-gouv-lu-aviation",
-  "source_name": "Google News – gouvernement.lu (DAC, aviation)",
-  "category": "Acteurs",
-  "zone": "LU",
-  "title": "Catégorie Spécifique - Le gouvernement luxembourgeois",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQXhfNHVnMmstS2VCZGdrajJwY1VXc1FXc093WWJCSUd5Z3VzLUUya2pQQTZpM3NUXzlreVQtVjVhWXc2Mmw3THJ3cXpJNXE2WjZGYkFaTW5obWtIREdzX0FuaENTbEgxbUM2bE91WDRFZ2JXVURpOUc5a2V0LWI2MHlYdG9fRlE3?oc=5",
-  "summary": "Catégorie Spécifique Le gouvernement luxembourgeois",
-  "published": "2026-09-04T07:00:00Z",
-  "collected": "2026-11-28T03:48:38Z"
- },
- {
-  "id": "27ee77700cef584f",
-  "source": "gn-gouv-lu-aviation",
-  "source_name": "Google News – gouvernement.lu (DAC, aviation)",
-  "category": "Acteurs",
-  "zone": "LU",
-  "title": "Foire Aux Questions - Le gouvernement luxembourgeois",
-  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UMG9TX2hwdXJpanNpV1B1TEZHd3lvYkJmbzBMcXFrb3ZSazZnWmdnRVI3SGdfd2d0S1FvSnV3cWJIcm9BaW5UUkhlT1ExNEZSVXhrX0Ryd3pMcHgwT1diaFlHWQ?oc=5",
-  "summary": "Foire Aux Questions Le gouvernement luxembourgeois",
-  "published": "2026-09-04T07:00:00Z",
-  "collected": "2026-12-03T00:56:54Z"
  }
 ]
