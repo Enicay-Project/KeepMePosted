@@ -36,6 +36,18 @@
   "collected": "2026-12-30T03:49:18Z"
  },
  {
+  "id": "1cb97cbe847cb3a7",
+  "source": "gn-gnss",
+  "source_name": "Google News – Brouillage et spoofing GNSS",
+  "category": "Menace",
+  "zone": "INT",
+  "title": "UK airlines log multiple GPS spoofing incidents - Travel Radar",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sT1hKRmJJdFhUSEI2RnpBWllGWlVXdjl0Snc4YWxHQUVKWURSVEtvaktvc3Y1dzZ4TURibkttQ1FrZTFsVzJGckljaUlDRXhESnl6UVNKSGwtODVjMGRRUWFJbzNoZEp0NWotcFp1X1hHRHN5OFlUX05XdVJGdw?oc=5",
+  "summary": "UK airlines log multiple GPS spoofing incidents Travel Radar",
+  "published": "2026-12-29T08:03:01Z",
+  "collected": "2027-01-02T03:49:15Z"
+ },
+ {
   "id": "e2faf64273feff68",
   "source": "gn-gnss",
   "source_name": "Google News – Brouillage et spoofing GNSS",
@@ -2374,6 +2386,18 @@
   "summary": "Luxaviation UK constate une clientèle plus jeune et une demande croissante pour des itinéraires familiaux plus longs et hors des sentiers battus Avi-Go",
   "published": "2026-12-09T08:00:00Z",
   "collected": "2027-01-01T03:49:06Z"
+ },
+ {
+  "id": "9b8f66e0ec5b2c27",
+  "source": "gn-supply",
+  "source_name": "Google News – Fournisseurs critiques de l'aviation",
+  "category": "Fournisseur",
+  "zone": "INT",
+  "title": "Why were JAL and ANA flights canceled? A system failure linked to Amadeus hit airports across Japan - Nacionale",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdjNyMEo4YkxUQWRHenpZTGhHdVo4U04zT281VlZsUGhQcVJ0bWdyR2V6d24ySWR5M2ZVZEY4NWJ2UXNjS2swZDdXWGZtTE8ydmZKLVBFQWF2eHZZRF9nVzRJTk44eS1IYV9NcERzLUw4Sy1OOF9kQW9MZTBaWFptUFBfMktyUC02TEw1azZmdVZZSXRJTUs0RU1xTEc1SGNYNFh4ZTc4Zm5PLUhOaV9KUXd3RQ?oc=5",
+  "summary": "Why were JAL and ANA flights canceled? A system failure linked to Amadeus hit airports across Japan Nacionale",
+  "published": "2026-12-09T08:00:00Z",
+  "collected": "2027-01-02T03:49:15Z"
  },
  {
   "id": "245913c4171962a2",
