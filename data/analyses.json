@@ -11499,5 +11499,47 @@
   "action": "Rien",
   "pourquoi": "Page d'information générale, sans nouveauté identifiée.",
   "analysed_at": "2027-01-01T03:51:34Z"
+ },
+ "1cb97cbe847cb3a7": {
+  "resume": "Reprise : les compagnies britanniques enregistrent de multiples incidents de leurrage GPS.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information.",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2027-01-02T03:52:29Z"
+ },
+ "42e45403650b3de0": {
+  "resume": "Reprise : 2 300 incidents de leurrage GPS sur des vols britanniques.",
+  "tags": [
+   "GNSS",
+   "Menace"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même information.",
+  "doublon_de": "cc9e552291346cb8",
+  "analysed_at": "2027-01-02T03:52:29Z"
+ },
+ "9b8f66e0ec5b2c27": {
+  "resume": "Nacionale explique les annulations de vols JAL et ANA par une panne liée à Amadeus.",
+  "tags": [
+   "Incident",
+   "Fournisseur"
+  ],
+  "exigences": [],
+  "perimetre": "Entités",
+  "score": 40,
+  "action": "Rien",
+  "pourquoi": "Même panne Amadeus.",
+  "doublon_de": "bdf163acf27b1ad2",
+  "analysed_at": "2027-01-02T03:52:29Z"
  }
 }
